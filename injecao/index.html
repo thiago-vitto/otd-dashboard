@@ -847,7 +847,7 @@ footer a{color:var(--text-dim);text-decoration:underline;}
   <div class="volume-card">
     <div class="volume-head-row">
       <h3>Volume diário — todas as máquinas</h3>
-      <span class="pill good">Apontamento voltou a avançar — novas linhas até 03/12 nesta checagem (dados de 04/12, 05/12, 07/12 ainda parciais, fora da janela fechada)</span>
+      <span class="pill good">Apontamento voltou a avançar — novas linhas até 07/12 nesta checagem (dados de 04/12, 05/12, 07/12 ainda parciais, fora da janela fechada)</span>
     </div>
     <div class="volume-chart-wrap">
 <svg class="volume-svg" viewBox="0 0 640 220" role="img" aria-label="Peças produzidas por dia, de 27/07/2026 a 03/12/2026">
@@ -862,6 +862,31 @@ footer a{color:var(--text-dim);text-decoration:underline;}
 </svg>
 <div class="volume-tooltip" id="vol-tooltip"><span class="d" id="vol-tooltip-date"></span><br><span class="v" id="vol-tooltip-value"></span></div>
     </div>
+    <p class="volume-foot-note">Dias sem nenhuma linha lançada em nenhuma máquina, ou com todas as linhas em branco (a maioria sábados/domingos/feriados, mas nem todos — alguns sábados tiveram produção) aparecem como "sem dado".</p>
+    <details class="volume-table-toggle" style="margin-top:14px;">
+      <summary>Ver comparação mês a mês (clique para abrir)</summary>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Mês</th><th>Esperado</th><th>Realizado</th><th>Eficiência</th></tr></thead>
+          <tbody>
+        <tr>
+          <td>Julho 2026 (parcial, a partir de 27/07)</td><td class="num">11.391</td><td class="num">9.973</td><td class="num">87,6%</td>
+        </tr>        <tr>
+          <td>Agosto 2026</td><td class="num">71.288</td><td class="num">68.026</td><td class="num">95,4%</td>
+        </tr>        <tr>
+          <td>Setembro 2026</td><td class="num">69.383</td><td class="num">65.132</td><td class="num">93,9%</td>
+        </tr>        <tr>
+          <td>Outubro 2026</td><td class="num">62.620</td><td class="num">56.230</td><td class="num">89,8%</td>
+        </tr>        <tr>
+          <td>Novembro 2026</td><td class="num">72.039</td><td class="num">62.870</td><td class="num">87,3%</td>
+        </tr>        <tr>
+          <td>Dezembro 2026 (parcial, até 03/12)</td><td class="num">12.156</td><td class="num">11.611</td><td class="num">95,5%</td>
+        </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="section-note" style="margin-top:10px;max-width:none;">Dezembro 2026 foi o mês mais forte do período completo (95,5%). Novembro 2026 é o mês mais fraco do período completo (87,3%).</p>
+    </details>
   </div>
 </section>
 <section id="machine-cards">
