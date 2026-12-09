@@ -250,48 +250,46 @@ footer a{color:var(--text-dim);text-decoration:underline;}
 <header class="top">
   <div class="header-top-row">
     <span class="eyebrow">Chão de fábrica · Injeção plástica</span>
-    <span class="updated-badge"><span class="dot"></span>Última atualização: <b>08/12/2026 às 07:19</b> (horário de Brasília)</span>
+    <span class="updated-badge"><span class="dot"></span>Última atualização: <b>09/12/2026 às 07:21</b> (horário de Brasília)</span>
   </div>
   <h1 class="title">Diagnóstico do apontamento horário</h1>
   <p class="subtitle">Leitura da planilha de produção hora a hora (5 máquinas, operadores, moldes) — onde a capacidade está vazando e onde os números da própria planilha não fecham.</p>
   <div class="meta-row">
-    <span>Período analisado: <b>27/07 – 03/12</b> (recalculado do zero nesta checagem, célula a célula, direto da planilha, sem reaproveitar número de execuções anteriores). As 5 máquinas somam normalmente nos agregados — a MAQ2 esteve parada para manutenção programada de canhão/rosca entre 17/08 e 24/09/2026 e opera normalmente desde 25/09, há mais de dois meses. Nesta checagem (08/12), a estagnação de 5 checagens seguidas em 02/12 foi rompida: há linhas novas em MAQ1, MAQ2, MAQ3 e MAQ5 até 07/12 (MAQ4 ainda sem nenhuma linha desde 01/12), mas 04–07/12 ainda estão incompletos — por isso a janela fechada usada nos números deste painel vai até 03/12.</span>
+    <span>Período analisado: <b>27/07 – 08/12</b> (recalculado do zero nesta checagem, célula a célula, direto da planilha, sem reaproveitar número de execuções anteriores). As 5 máquinas somam normalmente nos agregados — a MAQ2 esteve parada para manutenção programada de canhão/rosca entre 17/08 e 24/09/2026 e opera normalmente desde 25/09, há mais de dois meses. Hoje (09/12) tem apontamento parcial e fica fora da janela fechada.</span>
     <span>Abas cobertas: <b>MAQ1–MAQ5</b></span>
-    <span>Achados desta checagem (08/12/2026): fim da estagnação de 5 checagens seguidas (planilha recebeu apontamento novo além de 02/12); a janela fechada avançou de 02/12 para 03/12. A MAQ4 continua sem nenhuma linha desde 01/12 (7 dias de calendário). A varredura de horário sobreposto, recalculada do zero, encontrou 112 pares (vs. 44 na checagem anterior) — a diferença está concentrada na MAQ5 (96), provavelmente produção em paralelo mal registrada. Não há nenhum item de inconsistência corrigido para remover nesta checagem. A pendência mais antiga do painel (horário sobreposto na MAQ2, desde 28/07) chega a 133 dias em aberto.</span>
+    <span>Achados desta checagem (09/12): MAQ4 segue sem nenhuma linha desde 01/12 (8 dias de calendário). A varredura de horário sobreposto, recalculada do zero sobre toda a janela fechada, encontrou 167 pares (concentrados na MAQ5, 143) — inclui um Esperado negativo incoerente (-973) num bloco duplicado de 30/11 que vale corrigir na planilha. O "pior dia" do período (08/12) está inflado por apontamento incompleto na MAQ2 nesse dia (31% das linhas com Realizado em branco). A pendência mais antiga do painel (horário sobreposto na MAQ2, desde 28/07) chega a 134 dias em aberto.</span>
   </div>
-</header>
-<section id="kpis">
+</header><section id="kpis">
   <div class="section-head">
     <h2>Panorama geral</h2>
-    <p class="section-note">Números recalculados direto das células da planilha nesta checagem (08/12/2026 às 07:19). </p>
+    <p class="section-note">Números recalculados direto das células da planilha nesta checagem (09/12/2026 às 07:21). </p>
   </div>
 <div class="kpi-grid">
 <div class="kpi good">
   <span class="label">Janela analisada</span>
-  <span class="kpi-value">27/07 – 03/12</span>
-  <span class="kpi-sub">KPIs, tabela por máquina, tendência diária e causas contam só horas com Esperado lançado (Realizado em branco conta como zero). As 5 máquinas entram nos agregados normalmente — a MAQ2 opera normalmente desde 25/09/2026, após a manutenção programada de canhão/rosca encerrada naquela data.</span>
+  <span class="kpi-value">27/07 – 08/12</span>
+  <span class="kpi-sub">KPIs, tabela por máquina, tendência diária, causas e comparação mensal contam só horas com Esperado lançado (Realizado em branco conta como zero), nas 5 máquinas. Hoje (09/12) tem apontamento parcial (poucas horas lançadas até esta checagem às 07:21) e fica fora da janela fechada.</span>
 </div>
 <div class="kpi warn">
   <span class="label">Perda total no período</span>
-  <span class="kpi-value">25.035 peças</span>
-  <span class="kpi-sub">Soma líquida de Esperado − Realizado das 5 máquinas, contando só horas com Esperado lançado. Causas identificadas na coluna OBSERVAÇÃO — ver "Principais causas de perda".</span>
+  <span class="kpi-value">27.399 peças</span>
+  <span class="kpi-sub">Soma líquida de Esperado − Realizado das 5 máquinas, só horas com Esperado lançado. Causas identificadas na coluna OBSERVAÇÃO — ver "Principais causas de perda".</span>
 </div>
 <div class="kpi crit">
   <span class="label">Pior dia</span>
-  <span class="kpi-value">01/10 — 48,7%</span>
-  <span class="kpi-sub">Esperado≈4.875, Realizado≈2.372. Pior dia do período completo (entre dias com volume relevante).</span>
+  <span class="kpi-value">08/12 — 47,3%</span>
+  <span class="kpi-sub">Esperado≈2.503, Realizado≈1.184. Pior dia do período fechado entre dias com volume relevante — mas neste dia a MAQ2 teve 31% das linhas com Esperado lançado e Realizado em branco (apontamento incompleto), o que infla artificialmente a perda aparente — ver "O que não está batendo".</span>
 </div>
 <div class="kpi warn">
   <span class="label">Pendência mais antiga</span>
   <span class="kpi-value">MAQ2 — horário sobreposto, desde 28/07</span>
-  <span class="kpi-sub">133 dias em aberto. 112 pares de horário sobreposto detectados nesta checagem — MAQ1 (1) MAQ2 (4) MAQ3 (1) MAQ4 (10) MAQ5 (96) — ver "O que não está batendo".</span>
+  <span class="kpi-sub">134 dias em aberto. 167 pares de horário sobreposto detectados nesta checagem — MAQ1 (1) MAQ2 (4) MAQ3 (9) MAQ4 (10) MAQ5 (143) — ver "O que não está batendo".</span>
 </div>
 </div>
-</section>
-<section id="machines">
+</section><section id="machines">
   <div class="section-head">
     <h2>Desempenho por máquina</h2>
-    <p class="section-note">Soma de Esperado x Realizado de cada aba MAQ no período analisado, recalculada célula a célula nesta checagem, contando só horas com Esperado lançado (Realizado em branco conta como zero).</p>
+    <p class="section-note">Soma de Esperado x Realizado de cada aba MAQ no período fechado, recalculada célula a célula nesta checagem, contando só horas com Esperado lançado (Realizado em branco conta como zero).</p>
   </div>
   <div class="table-scroll">
     <table>
@@ -300,44 +298,43 @@ footer a{color:var(--text-dim);text-decoration:underline;}
       </thead>
       <tbody>
         <tr>
-          <td>MAQ5</td><td class="num">35.678</td><td class="num">36.172</td><td class="num">101,4%</td>
+          <td>MAQ5</td><td class="num">36.651</td><td class="num">37.074</td><td class="num">101,2%</td>
           <td><div class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width:100.0%;background:var(--good);"></div></div> <span class="pill neutral">ver quadro individual</span></div></td>
         </tr>
         <tr>
-          <td>MAQ3</td><td class="num">60.378</td><td class="num">57.340</td><td class="num">95,0%</td>
+          <td>MAQ3</td><td class="num">60.342</td><td class="num">57.304</td><td class="num">95,0%</td>
           <td><div class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width:95.0%;background:var(--warn);"></div></div> <span class="pill neutral">ver quadro individual</span></div></td>
-        </tr>
-        <tr>
-          <td>MAQ2 <span class="pill neutral" style="margin-left:6px;">manutenção 17/08–24/09 encerrada</span></td><td class="num">35.656</td><td class="num">32.775</td><td class="num">91,9%</td>
-          <td><div class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width:91.9%;background:var(--warn);"></div></div> <span class="pill neutral">ver quadro individual</span></div></td>
         </tr>
         <tr>
           <td>MAQ4</td><td class="num">73.393</td><td class="num">66.715</td><td class="num">90,9%</td>
           <td><div class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width:90.9%;background:var(--warn);"></div></div> <span class="pill neutral">ver quadro individual</span></div></td>
         </tr>
         <tr>
-          <td>MAQ1</td><td class="num">93.772</td><td class="num">80.839</td><td class="num">86,2%</td>
-          <td><div class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width:86.2%;background:var(--warn);"></div></div> <span class="pill neutral">ver quadro individual</span></div></td>
+          <td>MAQ2 <span class="pill neutral" style="margin-left:6px;">manutenção 17/08–24/09, encerrada há &gt;2 meses</span></td><td class="num">38.598</td><td class="num">34.500</td><td class="num">89,4%</td>
+          <td><div class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width:89.4%;background:var(--warn);"></div></div> <span class="pill neutral">ver quadro individual</span></div></td>
+        </tr>
+        <tr>
+          <td>MAQ1</td><td class="num">96.708</td><td class="num">82.700</td><td class="num">85,5%</td>
+          <td><div class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width:85.5%;background:var(--warn);"></div></div> <span class="pill neutral">ver quadro individual</span></div></td>
         </tr>
         <tr class="total-row">
-          <td>Total (5 máquinas)</td><td class="num">298.877</td><td class="num">273.842</td><td class="num">91,6%</td>
+          <td>Total (5 máquinas)</td><td class="num">305.692</td><td class="num">278.293</td><td class="num">91,0%</td>
           <td></td>
         </tr>
       </tbody>
     </table>
   </div>
-  <p class="section-note" style="margin-top:14px;max-width:none;">Ranking do período: <b>MAQ5</b> (101,4%) <b>MAQ3</b> (95,0%) <b>MAQ2</b> (91,9%) <b>MAQ4</b> (90,9%) <b>MAQ1</b> (86,2%). A MAQ2 esteve parada para manutenção de canhão e rosca entre 17/08 e 24/09/2026 (retorno na data prevista) e opera normalmente desde 25/09, há mais de dois meses.</p>
-</section>
-<section id="trend">
+  <p class="section-note" style="margin-top:14px;max-width:none;">Ranking do período: <b>MAQ5</b> (101,2%) <b>MAQ3</b> (95,0%) <b>MAQ4</b> (90,9%) <b>MAQ2</b> (89,4%) <b>MAQ1</b> (85,5%). A MAQ2 esteve parada para manutenção de canhão e rosca entre 17/08 e 24/09/2026 (retorno na data prevista) e opera normalmente desde então, há mais de dois meses — sem sequelas de desempenho.</p>
+</section><section id="trend">
   <div class="section-head">
     <h2>Tendência diária de eficiência (máquinas ativas)</h2>
-    <p class="section-note">Eficiência combinada das 5 máquinas por dia, todo o período — só contando horas com Esperado lançado, e só exibindo dias em que pelo menos uma máquina tem Esperado real lançado. Vermelho = eficiência &lt;70%; âmbar = 70–95%; verde = ≥95%.</p>
+    <p class="section-note">Eficiência combinada das 5 máquinas por dia, período fechado completo — só contando horas com Esperado lançado, e só exibindo dias em que pelo menos uma máquina tem Esperado real lançado. Vermelho = eficiência &lt;70%; âmbar = 70–95%; verde = ≥95%.</p>
   </div>
   <div class="table-scroll" style="padding:6px 18px;overflow-x:auto;">
-<div class="trend-row" style="min-width:6200px;">
+<div class="trend-row" style="min-width:4992px;">
   <div class="trend-col">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:87.2%;background:var(--warn);"></div></div>
-    <span class="trend-value">87,2%</span>
+    <div class="trend-bar-wrap"><div class="trend-bar" style="height:87.0%;background:var(--warn);"></div></div>
+    <span class="trend-value">87,0%</span>
     <span class="trend-label">27/07</span>
     <span class="trend-flag"></span>
   </div>  <div class="trend-col">
@@ -496,8 +493,8 @@ footer a{color:var(--text-dim);text-decoration:underline;}
     <span class="trend-label">02/09</span>
     <span class="trend-flag"></span>
   </div>  <div class="trend-col">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:99.4%;background:var(--good);"></div></div>
-    <span class="trend-value">99,4%</span>
+    <div class="trend-bar-wrap"><div class="trend-bar" style="height:99.3%;background:var(--good);"></div></div>
+    <span class="trend-value">99,3%</span>
     <span class="trend-label">03/09</span>
     <span class="trend-flag"></span>
   </div>  <div class="trend-col">
@@ -771,8 +768,8 @@ footer a{color:var(--text-dim);text-decoration:underline;}
     <span class="trend-label">17/11</span>
     <span class="trend-flag"></span>
   </div>  <div class="trend-col">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:94.9%;background:var(--warn);"></div></div>
-    <span class="trend-value">94,9%</span>
+    <div class="trend-bar-wrap"><div class="trend-bar" style="height:95.0%;background:var(--warn);"></div></div>
+    <span class="trend-value">95,0%</span>
     <span class="trend-label">18/11</span>
     <span class="trend-flag"></span>
   </div>  <div class="trend-col">
@@ -801,8 +798,8 @@ footer a{color:var(--text-dim);text-decoration:underline;}
     <span class="trend-label">25/11</span>
     <span class="trend-flag"></span>
   </div>  <div class="trend-col">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:88.6%;background:var(--warn);"></div></div>
-    <span class="trend-value">88,6%</span>
+    <div class="trend-bar-wrap"><div class="trend-bar" style="height:88.5%;background:var(--warn);"></div></div>
+    <span class="trend-value">88,5%</span>
     <span class="trend-label">26/11</span>
     <span class="trend-flag"></span>
   </div>  <div class="trend-col">
@@ -835,34 +832,53 @@ footer a{color:var(--text-dim);text-decoration:underline;}
     <span class="trend-value">94,7%</span>
     <span class="trend-label">03/12</span>
     <span class="trend-flag"></span>
+  </div>  <div class="trend-col">
+    <div class="trend-bar-wrap"><div class="trend-bar" style="height:73.0%;background:var(--warn);"></div></div>
+    <span class="trend-value">73,0%</span>
+    <span class="trend-label">04/12</span>
+    <span class="trend-flag"></span>
+  </div>  <div class="trend-col">
+    <div class="trend-bar-wrap"><div class="trend-bar" style="height:100.0%;background:var(--good);"></div></div>
+    <span class="trend-value">100,0%</span>
+    <span class="trend-label">05/12</span>
+    <span class="trend-flag"></span>
+  </div>  <div class="trend-col">
+    <div class="trend-bar-wrap"><div class="trend-bar" style="height:73.4%;background:var(--warn);"></div></div>
+    <span class="trend-value">73,4%</span>
+    <span class="trend-label">07/12</span>
+    <span class="trend-flag"></span>
+  </div>  <div class="trend-col">
+    <div class="trend-bar-wrap"><div class="trend-bar" style="height:47.3%;background:var(--crit);"></div></div>
+    <span class="trend-value">47,3%</span>
+    <span class="trend-label">08/12</span>
+    <span class="trend-flag"></span>
   </div>
 </div>
   </div>
-</section>
-<section id="volume">
+</section><section id="volume">
   <div class="section-head">
     <h2>Volume diário — todas as máquinas</h2>
-    <p class="section-note">Peças Realizado por dia somadas nas 5 máquinas, todo o período, linha + área. Dias sem nenhuma linha lançada aparecem como lacuna no gráfico ("sem dado").</p>
+    <p class="section-note">Peças Realizado por dia somadas nas 5 máquinas, janela fechada, linha + área. Dias sem nenhuma linha lançada aparecem como lacuna no gráfico ("sem dado").</p>
   </div>
   <div class="volume-card">
     <div class="volume-head-row">
       <h3>Volume diário — todas as máquinas</h3>
-      <span class="pill good">Apontamento voltou a avançar — novas linhas até 07/12 nesta checagem (dados de 04/12, 05/12, 07/12 ainda parciais, fora da janela fechada)</span>
+      <span class="pill good">Apontamento avançando normalmente — hoje (09/12) já tem linhas parciais, fora da janela fechada</span>
     </div>
     <div class="volume-chart-wrap">
-<svg class="volume-svg" viewBox="0 0 640 220" role="img" aria-label="Peças produzidas por dia, de 27/07/2026 a 03/12/2026">
-<line class="gridline" x1="50.0" y1="20.0" x2="620.0" y2="20.0"></line>  <text class="axis-label" x="44.0" y="23.0" text-anchor="end">7.484</text><line class="gridline" x1="50.0" y1="62.5" x2="620.0" y2="62.5"></line>  <text class="axis-label" x="44.0" y="65.5" text-anchor="end">5.613</text><line class="gridline" x1="50.0" y1="105.0" x2="620.0" y2="105.0"></line>  <text class="axis-label" x="44.0" y="108.0" text-anchor="end">3.742</text><line class="gridline" x1="50.0" y1="147.5" x2="620.0" y2="147.5"></line>  <text class="axis-label" x="44.0" y="150.5" text-anchor="end">1.871</text><line class="gridline" x1="50.0" y1="190.0" x2="620.0" y2="190.0"></line>  <text class="axis-label" x="44.0" y="193.0" text-anchor="end">0</text>
-<path class="area" d="M50.0,190.0 50.0,130.5 54.4,141.1 58.8,168.8 63.3,134.3 67.7,148.8 72.1,171.6 72.1,190.0 Z"></path><path class="area" d="M80.9,190.0 80.9,131.2 85.3,123.3 89.8,179.2 94.2,115.2 98.6,103.3 98.6,190.0 Z"></path><path class="area" d="M111.9,190.0 111.9,123.8 116.3,115.9 120.7,137.4 125.1,40.2 129.5,70.2 134.0,188.3 134.0,190.0 Z"></path><path class="area" d="M142.8,190.0 142.8,154.7 147.2,130.0 151.6,116.5 156.0,93.3 160.5,115.9 164.9,173.3 169.3,190.0 173.7,112.4 178.1,112.7 182.6,160.7 187.0,128.0 191.4,115.2 195.8,181.7 195.8,190.0 Z"></path><path class="area" d="M204.7,190.0 204.7,110.7 209.1,132.1 213.5,137.7 217.9,65.6 222.3,150.1 226.7,190.0 231.2,190.0 235.6,184.1 240.0,110.2 244.4,122.4 248.8,155.8 253.3,179.7 253.3,190.0 Z"></path><path class="area" d="M266.5,190.0 266.5,93.1 270.9,38.1 275.3,102.8 279.8,137.2 284.2,143.9 288.6,182.1 288.6,190.0 Z"></path><path class="area" d="M297.4,190.0 297.4,142.1 301.9,137.5 306.3,131.0 310.7,99.0 315.1,103.8 315.1,190.0 Z"></path><path class="area" d="M328.4,190.0 328.4,156.1 332.8,112.6 337.2,73.5 341.6,136.1 346.0,101.0 346.0,190.0 Z"></path><path class="area" d="M359.3,190.0 359.3,93.8 363.7,171.3 368.1,177.5 372.6,190.0 377.0,190.0 377.0,190.0 Z"></path><path class="area" d="M394.7,190.0 394.7,186.2 399.1,109.8 403.5,154.8 407.9,131.8 412.3,190.0 416.7,190.0 421.2,173.7 425.6,57.9 430.0,104.1 434.4,112.0 438.8,108.0 443.3,177.9 443.3,190.0 Z"></path><path class="area" d="M452.1,190.0 452.1,138.1 456.5,134.9 460.9,84.5 465.3,96.2 469.8,89.7 474.2,173.3 474.2,190.0 Z"></path><path class="area" d="M487.4,190.0 487.4,126.0 491.9,129.7 496.3,156.1 500.7,170.6 505.1,186.2 505.1,190.0 Z"></path><path class="area" d="M514.0,190.0 514.0,151.5 518.4,129.8 522.8,25.0 527.2,38.2 531.6,157.1 536.0,181.9 536.0,190.0 Z"></path><path class="area" d="M544.9,190.0 544.9,142.2 549.3,71.0 553.7,69.2 558.1,104.5 562.6,174.5 562.6,190.0 Z"></path><path class="area" d="M575.8,190.0 575.8,142.0 580.2,145.0 584.7,101.8 589.1,111.0 593.5,122.9 597.9,182.0 597.9,190.0 Z"></path><path class="area" d="M606.7,190.0 606.7,123.6 611.2,31.6 615.6,131.6 620.0,142.2 620.0,190.0 Z"></path>
-<path class="line" d="M50.0,130.5 L54.4,141.1 L58.8,168.8 L63.3,134.3 L67.7,148.8 L72.1,171.6"></path><path class="line" d="M80.9,131.2 L85.3,123.3 L89.8,179.2 L94.2,115.2 L98.6,103.3"></path><path class="line" d="M111.9,123.8 L116.3,115.9 L120.7,137.4 L125.1,40.2 L129.5,70.2 L134.0,188.3"></path><path class="line" d="M142.8,154.7 L147.2,130.0 L151.6,116.5 L156.0,93.3 L160.5,115.9 L164.9,173.3 L169.3,190.0 L173.7,112.4 L178.1,112.7 L182.6,160.7 L187.0,128.0 L191.4,115.2 L195.8,181.7"></path><path class="line" d="M204.7,110.7 L209.1,132.1 L213.5,137.7 L217.9,65.6 L222.3,150.1 L226.7,190.0 L231.2,190.0 L235.6,184.1 L240.0,110.2 L244.4,122.4 L248.8,155.8 L253.3,179.7"></path><path class="line" d="M266.5,93.1 L270.9,38.1 L275.3,102.8 L279.8,137.2 L284.2,143.9 L288.6,182.1"></path><path class="line" d="M297.4,142.1 L301.9,137.5 L306.3,131.0 L310.7,99.0 L315.1,103.8"></path><path class="line" d="M328.4,156.1 L332.8,112.6 L337.2,73.5 L341.6,136.1 L346.0,101.0"></path><path class="line" d="M359.3,93.8 L363.7,171.3 L368.1,177.5 L372.6,190.0 L377.0,190.0"></path><path class="line" d="M394.7,186.2 L399.1,109.8 L403.5,154.8 L407.9,131.8 L412.3,190.0 L416.7,190.0 L421.2,173.7 L425.6,57.9 L430.0,104.1 L434.4,112.0 L438.8,108.0 L443.3,177.9"></path><path class="line" d="M452.1,138.1 L456.5,134.9 L460.9,84.5 L465.3,96.2 L469.8,89.7 L474.2,173.3"></path><path class="line" d="M487.4,126.0 L491.9,129.7 L496.3,156.1 L500.7,170.6 L505.1,186.2"></path><path class="line" d="M514.0,151.5 L518.4,129.8 L522.8,25.0 L527.2,38.2 L531.6,157.1 L536.0,181.9"></path><path class="line" d="M544.9,142.2 L549.3,71.0 L553.7,69.2 L558.1,104.5 L562.6,174.5"></path><path class="line" d="M575.8,142.0 L580.2,145.0 L584.7,101.8 L589.1,111.0 L593.5,122.9 L597.9,182.0"></path><path class="line" d="M606.7,123.6 L611.2,31.6 L615.6,131.6 L620.0,142.2"></path>
-<text class="axis-label" x="50.0" y="210" text-anchor="middle">27/07</text><text class="axis-label" x="120.7" y="210" text-anchor="middle">12/08</text><text class="axis-label" x="191.4" y="210" text-anchor="middle">28/08</text><text class="axis-label" x="262.1" y="210" text-anchor="middle">13/09</text><text class="axis-label" x="332.8" y="210" text-anchor="middle">29/09</text><text class="axis-label" x="407.9" y="210" text-anchor="middle">16/10</text><text class="axis-label" x="478.6" y="210" text-anchor="middle">01/11</text><text class="axis-label" x="549.3" y="210" text-anchor="middle">17/11</text><text class="axis-label" x="620.0" y="210" text-anchor="middle">03/12</text>
-<text class="direct-label dim" x="522.8" y="14.0" text-anchor="middle">7.266 (pico)</text>
+<svg class="volume-svg" viewBox="0 0 640 220" role="img" aria-label="Peças produzidas por dia, de 27/07/2026 a 08/12/2026">
+<line class="gridline" x1="50.0" y1="190.0" x2="620.0" y2="190.0"></line>  <text class="axis-label" x="44.0" y="193.0" text-anchor="end">0</text><line class="gridline" x1="50.0" y1="147.5" x2="620.0" y2="147.5"></line>  <text class="axis-label" x="44.0" y="150.5" text-anchor="end">1.871</text><line class="gridline" x1="50.0" y1="105.0" x2="620.0" y2="105.0"></line>  <text class="axis-label" x="44.0" y="108.0" text-anchor="end">3.742</text><line class="gridline" x1="50.0" y1="62.5" x2="620.0" y2="62.5"></line>  <text class="axis-label" x="44.0" y="65.5" text-anchor="end">5.613</text><line class="gridline" x1="50.0" y1="20.0" x2="620.0" y2="20.0"></line>  <text class="axis-label" x="44.0" y="23.0" text-anchor="end">7.484</text>
+<path class="area" d="M50.0,190.0 50.0,131.7 54.3,141.1 58.5,168.8 62.8,134.3 67.0,148.8 71.3,171.6 71.3,190.0 Z"></path><path class="area" d="M79.8,190.0 79.8,131.1 84.0,123.4 88.3,179.2 92.5,115.2 96.8,103.3 96.8,190.0 Z"></path><path class="area" d="M109.6,190.0 109.6,123.8 113.8,115.9 118.1,137.4 122.3,40.2 126.6,70.2 130.8,188.3 130.8,190.0 Z"></path><path class="area" d="M139.3,190.0 139.3,154.7 143.6,130.0 147.8,116.5 152.1,93.3 156.3,115.9 160.6,173.3 164.9,190.0 169.1,112.4 173.4,112.7 177.6,160.7 181.9,128.0 186.1,115.2 190.4,181.7 190.4,190.0 Z"></path><path class="area" d="M198.9,190.0 198.9,110.7 203.1,132.1 207.4,137.7 211.6,65.6 215.9,150.0 220.1,190.0 224.4,190.0 228.7,184.1 232.9,110.2 237.2,122.4 241.4,155.8 245.7,179.7 245.7,190.0 Z"></path><path class="area" d="M258.4,190.0 258.4,93.1 262.7,38.1 266.9,102.8 271.2,137.2 275.4,144.0 279.7,182.1 279.7,190.0 Z"></path><path class="area" d="M288.2,190.0 288.2,142.1 292.5,137.5 296.7,131.0 301.0,99.0 305.2,103.8 305.2,190.0 Z"></path><path class="area" d="M318.0,190.0 318.0,156.1 322.2,112.6 326.5,73.5 330.7,136.1 335.0,101.0 335.0,190.0 Z"></path><path class="area" d="M347.8,190.0 347.8,93.8 352.0,171.3 356.3,177.5 360.5,190.0 364.8,190.0 364.8,190.0 Z"></path><path class="area" d="M381.8,190.0 381.8,186.2 386.0,109.8 390.3,154.8 394.6,131.8 398.8,190.0 403.1,190.0 407.3,173.7 411.6,57.9 415.8,104.1 420.1,112.0 424.3,108.0 428.6,177.9 428.6,190.0 Z"></path><path class="area" d="M437.1,190.0 437.1,138.1 441.3,134.9 445.6,84.5 449.9,96.2 454.1,89.7 458.4,173.3 458.4,190.0 Z"></path><path class="area" d="M471.1,190.0 471.1,126.0 475.4,129.7 479.6,156.1 483.9,170.6 488.1,186.3 488.1,190.0 Z"></path><path class="area" d="M496.6,190.0 496.6,151.5 500.9,129.8 505.1,25.0 509.4,38.2 513.7,157.1 517.9,181.9 517.9,190.0 Z"></path><path class="area" d="M526.4,190.0 526.4,142.2 530.7,71.0 534.9,69.2 539.2,104.5 543.4,174.5 543.4,190.0 Z"></path><path class="area" d="M556.2,190.0 556.2,142.0 560.4,145.0 564.7,101.8 569.0,111.0 573.2,122.9 577.5,182.0 577.5,190.0 Z"></path><path class="area" d="M586.0,190.0 586.0,123.6 590.2,31.6 594.5,131.6 598.7,142.2 603.0,163.2 607.2,179.6 607.2,190.0 Z"></path><path class="area" d="M615.7,190.0 615.7,151.8 620.0,163.1 620.0,190.0 Z"></path>
+<path class="line" d="M50.0,131.7 L54.3,141.1 L58.5,168.8 L62.8,134.3 L67.0,148.8 L71.3,171.6"></path><path class="line" d="M79.8,131.1 L84.0,123.4 L88.3,179.2 L92.5,115.2 L96.8,103.3"></path><path class="line" d="M109.6,123.8 L113.8,115.9 L118.1,137.4 L122.3,40.2 L126.6,70.2 L130.8,188.3"></path><path class="line" d="M139.3,154.7 L143.6,130.0 L147.8,116.5 L152.1,93.3 L156.3,115.9 L160.6,173.3 L164.9,190.0 L169.1,112.4 L173.4,112.7 L177.6,160.7 L181.9,128.0 L186.1,115.2 L190.4,181.7"></path><path class="line" d="M198.9,110.7 L203.1,132.1 L207.4,137.7 L211.6,65.6 L215.9,150.0 L220.1,190.0 L224.4,190.0 L228.7,184.1 L232.9,110.2 L237.2,122.4 L241.4,155.8 L245.7,179.7"></path><path class="line" d="M258.4,93.1 L262.7,38.1 L266.9,102.8 L271.2,137.2 L275.4,144.0 L279.7,182.1"></path><path class="line" d="M288.2,142.1 L292.5,137.5 L296.7,131.0 L301.0,99.0 L305.2,103.8"></path><path class="line" d="M318.0,156.1 L322.2,112.6 L326.5,73.5 L330.7,136.1 L335.0,101.0"></path><path class="line" d="M347.8,93.8 L352.0,171.3 L356.3,177.5 L360.5,190.0 L364.8,190.0"></path><path class="line" d="M381.8,186.2 L386.0,109.8 L390.3,154.8 L394.6,131.8 L398.8,190.0 L403.1,190.0 L407.3,173.7 L411.6,57.9 L415.8,104.1 L420.1,112.0 L424.3,108.0 L428.6,177.9"></path><path class="line" d="M437.1,138.1 L441.3,134.9 L445.6,84.5 L449.9,96.2 L454.1,89.7 L458.4,173.3"></path><path class="line" d="M471.1,126.0 L475.4,129.7 L479.6,156.1 L483.9,170.6 L488.1,186.3"></path><path class="line" d="M496.6,151.5 L500.9,129.8 L505.1,25.0 L509.4,38.2 L513.7,157.1 L517.9,181.9"></path><path class="line" d="M526.4,142.2 L530.7,71.0 L534.9,69.2 L539.2,104.5 L543.4,174.5"></path><path class="line" d="M556.2,142.0 L560.4,145.0 L564.7,101.8 L569.0,111.0 L573.2,122.9 L577.5,182.0"></path><path class="line" d="M586.0,123.6 L590.2,31.6 L594.5,131.6 L598.7,142.2 L603.0,163.2 L607.2,179.6"></path><path class="line" d="M615.7,151.8 L620.0,163.1"></path>
+<text class="axis-label" x="50.0" y="210" text-anchor="middle">27/07</text><text class="axis-label" x="122.3" y="210" text-anchor="middle">13/08</text><text class="axis-label" x="194.6" y="210" text-anchor="middle">30/08</text><text class="axis-label" x="262.7" y="210" text-anchor="middle">15/09</text><text class="axis-label" x="335.0" y="210" text-anchor="middle">02/10</text><text class="axis-label" x="407.3" y="210" text-anchor="middle">19/10</text><text class="axis-label" x="475.4" y="210" text-anchor="middle">04/11</text><text class="axis-label" x="547.7" y="210" text-anchor="middle">21/11</text><text class="axis-label" x="620.0" y="210" text-anchor="middle">08/12</text>
+<text class="direct-label dim" x="505.1" y="14.0" text-anchor="middle">7.266 (pico)</text>
 <line class="crosshair" id="vol-crosshair" x1="50.0" y1="15" x2="620.0" y2="192"></line>
-<circle class="pt" cx="50.0" cy="130.5" r="4"></circle><circle class="pt" cx="54.4" cy="141.1" r="4"></circle><circle class="pt" cx="58.8" cy="168.8" r="4"></circle><circle class="pt" cx="63.3" cy="134.3" r="4"></circle><circle class="pt" cx="67.7" cy="148.8" r="4"></circle><circle class="pt" cx="72.1" cy="171.6" r="4"></circle><circle class="pt" cx="80.9" cy="131.2" r="4"></circle><circle class="pt" cx="85.3" cy="123.3" r="4"></circle><circle class="pt" cx="89.8" cy="179.2" r="4"></circle><circle class="pt" cx="94.2" cy="115.2" r="4"></circle><circle class="pt" cx="98.6" cy="103.3" r="4"></circle><circle class="pt" cx="111.9" cy="123.8" r="4"></circle><circle class="pt" cx="116.3" cy="115.9" r="4"></circle><circle class="pt" cx="120.7" cy="137.4" r="4"></circle><circle class="pt" cx="125.1" cy="40.2" r="4"></circle><circle class="pt" cx="129.5" cy="70.2" r="4"></circle><circle class="pt" cx="134.0" cy="188.3" r="4"></circle><circle class="pt" cx="142.8" cy="154.7" r="4"></circle><circle class="pt" cx="147.2" cy="130.0" r="4"></circle><circle class="pt" cx="151.6" cy="116.5" r="4"></circle><circle class="pt" cx="156.0" cy="93.3" r="4"></circle><circle class="pt" cx="160.5" cy="115.9" r="4"></circle><circle class="pt" cx="164.9" cy="173.3" r="4"></circle><circle class="pt" cx="169.3" cy="190.0" r="4"></circle><circle class="pt" cx="173.7" cy="112.4" r="4"></circle><circle class="pt" cx="178.1" cy="112.7" r="4"></circle><circle class="pt" cx="182.6" cy="160.7" r="4"></circle><circle class="pt" cx="187.0" cy="128.0" r="4"></circle><circle class="pt" cx="191.4" cy="115.2" r="4"></circle><circle class="pt" cx="195.8" cy="181.7" r="4"></circle><circle class="pt" cx="204.7" cy="110.7" r="4"></circle><circle class="pt" cx="209.1" cy="132.1" r="4"></circle><circle class="pt" cx="213.5" cy="137.7" r="4"></circle><circle class="pt" cx="217.9" cy="65.6" r="4"></circle><circle class="pt" cx="222.3" cy="150.1" r="4"></circle><circle class="pt" cx="226.7" cy="190.0" r="4"></circle><circle class="pt" cx="231.2" cy="190.0" r="4"></circle><circle class="pt" cx="235.6" cy="184.1" r="4"></circle><circle class="pt" cx="240.0" cy="110.2" r="4"></circle><circle class="pt" cx="244.4" cy="122.4" r="4"></circle><circle class="pt" cx="248.8" cy="155.8" r="4"></circle><circle class="pt" cx="253.3" cy="179.7" r="4"></circle><circle class="pt" cx="266.5" cy="93.1" r="4"></circle><circle class="pt" cx="270.9" cy="38.1" r="4"></circle><circle class="pt" cx="275.3" cy="102.8" r="4"></circle><circle class="pt" cx="279.8" cy="137.2" r="4"></circle><circle class="pt" cx="284.2" cy="143.9" r="4"></circle><circle class="pt" cx="288.6" cy="182.1" r="4"></circle><circle class="pt" cx="297.4" cy="142.1" r="4"></circle><circle class="pt" cx="301.9" cy="137.5" r="4"></circle><circle class="pt" cx="306.3" cy="131.0" r="4"></circle><circle class="pt" cx="310.7" cy="99.0" r="4"></circle><circle class="pt" cx="315.1" cy="103.8" r="4"></circle><circle class="pt" cx="328.4" cy="156.1" r="4"></circle><circle class="pt" cx="332.8" cy="112.6" r="4"></circle><circle class="pt" cx="337.2" cy="73.5" r="4"></circle><circle class="pt" cx="341.6" cy="136.1" r="4"></circle><circle class="pt" cx="346.0" cy="101.0" r="4"></circle><circle class="pt" cx="359.3" cy="93.8" r="4"></circle><circle class="pt" cx="363.7" cy="171.3" r="4"></circle><circle class="pt" cx="368.1" cy="177.5" r="4"></circle><circle class="pt" cx="372.6" cy="190.0" r="4"></circle><circle class="pt" cx="377.0" cy="190.0" r="4"></circle><circle class="pt" cx="394.7" cy="186.2" r="4"></circle><circle class="pt" cx="399.1" cy="109.8" r="4"></circle><circle class="pt" cx="403.5" cy="154.8" r="4"></circle><circle class="pt" cx="407.9" cy="131.8" r="4"></circle><circle class="pt" cx="412.3" cy="190.0" r="4"></circle><circle class="pt" cx="416.7" cy="190.0" r="4"></circle><circle class="pt" cx="421.2" cy="173.7" r="4"></circle><circle class="pt" cx="425.6" cy="57.9" r="4"></circle><circle class="pt" cx="430.0" cy="104.1" r="4"></circle><circle class="pt" cx="434.4" cy="112.0" r="4"></circle><circle class="pt" cx="438.8" cy="108.0" r="4"></circle><circle class="pt" cx="443.3" cy="177.9" r="4"></circle><circle class="pt" cx="452.1" cy="138.1" r="4"></circle><circle class="pt" cx="456.5" cy="134.9" r="4"></circle><circle class="pt" cx="460.9" cy="84.5" r="4"></circle><circle class="pt" cx="465.3" cy="96.2" r="4"></circle><circle class="pt" cx="469.8" cy="89.7" r="4"></circle><circle class="pt" cx="474.2" cy="173.3" r="4"></circle><circle class="pt" cx="487.4" cy="126.0" r="4"></circle><circle class="pt" cx="491.9" cy="129.7" r="4"></circle><circle class="pt" cx="496.3" cy="156.1" r="4"></circle><circle class="pt" cx="500.7" cy="170.6" r="4"></circle><circle class="pt" cx="505.1" cy="186.2" r="4"></circle><circle class="pt" cx="514.0" cy="151.5" r="4"></circle><circle class="pt" cx="518.4" cy="129.8" r="4"></circle><circle class="pt" cx="522.8" cy="25.0" r="4"></circle><circle class="pt" cx="527.2" cy="38.2" r="4"></circle><circle class="pt" cx="531.6" cy="157.1" r="4"></circle><circle class="pt" cx="536.0" cy="181.9" r="4"></circle><circle class="pt" cx="544.9" cy="142.2" r="4"></circle><circle class="pt" cx="549.3" cy="71.0" r="4"></circle><circle class="pt" cx="553.7" cy="69.2" r="4"></circle><circle class="pt" cx="558.1" cy="104.5" r="4"></circle><circle class="pt" cx="562.6" cy="174.5" r="4"></circle><circle class="pt" cx="575.8" cy="142.0" r="4"></circle><circle class="pt" cx="580.2" cy="145.0" r="4"></circle><circle class="pt" cx="584.7" cy="101.8" r="4"></circle><circle class="pt" cx="589.1" cy="111.0" r="4"></circle><circle class="pt" cx="593.5" cy="122.9" r="4"></circle><circle class="pt" cx="597.9" cy="182.0" r="4"></circle><circle class="pt" cx="606.7" cy="123.6" r="4"></circle><circle class="pt" cx="611.2" cy="31.6" r="4"></circle><circle class="pt" cx="615.6" cy="131.6" r="4"></circle><circle class="pt" cx="620.0" cy="142.2" r="4"></circle>
-<circle class="pt-hit" data-date="Segunda-feira 27/07/2026" data-value="2.618 peças" cx="50.0" cy="130.5" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 28/07/2026" data-value="2.152 peças" cx="54.4" cy="141.1" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 29/07/2026" data-value="935 peças" cx="58.8" cy="168.8" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 30/07/2026" data-value="2.454 peças" cx="63.3" cy="134.3" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 31/07/2026" data-value="1.814 peças" cx="67.7" cy="148.8" r="14"></circle><circle class="pt-hit" data-date="Sábado 01/08/2026" data-value="810 peças" cx="72.1" cy="171.6" r="14"></circle><circle class="pt-hit" data-date="Domingo 02/08/2026" data-value="sem dado" cx="76.5" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 03/08/2026" data-value="2.591 peças" cx="80.9" cy="131.2" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 04/08/2026" data-value="2.934 peças" cx="85.3" cy="123.3" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 05/08/2026" data-value="475 peças" cx="89.8" cy="179.2" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 06/08/2026" data-value="3.291 peças" cx="94.2" cy="115.2" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 07/08/2026" data-value="3.817 peças" cx="98.6" cy="103.3" r="14"></circle><circle class="pt-hit" data-date="Sábado 08/08/2026" data-value="sem dado" cx="103.0" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Domingo 09/08/2026" data-value="sem dado" cx="107.4" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 10/08/2026" data-value="2.913 peças" cx="111.9" cy="123.8" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 11/08/2026" data-value="3.261 peças" cx="116.3" cy="115.9" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 12/08/2026" data-value="2.317 peças" cx="120.7" cy="137.4" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 13/08/2026" data-value="6.596 peças" cx="125.1" cy="40.2" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 14/08/2026" data-value="5.273 peças" cx="129.5" cy="70.2" r="14"></circle><circle class="pt-hit" data-date="Sábado 15/08/2026" data-value="74 peças" cx="134.0" cy="188.3" r="14"></circle><circle class="pt-hit" data-date="Domingo 16/08/2026" data-value="sem dado" cx="138.4" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 17/08/2026" data-value="1.554 peças" cx="142.8" cy="154.7" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 18/08/2026" data-value="2.642 peças" cx="147.2" cy="130.0" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 19/08/2026" data-value="3.237 peças" cx="151.6" cy="116.5" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 20/08/2026" data-value="4.259 peças" cx="156.0" cy="93.3" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 21/08/2026" data-value="3.262 peças" cx="160.5" cy="115.9" r="14"></circle><circle class="pt-hit" data-date="Sábado 22/08/2026" data-value="735 peças" cx="164.9" cy="173.3" r="14"></circle><circle class="pt-hit" data-date="Domingo 23/08/2026" data-value="0 peças" cx="169.3" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 24/08/2026" data-value="3.416 peças" cx="173.7" cy="112.4" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 25/08/2026" data-value="3.402 peças" cx="178.1" cy="112.7" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 26/08/2026" data-value="1.292 peças" cx="182.6" cy="160.7" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 27/08/2026" data-value="2.730 peças" cx="187.0" cy="128.0" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 28/08/2026" data-value="3.291 peças" cx="191.4" cy="115.2" r="14"></circle><circle class="pt-hit" data-date="Sábado 29/08/2026" data-value="367 peças" cx="195.8" cy="181.7" r="14"></circle><circle class="pt-hit" data-date="Domingo 30/08/2026" data-value="sem dado" cx="200.2" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 31/08/2026" data-value="3.489 peças" cx="204.7" cy="110.7" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 01/09/2026" data-value="2.550 peças" cx="209.1" cy="132.1" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 02/09/2026" data-value="2.301 peças" cx="213.5" cy="137.7" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 03/09/2026" data-value="5.478 peças" cx="217.9" cy="65.6" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 04/09/2026" data-value="1.759 peças" cx="222.3" cy="150.1" r="14"></circle><circle class="pt-hit" data-date="Sábado 05/09/2026" data-value="0 peças" cx="226.7" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Domingo 06/09/2026" data-value="0 peças" cx="231.2" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 07/09/2026" data-value="258 peças" cx="235.6" cy="184.1" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 08/09/2026" data-value="3.511 peças" cx="240.0" cy="110.2" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 09/09/2026" data-value="2.977 peças" cx="244.4" cy="122.4" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 10/09/2026" data-value="1.507 peças" cx="248.8" cy="155.8" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 11/09/2026" data-value="454 peças" cx="253.3" cy="179.7" r="14"></circle><circle class="pt-hit" data-date="Sábado 12/09/2026" data-value="sem dado" cx="257.7" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Domingo 13/09/2026" data-value="sem dado" cx="262.1" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 14/09/2026" data-value="4.265 peças" cx="266.5" cy="93.1" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 15/09/2026" data-value="6.687 peças" cx="270.9" cy="38.1" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 16/09/2026" data-value="3.840 peças" cx="275.3" cy="102.8" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 17/09/2026" data-value="2.323 peças" cx="279.8" cy="137.2" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 18/09/2026" data-value="2.027 peças" cx="284.2" cy="143.9" r="14"></circle><circle class="pt-hit" data-date="Sábado 19/09/2026" data-value="349 peças" cx="288.6" cy="182.1" r="14"></circle><circle class="pt-hit" data-date="Domingo 20/09/2026" data-value="sem dado" cx="293.0" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 21/09/2026" data-value="2.110 peças" cx="297.4" cy="142.1" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 22/09/2026" data-value="2.311 peças" cx="301.9" cy="137.5" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 23/09/2026" data-value="2.597 peças" cx="306.3" cy="131.0" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 24/09/2026" data-value="4.004 peças" cx="310.7" cy="99.0" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 25/09/2026" data-value="3.794 peças" cx="315.1" cy="103.8" r="14"></circle><circle class="pt-hit" data-date="Sábado 26/09/2026" data-value="sem dado" cx="319.5" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Domingo 27/09/2026" data-value="sem dado" cx="324.0" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 28/09/2026" data-value="1.494 peças" cx="328.4" cy="156.1" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 29/09/2026" data-value="3.406 peças" cx="332.8" cy="112.6" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 30/09/2026" data-value="5.130 peças" cx="337.2" cy="73.5" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 01/10/2026" data-value="2.372 peças" cx="341.6" cy="136.1" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 02/10/2026" data-value="3.918 peças" cx="346.0" cy="101.0" r="14"></circle><circle class="pt-hit" data-date="Sábado 03/10/2026" data-value="sem dado" cx="350.5" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Domingo 04/10/2026" data-value="sem dado" cx="354.9" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 05/10/2026" data-value="4.235 peças" cx="359.3" cy="93.8" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 06/10/2026" data-value="824 peças" cx="363.7" cy="171.3" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 07/10/2026" data-value="550 peças" cx="368.1" cy="177.5" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 08/10/2026" data-value="0 peças" cx="372.6" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 09/10/2026" data-value="0 peças" cx="377.0" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Sábado 10/10/2026" data-value="sem dado" cx="381.4" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Domingo 11/10/2026" data-value="sem dado" cx="385.8" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 12/10/2026" data-value="sem dado" cx="390.2" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 13/10/2026" data-value="169 peças" cx="394.7" cy="186.2" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 14/10/2026" data-value="3.530 peças" cx="399.1" cy="109.8" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 15/10/2026" data-value="1.548 peças" cx="403.5" cy="154.8" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 16/10/2026" data-value="2.562 peças" cx="407.9" cy="131.8" r="14"></circle><circle class="pt-hit" data-date="Sábado 17/10/2026" data-value="0 peças" cx="412.3" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Domingo 18/10/2026" data-value="0 peças" cx="416.7" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 19/10/2026" data-value="719 peças" cx="421.2" cy="173.7" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 20/10/2026" data-value="5.815 peças" cx="425.6" cy="57.9" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 21/10/2026" data-value="3.781 peças" cx="430.0" cy="104.1" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 22/10/2026" data-value="3.432 peças" cx="434.4" cy="112.0" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 23/10/2026" data-value="3.609 peças" cx="438.8" cy="108.0" r="14"></circle><circle class="pt-hit" data-date="Sábado 24/10/2026" data-value="534 peças" cx="443.3" cy="177.9" r="14"></circle><circle class="pt-hit" data-date="Domingo 25/10/2026" data-value="sem dado" cx="447.7" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 26/10/2026" data-value="2.286 peças" cx="452.1" cy="138.1" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 27/10/2026" data-value="2.425 peças" cx="456.5" cy="134.9" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 28/10/2026" data-value="4.644 peças" cx="460.9" cy="84.5" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 29/10/2026" data-value="4.129 peças" cx="465.3" cy="96.2" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 30/10/2026" data-value="4.414 peças" cx="469.8" cy="89.7" r="14"></circle><circle class="pt-hit" data-date="Sábado 31/10/2026" data-value="735 peças" cx="474.2" cy="173.3" r="14"></circle><circle class="pt-hit" data-date="Domingo 01/11/2026" data-value="sem dado" cx="478.6" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 02/11/2026" data-value="sem dado" cx="483.0" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 03/11/2026" data-value="2.818 peças" cx="487.4" cy="126.0" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 04/11/2026" data-value="2.653 peças" cx="491.9" cy="129.7" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 05/11/2026" data-value="1.492 peças" cx="496.3" cy="156.1" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 06/11/2026" data-value="852 peças" cx="500.7" cy="170.6" r="14"></circle><circle class="pt-hit" data-date="Sábado 07/11/2026" data-value="165 peças" cx="505.1" cy="186.2" r="14"></circle><circle class="pt-hit" data-date="Domingo 08/11/2026" data-value="sem dado" cx="509.5" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 09/11/2026" data-value="1.696 peças" cx="514.0" cy="151.5" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 10/11/2026" data-value="2.651 peças" cx="518.4" cy="129.8" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 11/11/2026" data-value="7.266 peças" cx="522.8" cy="25.0" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 12/11/2026" data-value="6.681 peças" cx="527.2" cy="38.2" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 13/11/2026" data-value="1.450 peças" cx="531.6" cy="157.1" r="14"></circle><circle class="pt-hit" data-date="Sábado 14/11/2026" data-value="358 peças" cx="536.0" cy="181.9" r="14"></circle><circle class="pt-hit" data-date="Domingo 15/11/2026" data-value="sem dado" cx="540.5" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 16/11/2026" data-value="2.106 peças" cx="544.9" cy="142.2" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 17/11/2026" data-value="5.240 peças" cx="549.3" cy="71.0" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 18/11/2026" data-value="5.316 peças" cx="553.7" cy="69.2" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 19/11/2026" data-value="3.764 peças" cx="558.1" cy="104.5" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 20/11/2026" data-value="683 peças" cx="562.6" cy="174.5" r="14"></circle><circle class="pt-hit" data-date="Sábado 21/11/2026" data-value="sem dado" cx="567.0" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Domingo 22/11/2026" data-value="sem dado" cx="571.4" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 23/11/2026" data-value="2.112 peças" cx="575.8" cy="142.0" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 24/11/2026" data-value="1.979 peças" cx="580.2" cy="145.0" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 25/11/2026" data-value="3.883 peças" cx="584.7" cy="101.8" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 26/11/2026" data-value="3.476 peças" cx="589.1" cy="111.0" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 27/11/2026" data-value="2.955 peças" cx="593.5" cy="122.9" r="14"></circle><circle class="pt-hit" data-date="Sábado 28/11/2026" data-value="353 peças" cx="597.9" cy="182.0" r="14"></circle><circle class="pt-hit" data-date="Domingo 29/11/2026" data-value="sem dado" cx="602.3" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 30/11/2026" data-value="2.923 peças" cx="606.7" cy="123.6" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 01/12/2026" data-value="6.973 peças" cx="611.2" cy="31.6" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 02/12/2026" data-value="2.571 peças" cx="615.6" cy="131.6" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 03/12/2026" data-value="2.103 peças" cx="620.0" cy="142.2" r="14"></circle>
+<circle class="pt" cx="50.0" cy="131.7" r="4"></circle><circle class="pt" cx="54.3" cy="141.1" r="4"></circle><circle class="pt" cx="58.5" cy="168.8" r="4"></circle><circle class="pt" cx="62.8" cy="134.3" r="4"></circle><circle class="pt" cx="67.0" cy="148.8" r="4"></circle><circle class="pt" cx="71.3" cy="171.6" r="4"></circle><circle class="pt" cx="79.8" cy="131.1" r="4"></circle><circle class="pt" cx="84.0" cy="123.4" r="4"></circle><circle class="pt" cx="88.3" cy="179.2" r="4"></circle><circle class="pt" cx="92.5" cy="115.2" r="4"></circle><circle class="pt" cx="96.8" cy="103.3" r="4"></circle><circle class="pt" cx="109.6" cy="123.8" r="4"></circle><circle class="pt" cx="113.8" cy="115.9" r="4"></circle><circle class="pt" cx="118.1" cy="137.4" r="4"></circle><circle class="pt" cx="122.3" cy="40.2" r="4"></circle><circle class="pt" cx="126.6" cy="70.2" r="4"></circle><circle class="pt" cx="130.8" cy="188.3" r="4"></circle><circle class="pt" cx="139.3" cy="154.7" r="4"></circle><circle class="pt" cx="143.6" cy="130.0" r="4"></circle><circle class="pt" cx="147.8" cy="116.5" r="4"></circle><circle class="pt" cx="152.1" cy="93.3" r="4"></circle><circle class="pt" cx="156.3" cy="115.9" r="4"></circle><circle class="pt" cx="160.6" cy="173.3" r="4"></circle><circle class="pt" cx="164.9" cy="190.0" r="4"></circle><circle class="pt" cx="169.1" cy="112.4" r="4"></circle><circle class="pt" cx="173.4" cy="112.7" r="4"></circle><circle class="pt" cx="177.6" cy="160.7" r="4"></circle><circle class="pt" cx="181.9" cy="128.0" r="4"></circle><circle class="pt" cx="186.1" cy="115.2" r="4"></circle><circle class="pt" cx="190.4" cy="181.7" r="4"></circle><circle class="pt" cx="198.9" cy="110.7" r="4"></circle><circle class="pt" cx="203.1" cy="132.1" r="4"></circle><circle class="pt" cx="207.4" cy="137.7" r="4"></circle><circle class="pt" cx="211.6" cy="65.6" r="4"></circle><circle class="pt" cx="215.9" cy="150.0" r="4"></circle><circle class="pt" cx="220.1" cy="190.0" r="4"></circle><circle class="pt" cx="224.4" cy="190.0" r="4"></circle><circle class="pt" cx="228.7" cy="184.1" r="4"></circle><circle class="pt" cx="232.9" cy="110.2" r="4"></circle><circle class="pt" cx="237.2" cy="122.4" r="4"></circle><circle class="pt" cx="241.4" cy="155.8" r="4"></circle><circle class="pt" cx="245.7" cy="179.7" r="4"></circle><circle class="pt" cx="258.4" cy="93.1" r="4"></circle><circle class="pt" cx="262.7" cy="38.1" r="4"></circle><circle class="pt" cx="266.9" cy="102.8" r="4"></circle><circle class="pt" cx="271.2" cy="137.2" r="4"></circle><circle class="pt" cx="275.4" cy="144.0" r="4"></circle><circle class="pt" cx="279.7" cy="182.1" r="4"></circle><circle class="pt" cx="288.2" cy="142.1" r="4"></circle><circle class="pt" cx="292.5" cy="137.5" r="4"></circle><circle class="pt" cx="296.7" cy="131.0" r="4"></circle><circle class="pt" cx="301.0" cy="99.0" r="4"></circle><circle class="pt" cx="305.2" cy="103.8" r="4"></circle><circle class="pt" cx="318.0" cy="156.1" r="4"></circle><circle class="pt" cx="322.2" cy="112.6" r="4"></circle><circle class="pt" cx="326.5" cy="73.5" r="4"></circle><circle class="pt" cx="330.7" cy="136.1" r="4"></circle><circle class="pt" cx="335.0" cy="101.0" r="4"></circle><circle class="pt" cx="347.8" cy="93.8" r="4"></circle><circle class="pt" cx="352.0" cy="171.3" r="4"></circle><circle class="pt" cx="356.3" cy="177.5" r="4"></circle><circle class="pt" cx="360.5" cy="190.0" r="4"></circle><circle class="pt" cx="364.8" cy="190.0" r="4"></circle><circle class="pt" cx="381.8" cy="186.2" r="4"></circle><circle class="pt" cx="386.0" cy="109.8" r="4"></circle><circle class="pt" cx="390.3" cy="154.8" r="4"></circle><circle class="pt" cx="394.6" cy="131.8" r="4"></circle><circle class="pt" cx="398.8" cy="190.0" r="4"></circle><circle class="pt" cx="403.1" cy="190.0" r="4"></circle><circle class="pt" cx="407.3" cy="173.7" r="4"></circle><circle class="pt" cx="411.6" cy="57.9" r="4"></circle><circle class="pt" cx="415.8" cy="104.1" r="4"></circle><circle class="pt" cx="420.1" cy="112.0" r="4"></circle><circle class="pt" cx="424.3" cy="108.0" r="4"></circle><circle class="pt" cx="428.6" cy="177.9" r="4"></circle><circle class="pt" cx="437.1" cy="138.1" r="4"></circle><circle class="pt" cx="441.3" cy="134.9" r="4"></circle><circle class="pt" cx="445.6" cy="84.5" r="4"></circle><circle class="pt" cx="449.9" cy="96.2" r="4"></circle><circle class="pt" cx="454.1" cy="89.7" r="4"></circle><circle class="pt" cx="458.4" cy="173.3" r="4"></circle><circle class="pt" cx="471.1" cy="126.0" r="4"></circle><circle class="pt" cx="475.4" cy="129.7" r="4"></circle><circle class="pt" cx="479.6" cy="156.1" r="4"></circle><circle class="pt" cx="483.9" cy="170.6" r="4"></circle><circle class="pt" cx="488.1" cy="186.3" r="4"></circle><circle class="pt" cx="496.6" cy="151.5" r="4"></circle><circle class="pt" cx="500.9" cy="129.8" r="4"></circle><circle class="pt" cx="505.1" cy="25.0" r="4"></circle><circle class="pt" cx="509.4" cy="38.2" r="4"></circle><circle class="pt" cx="513.7" cy="157.1" r="4"></circle><circle class="pt" cx="517.9" cy="181.9" r="4"></circle><circle class="pt" cx="526.4" cy="142.2" r="4"></circle><circle class="pt" cx="530.7" cy="71.0" r="4"></circle><circle class="pt" cx="534.9" cy="69.2" r="4"></circle><circle class="pt" cx="539.2" cy="104.5" r="4"></circle><circle class="pt" cx="543.4" cy="174.5" r="4"></circle><circle class="pt" cx="556.2" cy="142.0" r="4"></circle><circle class="pt" cx="560.4" cy="145.0" r="4"></circle><circle class="pt" cx="564.7" cy="101.8" r="4"></circle><circle class="pt" cx="569.0" cy="111.0" r="4"></circle><circle class="pt" cx="573.2" cy="122.9" r="4"></circle><circle class="pt" cx="577.5" cy="182.0" r="4"></circle><circle class="pt" cx="586.0" cy="123.6" r="4"></circle><circle class="pt" cx="590.2" cy="31.6" r="4"></circle><circle class="pt" cx="594.5" cy="131.6" r="4"></circle><circle class="pt" cx="598.7" cy="142.2" r="4"></circle><circle class="pt" cx="603.0" cy="163.2" r="4"></circle><circle class="pt" cx="607.2" cy="179.6" r="4"></circle><circle class="pt" cx="615.7" cy="151.8" r="4"></circle><circle class="pt" cx="620.0" cy="163.1" r="4"></circle>
+<circle class="pt-hit" data-date="Segunda-feira 27/07/2026" data-value="2.567 peças" cx="50.0" cy="131.7" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 28/07/2026" data-value="2.152 peças" cx="54.3" cy="141.1" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 29/07/2026" data-value="935 peças" cx="58.5" cy="168.8" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 30/07/2026" data-value="2.454 peças" cx="62.8" cy="134.3" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 31/07/2026" data-value="1.814 peças" cx="67.0" cy="148.8" r="14"></circle><circle class="pt-hit" data-date="Sábado 01/08/2026" data-value="810 peças" cx="71.3" cy="171.6" r="14"></circle><circle class="pt-hit" data-date="Domingo 02/08/2026" data-value="sem dado" cx="75.5" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 03/08/2026" data-value="2.591 peças" cx="79.8" cy="131.1" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 04/08/2026" data-value="2.934 peças" cx="84.0" cy="123.4" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 05/08/2026" data-value="475 peças" cx="88.3" cy="179.2" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 06/08/2026" data-value="3.291 peças" cx="92.5" cy="115.2" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 07/08/2026" data-value="3.817 peças" cx="96.8" cy="103.3" r="14"></circle><circle class="pt-hit" data-date="Sábado 08/08/2026" data-value="sem dado" cx="101.0" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Domingo 09/08/2026" data-value="sem dado" cx="105.3" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 10/08/2026" data-value="2.913 peças" cx="109.6" cy="123.8" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 11/08/2026" data-value="3.261 peças" cx="113.8" cy="115.9" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 12/08/2026" data-value="2.317 peças" cx="118.1" cy="137.4" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 13/08/2026" data-value="6.596 peças" cx="122.3" cy="40.2" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 14/08/2026" data-value="5.273 peças" cx="126.6" cy="70.2" r="14"></circle><circle class="pt-hit" data-date="Sábado 15/08/2026" data-value="74 peças" cx="130.8" cy="188.3" r="14"></circle><circle class="pt-hit" data-date="Domingo 16/08/2026" data-value="sem dado" cx="135.1" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 17/08/2026" data-value="1.554 peças" cx="139.3" cy="154.7" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 18/08/2026" data-value="2.642 peças" cx="143.6" cy="130.0" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 19/08/2026" data-value="3.237 peças" cx="147.8" cy="116.5" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 20/08/2026" data-value="4.259 peças" cx="152.1" cy="93.3" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 21/08/2026" data-value="3.262 peças" cx="156.3" cy="115.9" r="14"></circle><circle class="pt-hit" data-date="Sábado 22/08/2026" data-value="735 peças" cx="160.6" cy="173.3" r="14"></circle><circle class="pt-hit" data-date="Domingo 23/08/2026" data-value="0 peças" cx="164.9" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 24/08/2026" data-value="3.416 peças" cx="169.1" cy="112.4" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 25/08/2026" data-value="3.402 peças" cx="173.4" cy="112.7" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 26/08/2026" data-value="1.292 peças" cx="177.6" cy="160.7" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 27/08/2026" data-value="2.730 peças" cx="181.9" cy="128.0" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 28/08/2026" data-value="3.291 peças" cx="186.1" cy="115.2" r="14"></circle><circle class="pt-hit" data-date="Sábado 29/08/2026" data-value="367 peças" cx="190.4" cy="181.7" r="14"></circle><circle class="pt-hit" data-date="Domingo 30/08/2026" data-value="sem dado" cx="194.6" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 31/08/2026" data-value="3.489 peças" cx="198.9" cy="110.7" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 01/09/2026" data-value="2.550 peças" cx="203.1" cy="132.1" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 02/09/2026" data-value="2.301 peças" cx="207.4" cy="137.7" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 03/09/2026" data-value="5.478 peças" cx="211.6" cy="65.6" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 04/09/2026" data-value="1.759 peças" cx="215.9" cy="150.0" r="14"></circle><circle class="pt-hit" data-date="Sábado 05/09/2026" data-value="0 peças" cx="220.1" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Domingo 06/09/2026" data-value="0 peças" cx="224.4" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 07/09/2026" data-value="258 peças" cx="228.7" cy="184.1" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 08/09/2026" data-value="3.511 peças" cx="232.9" cy="110.2" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 09/09/2026" data-value="2.977 peças" cx="237.2" cy="122.4" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 10/09/2026" data-value="1.507 peças" cx="241.4" cy="155.8" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 11/09/2026" data-value="454 peças" cx="245.7" cy="179.7" r="14"></circle><circle class="pt-hit" data-date="Sábado 12/09/2026" data-value="sem dado" cx="249.9" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Domingo 13/09/2026" data-value="sem dado" cx="254.2" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 14/09/2026" data-value="4.265 peças" cx="258.4" cy="93.1" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 15/09/2026" data-value="6.687 peças" cx="262.7" cy="38.1" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 16/09/2026" data-value="3.840 peças" cx="266.9" cy="102.8" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 17/09/2026" data-value="2.323 peças" cx="271.2" cy="137.2" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 18/09/2026" data-value="2.027 peças" cx="275.4" cy="144.0" r="14"></circle><circle class="pt-hit" data-date="Sábado 19/09/2026" data-value="349 peças" cx="279.7" cy="182.1" r="14"></circle><circle class="pt-hit" data-date="Domingo 20/09/2026" data-value="sem dado" cx="284.0" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 21/09/2026" data-value="2.110 peças" cx="288.2" cy="142.1" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 22/09/2026" data-value="2.311 peças" cx="292.5" cy="137.5" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 23/09/2026" data-value="2.597 peças" cx="296.7" cy="131.0" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 24/09/2026" data-value="4.004 peças" cx="301.0" cy="99.0" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 25/09/2026" data-value="3.794 peças" cx="305.2" cy="103.8" r="14"></circle><circle class="pt-hit" data-date="Sábado 26/09/2026" data-value="sem dado" cx="309.5" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Domingo 27/09/2026" data-value="sem dado" cx="313.7" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 28/09/2026" data-value="1.494 peças" cx="318.0" cy="156.1" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 29/09/2026" data-value="3.406 peças" cx="322.2" cy="112.6" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 30/09/2026" data-value="5.130 peças" cx="326.5" cy="73.5" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 01/10/2026" data-value="2.372 peças" cx="330.7" cy="136.1" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 02/10/2026" data-value="3.918 peças" cx="335.0" cy="101.0" r="14"></circle><circle class="pt-hit" data-date="Sábado 03/10/2026" data-value="sem dado" cx="339.3" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Domingo 04/10/2026" data-value="sem dado" cx="343.5" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 05/10/2026" data-value="4.235 peças" cx="347.8" cy="93.8" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 06/10/2026" data-value="824 peças" cx="352.0" cy="171.3" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 07/10/2026" data-value="550 peças" cx="356.3" cy="177.5" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 08/10/2026" data-value="0 peças" cx="360.5" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 09/10/2026" data-value="0 peças" cx="364.8" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Sábado 10/10/2026" data-value="sem dado" cx="369.0" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Domingo 11/10/2026" data-value="sem dado" cx="373.3" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 12/10/2026" data-value="sem dado" cx="377.5" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 13/10/2026" data-value="169 peças" cx="381.8" cy="186.2" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 14/10/2026" data-value="3.530 peças" cx="386.0" cy="109.8" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 15/10/2026" data-value="1.548 peças" cx="390.3" cy="154.8" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 16/10/2026" data-value="2.562 peças" cx="394.6" cy="131.8" r="14"></circle><circle class="pt-hit" data-date="Sábado 17/10/2026" data-value="0 peças" cx="398.8" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Domingo 18/10/2026" data-value="0 peças" cx="403.1" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 19/10/2026" data-value="719 peças" cx="407.3" cy="173.7" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 20/10/2026" data-value="5.815 peças" cx="411.6" cy="57.9" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 21/10/2026" data-value="3.781 peças" cx="415.8" cy="104.1" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 22/10/2026" data-value="3.432 peças" cx="420.1" cy="112.0" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 23/10/2026" data-value="3.609 peças" cx="424.3" cy="108.0" r="14"></circle><circle class="pt-hit" data-date="Sábado 24/10/2026" data-value="534 peças" cx="428.6" cy="177.9" r="14"></circle><circle class="pt-hit" data-date="Domingo 25/10/2026" data-value="sem dado" cx="432.8" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 26/10/2026" data-value="2.286 peças" cx="437.1" cy="138.1" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 27/10/2026" data-value="2.425 peças" cx="441.3" cy="134.9" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 28/10/2026" data-value="4.644 peças" cx="445.6" cy="84.5" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 29/10/2026" data-value="4.129 peças" cx="449.9" cy="96.2" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 30/10/2026" data-value="4.414 peças" cx="454.1" cy="89.7" r="14"></circle><circle class="pt-hit" data-date="Sábado 31/10/2026" data-value="735 peças" cx="458.4" cy="173.3" r="14"></circle><circle class="pt-hit" data-date="Domingo 01/11/2026" data-value="sem dado" cx="462.6" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 02/11/2026" data-value="sem dado" cx="466.9" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 03/11/2026" data-value="2.818 peças" cx="471.1" cy="126.0" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 04/11/2026" data-value="2.653 peças" cx="475.4" cy="129.7" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 05/11/2026" data-value="1.492 peças" cx="479.6" cy="156.1" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 06/11/2026" data-value="852 peças" cx="483.9" cy="170.6" r="14"></circle><circle class="pt-hit" data-date="Sábado 07/11/2026" data-value="165 peças" cx="488.1" cy="186.3" r="14"></circle><circle class="pt-hit" data-date="Domingo 08/11/2026" data-value="sem dado" cx="492.4" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 09/11/2026" data-value="1.696 peças" cx="496.6" cy="151.5" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 10/11/2026" data-value="2.651 peças" cx="500.9" cy="129.8" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 11/11/2026" data-value="7.266 peças" cx="505.1" cy="25.0" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 12/11/2026" data-value="6.681 peças" cx="509.4" cy="38.2" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 13/11/2026" data-value="1.450 peças" cx="513.7" cy="157.1" r="14"></circle><circle class="pt-hit" data-date="Sábado 14/11/2026" data-value="358 peças" cx="517.9" cy="181.9" r="14"></circle><circle class="pt-hit" data-date="Domingo 15/11/2026" data-value="sem dado" cx="522.2" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 16/11/2026" data-value="2.106 peças" cx="526.4" cy="142.2" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 17/11/2026" data-value="5.240 peças" cx="530.7" cy="71.0" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 18/11/2026" data-value="5.316 peças" cx="534.9" cy="69.2" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 19/11/2026" data-value="3.764 peças" cx="539.2" cy="104.5" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 20/11/2026" data-value="683 peças" cx="543.4" cy="174.5" r="14"></circle><circle class="pt-hit" data-date="Sábado 21/11/2026" data-value="sem dado" cx="547.7" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Domingo 22/11/2026" data-value="sem dado" cx="551.9" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 23/11/2026" data-value="2.112 peças" cx="556.2" cy="142.0" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 24/11/2026" data-value="1.979 peças" cx="560.4" cy="145.0" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 25/11/2026" data-value="3.883 peças" cx="564.7" cy="101.8" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 26/11/2026" data-value="3.476 peças" cx="569.0" cy="111.0" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 27/11/2026" data-value="2.955 peças" cx="573.2" cy="122.9" r="14"></circle><circle class="pt-hit" data-date="Sábado 28/11/2026" data-value="353 peças" cx="577.5" cy="182.0" r="14"></circle><circle class="pt-hit" data-date="Domingo 29/11/2026" data-value="sem dado" cx="581.7" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 30/11/2026" data-value="2.923 peças" cx="586.0" cy="123.6" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 01/12/2026" data-value="6.973 peças" cx="590.2" cy="31.6" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 02/12/2026" data-value="2.571 peças" cx="594.5" cy="131.6" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 03/12/2026" data-value="2.103 peças" cx="598.7" cy="142.2" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 04/12/2026" data-value="1.180 peças" cx="603.0" cy="163.2" r="14"></circle><circle class="pt-hit" data-date="Sábado 05/12/2026" data-value="457 peças" cx="607.2" cy="179.6" r="14"></circle><circle class="pt-hit" data-date="Domingo 06/12/2026" data-value="sem dado" cx="611.5" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 07/12/2026" data-value="1.680 peças" cx="615.7" cy="151.8" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 08/12/2026" data-value="1.184 peças" cx="620.0" cy="163.1" r="14"></circle>
 </svg>
 <div class="volume-tooltip" id="vol-tooltip"><span class="d" id="vol-tooltip-date"></span><br><span class="v" id="vol-tooltip-value"></span></div>
     </div>
-    <p class="volume-foot-note">Dias sem nenhuma linha lançada em nenhuma máquina, ou com todas as linhas em branco (a maioria sábados/domingos/feriados, mas nem todos — alguns sábados tiveram produção) aparecem como "sem dado".</p>
+    <p class="volume-foot-note">Dias sem nenhuma linha lançada em nenhuma máquina aparecem como "sem dado". A janela fechada vai até 08/12; 09/12 (hoje) tem apontamento parcial e fica fora do gráfico e dos números fechados.</p>
     <details class="volume-table-toggle" style="margin-top:14px;">
       <summary>Ver comparação mês a mês (clique para abrir)</summary>
       <div class="table-scroll">
@@ -870,90 +886,93 @@ footer a{color:var(--text-dim);text-decoration:underline;}
           <thead><tr><th>Mês</th><th>Esperado</th><th>Realizado</th><th>Eficiência</th></tr></thead>
           <tbody>
         <tr>
-          <td>Julho 2026 (parcial, a partir de 27/07)</td><td class="num">11.391</td><td class="num">9.973</td><td class="num">87,6%</td>
-        </tr>        <tr>
+          <td>Julho 2026 (parcial, a partir de 27/07)</td><td class="num">11.340</td><td class="num">9.922</td><td class="num">87,5%</td>
+        </tr>
+        <tr>
           <td>Agosto 2026</td><td class="num">71.288</td><td class="num">68.026</td><td class="num">95,4%</td>
-        </tr>        <tr>
+        </tr>
+        <tr>
           <td>Setembro 2026</td><td class="num">69.383</td><td class="num">65.132</td><td class="num">93,9%</td>
-        </tr>        <tr>
+        </tr>
+        <tr>
           <td>Outubro 2026</td><td class="num">62.620</td><td class="num">56.230</td><td class="num">89,8%</td>
-        </tr>        <tr>
+        </tr>
+        <tr>
           <td>Novembro 2026</td><td class="num">72.039</td><td class="num">62.870</td><td class="num">87,3%</td>
-        </tr>        <tr>
-          <td>Dezembro 2026 (parcial, até 03/12)</td><td class="num">12.156</td><td class="num">11.611</td><td class="num">95,5%</td>
+        </tr>
+        <tr>
+          <td>Dezembro 2026 (parcial, até 08/12)</td><td class="num">19.022</td><td class="num">16.113</td><td class="num">84,7%</td>
         </tr>
           </tbody>
         </table>
       </div>
-      <p class="section-note" style="margin-top:10px;max-width:none;">Dezembro 2026 foi o mês mais forte do período completo (95,5%). Novembro 2026 é o mês mais fraco do período completo (87,3%).</p>
+      <p class="section-note" style="margin-top:10px;max-width:none;">Agosto 2026 foi o mês mais forte do período fechado (95,4%). Dezembro 2026 é o mês mais fraco do período fechado (84,7%).</p>
     </details>
   </div>
-</section>
-<section id="machine-cards">
+</section><section id="machine-cards">
   <div class="section-head">
     <h2>Quadros individuais por máquina</h2>
-    <p class="section-note">Peças Realizado/dia nos últimos 5 dias úteis (27/11, 30/11, 01/12, 02/12, 03/12) de cada máquina, com linha de tendência ligando os dias com dado real. Barra verde = dia na média do período completo da máquina ou acima; âmbar = abaixo da média. Dia sem nenhuma produção real aparece tracejado, nunca como barra zerada.</p>
+    <p class="section-note">Peças Realizado/dia nos últimos 5 dias úteis da janela fechada de cada máquina, com linha de tendência ligando os dias com dado real. Barra verde = dia na média do período fechado da máquina ou acima; âmbar = abaixo da média. Dia sem nenhuma produção real aparece tracejado, nunca como barra zerada.</p>
   </div>
   <div class="machine-grid">
 <div class="machine-card">
       <div class="machine-card-head"><h3>MAQ1</h3><span class="pill neutral">caindo</span></div>
 <svg class="mini-combo" viewBox="0 0 260 160" role="img" aria-label="produção diária dos últimos 5 dias úteis">
 <line x1="10" y1="124" x2="250" y2="124" stroke="var(--line)" stroke-width="1"></line>
-<rect class="mbar ok" x="23"  y="24.0" width="22" height="100.0"></rect><rect class="mbar warn" x="71"  y="114.9" width="22" height="9.1"></rect><rect class="mbar ok" x="119"  y="29.0" width="22" height="95.0"></rect><rect class="mbar warn" x="167"  y="49.4" width="22" height="74.6"></rect><rect class="mbar warn" x="215"  y="85.2" width="22" height="38.8"></rect>
-<text class="mval" x="34.0" y="21.0">1.340</text><text class="mval" x="82.0" y="111.9">122</text><text class="mval" x="130.0" y="26.0">1.274</text><text class="mval" x="178.0" y="46.4">999</text><text class="mval" x="226.0" y="82.2">520</text>
-<path class="mtrend" d="M34.0,24.0 L82.0,114.9 L130.0,29.0 L178.0,49.4 L226.0,85.2"></path>
-<circle class="mtrend-dot" cx="34.0" cy="24.0" r="3"></circle><circle class="mtrend-dot" cx="82.0" cy="114.9" r="3"></circle><circle class="mtrend-dot" cx="130.0" cy="29.0" r="3"></circle><circle class="mtrend-dot" cx="178.0" cy="49.4" r="3"></circle><circle class="mtrend-dot" cx="226.0" cy="85.2" r="3"></circle>
-<text class="mdate" x="34.0" y="138">27/11</text><text class="mdate" x="82.0" y="138">30/11</text><text class="mdate" x="130.0" y="138">01/12</text><text class="mdate" x="178.0" y="138">02/12</text><text class="mdate" x="226.0" y="138">03/12</text>
+<rect class="mbar ok" x="23"  y="24.0" width="22" height="100.0"></rect><rect class="mbar warn" x="71"  y="72.0" width="22" height="52.0"></rect><rect class="mbar warn" x="119"  y="76.9" width="22" height="47.1"></rect><rect class="mbar warn" x="167"  y="45.9" width="22" height="78.1"></rect><rect class="mbar warn" x="215"  y="62.9" width="22" height="61.1"></rect>
+<text class="mval" x="34.0" y="21.0">999</text><text class="mval" x="82.0" y="69.0">520</text><text class="mval" x="130.0" y="73.9">471</text><text class="mval" x="178.0" y="42.9">780</text><text class="mval" x="226.0" y="59.9">610</text>
+<path class="mtrend" d="M34.0,24.0 L82.0,72.0 L130.0,76.9 L178.0,45.9 L226.0,62.9"></path>
+<circle class="mtrend-dot" cx="34.0" cy="24.0" r="3"></circle><circle class="mtrend-dot" cx="82.0" cy="72.0" r="3"></circle><circle class="mtrend-dot" cx="130.0" cy="76.9" r="3"></circle><circle class="mtrend-dot" cx="178.0" cy="45.9" r="3"></circle><circle class="mtrend-dot" cx="226.0" cy="62.9" r="3"></circle>
+<text class="mdate" x="34.0" y="138">02/12</text><text class="mdate" x="82.0" y="138">03/12</text><text class="mdate" x="130.0" y="138">04/12</text><text class="mdate" x="178.0" y="138">07/12</text><text class="mdate" x="226.0" y="138">08/12</text>
 </svg>
-      <p class="machine-foot">5 dos 5 dias têm dado real, com média do período completo de 1.010 peças/dia (limiar verde/âmbar das barras). Classificação: <b>caindo</b>. Sem lacunas de apontamento real nos últimos 5 dias.</p>
+      <p class="machine-foot">5 dos 5 dias têm dado real, com média do período fechado de 996 peças/dia (limiar verde/âmbar das barras). Classificação: <b>caindo</b>. Sem lacunas de apontamento real nos últimos 5 dias.</p>
     </div><div class="machine-card">
-      <div class="machine-card-head"><h3>MAQ2</h3><span class="pill neutral">caindo</span></div>
+      <div class="machine-card-head"><h3>MAQ2</h3><span class="pill neutral">estável</span></div>
 <svg class="mini-combo" viewBox="0 0 260 160" role="img" aria-label="produção diária dos últimos 5 dias úteis">
 <line x1="10" y1="124" x2="250" y2="124" stroke="var(--line)" stroke-width="1"></line>
-<rect class="mbar ok" x="23"  y="76.1" width="22" height="47.9"></rect><rect class="mbar ok" x="71"  y="67.9" width="22" height="56.1"></rect><rect class="mbar ok" x="119"  y="24.0" width="22" height="100.0"></rect><rect class="mbar ok" x="167"  y="76.2" width="22" height="47.8"></rect><rect class="mbar warn" x="215"  y="94.7" width="22" height="29.3"></rect>
-<text class="mval" x="34.0" y="73.1">621</text><text class="mval" x="82.0" y="64.9">727</text><text class="mval" x="130.0" y="21.0">1.296</text><text class="mval" x="178.0" y="73.2">620</text><text class="mval" x="226.0" y="91.7">379</text>
-<path class="mtrend" d="M34.0,76.1 L82.0,67.9 L130.0,24.0 L178.0,76.2 L226.0,94.7"></path>
-<circle class="mtrend-dot" cx="34.0" cy="76.1" r="3"></circle><circle class="mtrend-dot" cx="82.0" cy="67.9" r="3"></circle><circle class="mtrend-dot" cx="130.0" cy="24.0" r="3"></circle><circle class="mtrend-dot" cx="178.0" cy="76.2" r="3"></circle><circle class="mtrend-dot" cx="226.0" cy="94.7" r="3"></circle>
-<text class="mdate" x="34.0" y="138">27/11</text><text class="mdate" x="82.0" y="138">30/11</text><text class="mdate" x="130.0" y="138">01/12</text><text class="mdate" x="178.0" y="138">02/12</text><text class="mdate" x="226.0" y="138">03/12</text>
+<rect class="mbar ok" x="23"  y="38.0" width="22" height="86.0"></rect><rect class="mbar warn" x="71"  y="71.3" width="22" height="52.7"></rect><rect class="mbar warn" x="119"  y="68.8" width="22" height="55.2"></rect><rect class="mbar ok" x="167"  y="24.0" width="22" height="100.0"></rect><rect class="mbar warn" x="215"  y="62.3" width="22" height="61.7"></rect>
+<text class="mval" x="34.0" y="35.0">620</text><text class="mval" x="82.0" y="68.3">380</text><text class="mval" x="130.0" y="65.8">397</text><text class="mval" x="178.0" y="21.0">720</text><text class="mval" x="226.0" y="59.3">444</text>
+<path class="mtrend" d="M34.0,38.0 L82.0,71.3 L130.0,68.8 L178.0,24.0 L226.0,62.3"></path>
+<circle class="mtrend-dot" cx="34.0" cy="38.0" r="3"></circle><circle class="mtrend-dot" cx="82.0" cy="71.3" r="3"></circle><circle class="mtrend-dot" cx="130.0" cy="68.8" r="3"></circle><circle class="mtrend-dot" cx="178.0" cy="24.0" r="3"></circle><circle class="mtrend-dot" cx="226.0" cy="62.3" r="3"></circle>
+<text class="mdate" x="34.0" y="138">02/12</text><text class="mdate" x="82.0" y="138">03/12</text><text class="mdate" x="130.0" y="138">04/12</text><text class="mdate" x="178.0" y="138">07/12</text><text class="mdate" x="226.0" y="138">08/12</text>
 </svg>
-      <p class="machine-foot">5 dos 5 dias têm dado real, com média do período completo de 512 peças/dia (limiar verde/âmbar das barras). Classificação: <b>caindo</b>. Sem lacunas de apontamento real nos últimos 5 dias.</p>
+      <p class="machine-foot">5 dos 5 dias têm dado real, com média do período fechado de 507 peças/dia (limiar verde/âmbar das barras). Classificação: <b>estável</b>. Sem lacunas de apontamento real nos últimos 5 dias.</p>
     </div><div class="machine-card">
-      <div class="machine-card-head"><h3>MAQ3</h3><span class="pill neutral">subindo</span></div>
+      <div class="machine-card-head"><h3>MAQ3</h3><span class="pill neutral">dados insuficientes</span></div>
 <svg class="mini-combo" viewBox="0 0 260 160" role="img" aria-label="produção diária dos últimos 5 dias úteis">
 <line x1="10" y1="124" x2="250" y2="124" stroke="var(--line)" stroke-width="1"></line>
-<rect class="mbar warn" x="23"  y="60.9" width="22" height="63.1"></rect><rect class="mbar warn" x="71"  y="73.8" width="22" height="50.2"></rect><rect class="mbar-missing" x="119" y="104.0" width="22" height="20.0"></rect><rect class="mbar warn" x="167"  y="48.1" width="22" height="75.9"></rect><rect class="mbar ok" x="215"  y="24.0" width="22" height="100.0"></rect>
-<text class="mval" x="34.0" y="57.9">580</text><text class="mval" x="82.0" y="70.8">462</text><text class="mval dim" x="130.0" y="118.0">sem dado</text><text class="mval" x="178.0" y="45.1">698</text><text class="mval" x="226.0" y="21.0">920</text>
-<path class="mtrend" d="M34.0,60.9 L82.0,73.8 L178.0,48.1 L226.0,24.0"></path>
-<circle class="mtrend-dot" cx="34.0" cy="60.9" r="3"></circle><circle class="mtrend-dot" cx="82.0" cy="73.8" r="3"></circle><circle class="mtrend-dot" cx="178.0" cy="48.1" r="3"></circle><circle class="mtrend-dot" cx="226.0" cy="24.0" r="3"></circle>
-<text class="mdate" x="34.0" y="138">27/11</text><text class="mdate" x="82.0" y="138">30/11</text><text class="mdate" x="130.0" y="138">01/12</text><text class="mdate" x="178.0" y="138">02/12</text><text class="mdate" x="226.0" y="138">03/12</text>
+<rect class="mbar warn" x="23"  y="48.1" width="22" height="75.9"></rect><rect class="mbar ok" x="71"  y="24.0" width="22" height="100.0"></rect><rect class="mbar-missing" x="119" y="104" width="22" height="20"></rect><rect class="mbar-missing" x="167" y="104" width="22" height="20"></rect><rect class="mbar-missing" x="215" y="104" width="22" height="20"></rect>
+<text class="mval" x="34.0" y="45.1">698</text><text class="mval" x="82.0" y="21.0">920</text><text class="mval dim" x="130.0" y="118.0">sem dado</text><text class="mval dim" x="178.0" y="118.0">sem dado</text><text class="mval dim" x="226.0" y="118.0">sem dado</text>
+<path class="mtrend" d="M34.0,48.1 L82.0,24.0"></path>
+<circle class="mtrend-dot" cx="34.0" cy="48.1" r="3"></circle><circle class="mtrend-dot" cx="82.0" cy="24.0" r="3"></circle>
+<text class="mdate" x="34.0" y="138">02/12</text><text class="mdate" x="82.0" y="138">03/12</text><text class="mdate" x="130.0" y="138">04/12</text><text class="mdate" x="178.0" y="138">07/12</text><text class="mdate" x="226.0" y="138">08/12</text>
 </svg>
-      <p class="machine-foot">4 dos 5 dias têm dado real, com média do período completo de 808 peças/dia (limiar verde/âmbar das barras). Classificação: <b>subindo</b>. Sem nenhuma produção real lançada em 01/12 nos últimos 5 dias.</p>
+      <p class="machine-foot">2 dos 5 dias têm dado real, com média do período fechado de 807 peças/dia (limiar verde/âmbar das barras). Classificação: <b>dados insuficientes</b>. Sem nenhuma produção real lançada em 04/12, 07/12, 08/12 nos últimos 5 dias.</p>
     </div><div class="machine-card">
       <div class="machine-card-head"><h3>MAQ4</h3><span class="pill neutral">dados insuficientes</span></div>
 <svg class="mini-combo" viewBox="0 0 260 160" role="img" aria-label="produção diária dos últimos 5 dias úteis">
 <line x1="10" y1="124" x2="250" y2="124" stroke="var(--line)" stroke-width="1"></line>
-<rect class="mbar-missing" x="23" y="104.0" width="22" height="20.0"></rect><rect class="mbar-missing" x="71" y="104.0" width="22" height="20.0"></rect><rect class="mbar ok" x="119"  y="24.0" width="22" height="100.0"></rect><rect class="mbar-missing" x="167" y="104.0" width="22" height="20.0"></rect><rect class="mbar-missing" x="215" y="104.0" width="22" height="20.0"></rect>
-<text class="mval dim" x="34.0" y="118.0">sem dado</text><text class="mval dim" x="82.0" y="118.0">sem dado</text><text class="mval" x="130.0" y="21.0">2.962</text><text class="mval dim" x="178.0" y="118.0">sem dado</text><text class="mval dim" x="226.0" y="118.0">sem dado</text>
+<rect class="mbar-missing" x="23" y="104" width="22" height="20"></rect><rect class="mbar-missing" x="71" y="104" width="22" height="20"></rect><rect class="mbar-missing" x="119" y="104" width="22" height="20"></rect><rect class="mbar-missing" x="167" y="104" width="22" height="20"></rect><rect class="mbar-missing" x="215" y="104" width="22" height="20"></rect>
+<text class="mval dim" x="34.0" y="118.0">sem dado</text><text class="mval dim" x="82.0" y="118.0">sem dado</text><text class="mval dim" x="130.0" y="118.0">sem dado</text><text class="mval dim" x="178.0" y="118.0">sem dado</text><text class="mval dim" x="226.0" y="118.0">sem dado</text>
 
 
-<text class="mdate" x="34.0" y="138">27/11</text><text class="mdate" x="82.0" y="138">30/11</text><text class="mdate" x="130.0" y="138">01/12</text><text class="mdate" x="178.0" y="138">02/12</text><text class="mdate" x="226.0" y="138">03/12</text>
+<text class="mdate" x="34.0" y="138">02/12</text><text class="mdate" x="82.0" y="138">03/12</text><text class="mdate" x="130.0" y="138">04/12</text><text class="mdate" x="178.0" y="138">07/12</text><text class="mdate" x="226.0" y="138">08/12</text>
 </svg>
-      <p class="machine-foot">1 dos 5 dias têm dado real, com média do período completo de 1.334 peças/dia (limiar verde/âmbar das barras). Classificação: <b>dados insuficientes</b>. Sem nenhuma produção real lançada em 27/11, 30/11, 02/12, 03/12 nos últimos 5 dias.</p>
+      <p class="machine-foot">0 dos 5 dias têm dado real, com média do período fechado de 1.334 peças/dia (limiar verde/âmbar das barras). Classificação: <b>dados insuficientes</b>. Sem nenhuma produção real lançada em 02/12, 03/12, 04/12, 07/12, 08/12 nos últimos 5 dias.</p>
     </div><div class="machine-card">
       <div class="machine-card-head"><h3>MAQ5</h3><span class="pill neutral">caindo</span></div>
 <svg class="mini-combo" viewBox="0 0 260 160" role="img" aria-label="produção diária dos últimos 5 dias úteis">
 <line x1="10" y1="124" x2="250" y2="124" stroke="var(--line)" stroke-width="1"></line>
-<rect class="mbar ok" x="23"  y="98.3" width="22" height="25.7"></rect><rect class="mbar ok" x="71"  y="24.0" width="22" height="100.0"></rect><rect class="mbar ok" x="119"  y="36.8" width="22" height="87.2"></rect><rect class="mbar warn" x="167"  y="108.2" width="22" height="15.8"></rect><rect class="mbar warn" x="215"  y="106.4" width="22" height="17.6"></rect>
-<text class="mval" x="34.0" y="95.3">414</text><text class="mval" x="82.0" y="21.0">1.612</text><text class="mval" x="130.0" y="33.8">1.406</text><text class="mval" x="178.0" y="105.2">255</text><text class="mval" x="226.0" y="103.4">284</text>
-<path class="mtrend" d="M34.0,98.3 L82.0,24.0 L130.0,36.8 L178.0,108.2 L226.0,106.4"></path>
-<circle class="mtrend-dot" cx="34.0" cy="98.3" r="3"></circle><circle class="mtrend-dot" cx="82.0" cy="24.0" r="3"></circle><circle class="mtrend-dot" cx="130.0" cy="36.8" r="3"></circle><circle class="mtrend-dot" cx="178.0" cy="108.2" r="3"></circle><circle class="mtrend-dot" cx="226.0" cy="106.4" r="3"></circle>
-<text class="mdate" x="34.0" y="138">27/11</text><text class="mdate" x="82.0" y="138">30/11</text><text class="mdate" x="130.0" y="138">01/12</text><text class="mdate" x="178.0" y="138">02/12</text><text class="mdate" x="226.0" y="138">03/12</text>
+<rect class="mbar warn" x="23"  y="42.3" width="22" height="81.7"></rect><rect class="mbar warn" x="71"  y="33.1" width="22" height="90.9"></rect><rect class="mbar warn" x="119"  y="24.0" width="22" height="100.0"></rect><rect class="mbar warn" x="167"  y="66.1" width="22" height="57.9"></rect><rect class="mbar warn" x="215"  y="82.2" width="22" height="41.8"></rect>
+<text class="mval" x="34.0" y="39.3">255</text><text class="mval" x="82.0" y="30.1">284</text><text class="mval" x="130.0" y="21.0">312</text><text class="mval" x="178.0" y="63.1">180</text><text class="mval" x="226.0" y="79.2">130</text>
+<path class="mtrend" d="M34.0,42.3 L82.0,33.1 L130.0,24.0 L178.0,66.1 L226.0,82.2"></path>
+<circle class="mtrend-dot" cx="34.0" cy="42.3" r="3"></circle><circle class="mtrend-dot" cx="82.0" cy="33.1" r="3"></circle><circle class="mtrend-dot" cx="130.0" cy="24.0" r="3"></circle><circle class="mtrend-dot" cx="178.0" cy="66.1" r="3"></circle><circle class="mtrend-dot" cx="226.0" cy="82.2" r="3"></circle>
+<text class="mdate" x="34.0" y="138">02/12</text><text class="mdate" x="82.0" y="138">03/12</text><text class="mdate" x="130.0" y="138">04/12</text><text class="mdate" x="178.0" y="138">07/12</text><text class="mdate" x="226.0" y="138">08/12</text>
 </svg>
-      <p class="machine-foot">5 dos 5 dias têm dado real, com média do período completo de 381 peças/dia (limiar verde/âmbar das barras). Classificação: <b>caindo</b>. Sem lacunas de apontamento real nos últimos 5 dias.</p>
+      <p class="machine-foot">5 dos 5 dias têm dado real, com média do período fechado de 374 peças/dia (limiar verde/âmbar das barras). Classificação: <b>caindo</b>. Sem lacunas de apontamento real nos últimos 5 dias.</p>
     </div>
   </div>
-</section>
-<section id="causes">
+</section><section id="causes">
   <div class="section-head">
     <h2>Principais causas de perda</h2>
     <p class="section-note">Agrupamento das OBSERVAÇÕES por família (variações de grafia combinadas quando reconhecíveis), ranqueado por peças perdidas (Esperado − Realizado) nas horas com Esperado lançado. Varredura refeita do zero nesta checagem.</p>
@@ -962,87 +981,92 @@ footer a{color:var(--text-dim);text-decoration:underline;}
   <div class="cause">
     <span class="rank">#1</span>
     <div>
-      <div class="name">Diversos (observação não padronizada)</div>
-      <div class="desc">MAQ1/MAQ2/MAQ3/MAQ4/MAQ5 · 120 linhas · 28/07–01/12</div>
+      <div class="name">Rosca / bico / canhão / temperatura</div>
+      <div class="desc">MAQ1/MAQ2/MAQ3/MAQ4/MAQ5 · 167 linhas · 27/07–08/12</div>
     </div>
-    <span class="freq">≈7.149 peças</span>
+    <span class="freq">≈6.968 peças</span>
   </div>  <div class="cause">
     <span class="rank">#2</span>
     <div>
       <div class="name">Operador (atraso/ausência/saúde)</div>
-      <div class="desc">MAQ1/MAQ2/MAQ3/MAQ4/MAQ5 · 106 linhas · 01/08–02/12</div>
+      <div class="desc">MAQ1/MAQ2/MAQ3/MAQ4/MAQ5 · 109 linhas · 01/08–08/12</div>
     </div>
-    <span class="freq">≈6.873 peças</span>
+    <span class="freq">≈6.482 peças</span>
   </div>  <div class="cause">
     <span class="rank">#3</span>
     <div>
-      <div class="name">Rosca / bico / canhão / temperatura</div>
-      <div class="desc">MAQ1/MAQ2/MAQ3/MAQ5 · 134 linhas · 27/07–03/12</div>
+      <div class="name">Infraestrutura (talha/ar/elétrica/compressor)</div>
+      <div class="desc">MAQ1/MAQ2/MAQ3/MAQ4/MAQ5 · 91 linhas · 27/08–08/12</div>
     </div>
-    <span class="freq">≈5.682 peças</span>
+    <span class="freq">≈5.550 peças</span>
   </div>  <div class="cause">
     <span class="rank">#4</span>
     <div>
-      <div class="name">Infraestrutura (ar/talha)</div>
-      <div class="desc">MAQ1/MAQ2/MAQ5 · 54 linhas · 01/10–24/11</div>
+      <div class="name">Troca de molde / setup / versão / tryout</div>
+      <div class="desc">MAQ1/MAQ2/MAQ3/MAQ4/MAQ5 · 92 linhas · 28/07–08/12</div>
     </div>
-    <span class="freq">≈3.172 peças</span>
+    <span class="freq">≈4.285 peças</span>
   </div>  <div class="cause">
     <span class="rank">#5</span>
     <div>
-      <div class="name">Troca de molde / setup / versão</div>
-      <div class="desc">MAQ1/MAQ2/MAQ3/MAQ4/MAQ5 · 46 linhas · 28/07–01/12</div>
+      <div class="name">Outras causas diversas</div>
+      <div class="desc">MAQ1/MAQ2/MAQ3/MAQ4/MAQ5 · 40 linhas · 28/07–08/12</div>
     </div>
-    <span class="freq">≈1.687 peças</span>
+    <span class="freq">≈2.048 peças</span>
+  </div>  <div class="cause">
+    <span class="rank">#6</span>
+    <div>
+      <div class="name">Falta de matéria-prima / material</div>
+      <div class="desc">MAQ1/MAQ2/MAQ3/MAQ5 · 13 linhas · 29/07–17/11</div>
+    </div>
+    <span class="freq">≈411 peças</span>
   </div>
 </div>
-  <p class="section-note" style="margin-top:14px;max-width:none;">As 5 causas identificadas somam ≈24.562 peças. Além disso, ≈4.115 peças (224 linhas) abaixo do Esperado sem nenhuma OBSERVAÇÃO lançada.</p>
-</section>
-<section id="issues">
+  <p class="section-note" style="margin-top:14px;max-width:none;">As 6 famílias de causa identificadas somam ≈25.744 peças. Além disso, ≈5.324 peças (301 linhas) abaixo do Esperado sem nenhuma OBSERVAÇÃO lançada no período fechado.</p>
+</section><section id="issues">
   <div class="section-head">
     <h2>O que não está batendo</h2>
-    <p class="section-note">Itens de qualidade de dado e de parada não programada identificados direto na planilha, recalculados do zero nesta checagem (08/12/2026).</p>
+    <p class="section-note">Itens de qualidade de dado e de parada não programada identificados direto na planilha, recalculados do zero nesta checagem (09/12).</p>
   </div>
 <div>
 <div class="issue">
-      <span class="sev"><span class="pill good">resolvido parcialmente — estagnação rompida</span></span>
-      <div>
-        <span class="loc">Após 5 checagens seguidas (03 a 07/12) travadas em 02/12, esta checagem (08/12) encontrou apontamento novo: janela fechada avançou para 03/12 e há linhas adicionais (ainda parciais) até 07/12</span>
-        <h4>A planilha voltou a receber apontamento</h4>
-        <p>Nas checagens de 03 a 07/12, nenhuma das 5 máquinas recebia linha nova além de 02/12. Nesta checagem, MAQ1, MAQ2, MAQ3 e MAQ5 têm linhas até 07/12 (MAQ4 segue sem nenhuma linha desde 01/12). Os dias 04, 05 e 07/12 ainda têm poucas linhas por máquina (apontamento incompleto, Realizado em branco em vários blocos de hora) — por isso a janela "fechada" usada nos KPIs, tabela e gráficos deste painel vai só até 03/12; 04–07/12 ficam de fora até o apontamento desses dias ficar completo.</p>
-        <p class="impact"><b>Impacto:</b> positivo — o travamento de quase uma semana foi rompido. Mesmo assim, confirmar com o chão de fábrica se o apontamento de 04/12 em diante vai ser completado retroativamente ou se ficará permanentemente incompleto.</p>
-      </div>
-    </div>
-<div class="issue">
       <span class="sev"><span class="pill warn">aberto — intermitente</span></span>
       <div>
-        <span class="loc">MAQ4 — última linha real em 01/12/2026; nenhuma linha nova em 02, 03, 04, 05 ou 07/12 (7 dias de calendário até esta checagem)</span>
-        <h4>MAQ4 alterna dias inteiros sem produção com dias cheios, sem padrão estável</h4>
-        <p>A MAQ4 segue com a mesma lacuna já observada nas checagens anteriores: nenhuma linha desde 01/12. Olhando o período completo, a MAQ4 já teve lacunas de até 13 dias corridos (30/09–14/10), então os 7 dias atuais ainda não são um recorde — mas, combinados com o fato de nenhuma outra máquina ter parado por tanto tempo, reforça a suspeita de que a MAQ4 opera sob demanda intermitente real, não por falha de apontamento.</p>
+        <span class="loc">MAQ4 — última linha real em 01/12/2026; nenhuma linha nova até hoje (09/12, 8 dias de calendário)</span>
+        <h4>MAQ4 segue sem nenhum apontamento desde 01/12</h4>
+        <p>A MAQ4 não recebe nenhuma linha (nem placeholder) desde 01/12. Olhando o período fechado completo, a MAQ4 já teve lacunas de até 13 dias corridos (30/09–14/10), então os 8 dias atuais ainda não são um recorde — mas reforça a suspeita de que a MAQ4 opera sob demanda intermitente real, ou que o apontamento dela está parado por outro motivo não comunicado.</p>
         <p class="impact"><b>Impacto:</b> confirmar com o supervisor da MAQ4 se a máquina está parada por falta de demanda, em manutenção não comunicada, ou se há uma falha de apontamento recorrente.</p>
       </div>
     </div>
-    <div class="issue">
+<div class="issue">
       <span class="sev"><span class="pill warn">aberto</span></span>
       <div>
-        <span class="loc">MAQ1 (1) MAQ2 (4) MAQ3 (1) MAQ4 (10) MAQ5 (96) — 112 pares no total, o mais antigo na MAQ2 desde 28/07</span>
+        <span class="loc">MAQ1 (1) MAQ2 (4) MAQ3 (9) MAQ4 (10) MAQ5 (143) — 167 pares no total, o mais antigo na MAQ2 desde 28/07</span>
         <h4>Horário sobreposto com produção duplicada, concentrado na MAQ5</h4>
-        <p>112 pares de linhas com INÍCIO/FIM sobrepostos no mesmo dia e máquina, recalculados do zero nesta checagem. A grande maioria está na MAQ5 (96), onde o mesmo bloco de hora aparece lançado duas vezes com SKUs/moldes diferentes (produção em paralelo registrada como se fosse sequencial) — um padrão estrutural, não um erro pontual. A pendência mais antiga do painel está na MAQ2, desde 28/07 (133 dias em aberto).</p>
-        <p class="impact"><b>Impacto:</b> infla Esperado/Realizado brutos exibidos na tabela por máquina, principalmente na MAQ5. Confirmar com os supervisores se a MAQ5 realmente opera com dois moldes/SKUs em paralelo no mesmo período — se sim, padronizar o apontamento para registrar isso explicitamente em vez de duplicar o bloco de hora.</p>
+        <p>167 pares de linhas com INÍCIO/FIM sobrepostos no mesmo dia e máquina, recalculados do zero nesta checagem (134 dias de janela fechada, antes eram contados só até 03/12 — por isso o total subiu em relação à checagem anterior). A grande maioria está na MAQ5 (143), onde o mesmo bloco de hora aparece lançado duas vezes com pequenas diferenças de arredondamento (ex.: 30/11, bloco 05:30–14:00 duplicado, um dos lançamentos ainda com um Esperado negativo incoerente de -973 num bloco) — um padrão estrutural, não um erro pontual. A pendência mais antiga do painel está na MAQ2, desde 28/07 (134 dias em aberto).</p>
+        <p class="impact"><b>Impacto:</b> infla Esperado/Realizado brutos exibidos na tabela por máquina e nos quadros individuais, principalmente na MAQ5 (ex.: dia 30/11 chega a 220% de eficiência isolada). Confirmar com os supervisores se a MAQ5 realmente opera com dois moldes/SKUs em paralelo no mesmo período — se sim, padronizar o apontamento; e corrigir o valor de Esperado negativo de 30/11 na planilha.</p>
       </div>
     </div>
     <div class="issue">
       <span class="sev"><span class="pill neutral">aberto — estrutural</span></span>
       <div>
-        <span class="loc">224 linhas com Realizado abaixo do Esperado (perda ≥ 1 peça) e nenhuma OBSERVAÇÃO lançada</span>
+        <span class="loc">301 linhas com Realizado abaixo do Esperado (perda ≥ 1 peça) e nenhuma OBSERVAÇÃO lançada</span>
         <h4>Parte da perda não tem causa raiz registrada</h4>
-        <p>224 horas-linha abaixo do Esperado (≈16.4% da perda total do período, ≈4.115 peças) não têm nenhum texto na coluna OBSERVAÇÃO explicando o motivo.</p>
+        <p>301 horas-linha abaixo do Esperado (≈17,1% da perda total do período fechado, ≈5.324 peças) não têm nenhum texto na coluna OBSERVAÇÃO explicando o motivo.</p>
         <p class="impact"><b>Impacto:</b> sem causa raiz, essas horas não entram em nenhuma das "Principais causas de perda" e dificultam priorizar ação de melhoria. Reforçar com os operadores que toda hora abaixo do Esperado deve vir com uma OBSERVAÇÃO, mesmo que breve.</p>
       </div>
     </div>
+    <div class="issue">
+      <span class="sev"><span class="pill neutral">aberto — menor</span></span>
+      <div>
+        <span class="loc">MAQ2 28/09 ("PEROBLEMA NA MANGUEIRA..."), MAQ2 28/10 ("TROCA MAQ 54"), MAQ4 01/12 ("BCIO ESFRIOU")</span>
+        <h4>Pequenos erros de digitação na coluna OBSERVAÇÃO</h4>
+        <p>Alguns textos de OBSERVAÇÃO têm erros de digitação que dificultam agrupar causas automaticamente (ex.: "PEROBLEMA" em vez de "PROBLEMA", "BCIO" em vez de "BICO", "MAQ 54" que não existe — provavelmente "MAQ 5" ou "MAQ 4"). Baixo impacto nos totais, mas vale padronizar.</p>
+        <p class="impact"><b>Impacto:</b> nenhum nos totais financeiros; reduz a precisão do agrupamento automático de causas.</p>
+      </div>
+    </div>
   </div>
-</section>
-<section id="reco">
+</section><section id="reco">
   <div class="section-head">
     <h2>Recomendações</h2>
     <p class="section-note">Agrupadas por onde o esforço rende mais rápido.</p>
@@ -1050,34 +1074,33 @@ footer a{color:var(--text-dim);text-decoration:underline;}
 <div class="reco-cols">
 <div class="reco-card">
       <span class="tag">Chão de fábrica — dados e reincidências</span>
-      <h3>Completar o apontamento de 04 a 07/12</h3>
+      <h3>Fechar a lacuna da MAQ4 e da MAQ5</h3>
       <ul>
-        <li>A planilha voltou a receber linhas após 5 checagens travadas em 02/12 — confirmar se 04, 05 e 07/12 (ainda parciais) serão completados ou se ficam assim, e investigar por que a MAQ4 continua sem nenhuma linha desde 01/12.</li>
-        <li>Investigar com a MAQ5 se o padrão de dois lançamentos por bloco de hora (96 pares de horário sobreposto) é produção em paralelo real ou duplicação de apontamento.</li>
-        <li>Investigar com a manutenção por que o dia 01/10 (48,7%) foi o pior do período completo.</li>
+        <li>Investigar por que a MAQ4 continua sem nenhuma linha desde 01/12 (8 dias) — falta de demanda, manutenção não comunicada ou falha de apontamento.</li>
+        <li>Investigar com a MAQ5 se o padrão de dois lançamentos por bloco de hora (143 pares de horário sobreposto) é produção em paralelo real ou duplicação de apontamento, e corrigir o Esperado negativo de 30/11.</li>
+        <li>Completar retroativamente o apontamento de 08/12 na MAQ2 (31% das linhas com Realizado em branco), que hoje distorce o "pior dia" do painel.</li>
       </ul>
     </div>
     <div class="reco-card">
       <span class="tag">Integridade dos dados</span>
       <h3>Antes de confiar nos totais</h3>
       <ul>
-        <li>Padronizar o apontamento de produção em paralelo na MAQ5 — 96 dos 112 pares de horário sobreposto do período estão nela; a pendência mais antiga do painel está na MAQ2 desde 28/07 (133 dias em aberto).</li>
-        <li>Reforçar com os operadores que toda hora sem Realizado deve receber uma OBSERVAÇÃO — ainda há 224 linhas abaixo do Esperado sem nenhuma observação lançada no período.</li>
-        <li>Exigir que qualquer parada de máquina (como a intermitência da MAQ4) seja registrada com ao menos uma linha na planilha, mesmo que em branco, com uma OBSERVAÇÃO indicando o motivo.</li>
+        <li>Padronizar o apontamento de produção em paralelo na MAQ5 — 143 dos 167 pares de horário sobreposto do período estão nela; a pendência mais antiga do painel está na MAQ2 desde 28/07 (134 dias em aberto).</li>
+        <li>Reforçar com os operadores que toda hora sem Realizado deve receber uma OBSERVAÇÃO — ainda há 301 linhas abaixo do Esperado sem nenhuma observação lançada no período.</li>
+        <li>Padronizar a grafia da OBSERVAÇÃO (ex.: "PEROBLEMA", "BCIO ESFRIOU") para que o agrupamento automático de causas funcione melhor.</li>
       </ul>
     </div>
     <div class="reco-card">
       <span class="tag">Capacidade produtiva</span>
       <h3>Onde ganhar throughput</h3>
       <ul>
-        <li><b>MAQ5</b> (101,4%) lidera o período completo, mas puxado por produção em paralelo possivelmente mal registrada (ver "O que não está batendo") — confirmar o número real antes de usar como referência.</li>
+        <li><b>MAQ5</b> (101,2%) lidera o período fechado — mas puxado por produção em paralelo possivelmente mal registrada (ver "O que não está batendo"), confirmar o número real antes de usar como referência.</li>
         <li><b>MAQ2</b> opera normalmente desde 25/09 (fim da manutenção de canhão/rosca), há mais de dois meses, sem sequelas de desempenho — bom sinal de que a manutenção resolveu o problema original.</li>
-        <li><b>MAQ1</b> é a máquina com menor eficiência do período completo (86,2%) — priorizar a investigação de "Operador (atraso/ausência/saúde)", uma das maiores causas de perda do período.</li>
+        <li><b>MAQ1</b> é a máquina com menor eficiência do período fechado (85,5%) — priorizar a investigação das causas "Rosca/bico/canhão/temperatura" e "Operador (atraso/ausência/saúde)", as maiores causas de perda do período.</li>
       </ul>
     </div>
   </div>
-</section>
-<section id="monitor">
+</section><section id="monitor">
   <div class="section-head">
     <h2>Plano de monitoramento contínuo</h2>
     <p class="section-note">Cadência sugerida para acompanhar a evolução sem esperar o fechamento do mês.</p>
@@ -1086,32 +1109,31 @@ footer a{color:var(--text-dim);text-decoration:underline;}
 <div class="plan-card">
       <span class="freq">A cada hora</span>
       <h3>Apontamento no ato</h3>
-      <p>Operador registra SKU/Esperado/Realizado/Observação ao fechar o bloco de hora, inclusive em paradas e changeovers, e nunca deixa Realizado vazio sem OBSERVAÇÃO. Preencher INÍCIO e FIM sempre com um horário, nunca com texto livre, e nunca criar a linha de horário sem preencher o resto.</p>
+      <p>Operador registra SKU/Esperado/Realizado/Observação ao fechar o bloco de hora, inclusive em paradas e changeovers, e nunca deixa Realizado vazio sem OBSERVAÇÃO. Preencher INÍCIO e FIM sempre com um horário, nunca com texto livre.</p>
     </div>
     <div class="plan-card">
       <span class="freq">Diário</span>
       <h3>Revisão de exceções</h3>
-      <p>Supervisor revisa linhas com Esperado lançado e Realizado em branco sem OBSERVAÇÃO, e turnos sem nenhum apontamento. Prioridade desta checagem: completar o apontamento de 04 a 07/12 e confirmar com a MAQ4 o padrão real de operação.</p>
+      <p>Supervisor revisa linhas com Esperado lançado e Realizado em branco sem OBSERVAÇÃO, e turnos sem nenhum apontamento. Prioridade desta checagem: completar o apontamento de 08/12 na MAQ2 e confirmar com a MAQ4 o motivo da parada desde 01/12.</p>
     </div>
     <div class="plan-card">
       <span class="freq">Até confirmação</span>
       <h3>Padronizar apontamento em paralelo</h3>
-      <p>Confirmar com os supervisores da MAQ5 se os blocos de hora duplicados representam produção em paralelo real (dois moldes/SKUs simultâneos) e, se sim, padronizar como isso é registrado na planilha.</p>
+      <p>Confirmar com os supervisores da MAQ5 se os blocos de hora duplicados representam produção em paralelo real (dois moldes/SKUs simultâneos) e, se sim, padronizar como isso é registrado na planilha; corrigir o Esperado negativo de 30/11.</p>
     </div>
     <div class="plan-card">
       <span class="freq">Semanal</span>
       <h3>Horários sobrepostos</h3>
-      <p>Revisar com os supervisores os 112 pares de horário sobreposto do período (96 só na MAQ5) e padronizar o apontamento de troca de turno/molde e produção em paralelo.</p>
+      <p>Revisar com os supervisores os 167 pares de horário sobreposto do período fechado (143 só na MAQ5) e padronizar o apontamento de troca de turno/molde e produção em paralelo.</p>
     </div>
     <div class="plan-card">
       <span class="freq">Mensal</span>
       <h3>Acompanhar o fechamento de Dezembro 2026</h3>
-      <p>Acompanhar se Dezembro repete o padrão de queda observado em Novembro assim que o apontamento de 04/12 em diante for completado, e revisitar os totais do período completo nessa altura.</p>
+      <p>Revisitar os totais do período fechado quando o apontamento de dezembro estiver completo, e comparar com o padrão de novembro.</p>
     </div>
   </div>
-</section>
-<footer>
-Fonte: planilha do Google Sheets informada pelo usuário (abas MAQ1–MAQ5), baixada como XLSX via conector do Google Drive e lida célula a célula direto do arquivo (sem leitura resumida) nesta execução (08/12/2026 às 07:19, horário de Brasília). Todos os totais deste painel foram recalculados do zero nesta checagem, sem reaproveitar números de execuções anteriores. Dados anteriores a 27/07/2026 continuam descartados a pedido do usuário (nenhuma linha anterior a essa data foi encontrada nas 5 abas nesta leitura). A MAQ2 esteve parada para manutenção programada de canhão e rosca entre 17/08 e 24/09/2026 (retorno na data prevista, sem atraso) e opera normalmente desde 25/09, há mais de dois meses. Totais por máquina, KPIs, tendência diária e causas contam só horas com Esperado lançado (Realizado em branco conta como zero); o gráfico de peças por dia soma todo o Realizado, com ou sem Esperado. A janela fechada analisada vai até 03/12 — há linhas novas em MAQ1, MAQ2, MAQ3 e MAQ5 até 07/12 nesta checagem, mas 04, 05 e 07/12 estão com apontamento incompleto (poucas linhas por máquina, Realizado em branco em vários blocos) e por isso ficam fora dos números fechados; a MAQ4 não recebe nenhuma linha desde 01/12. A varredura de horários sobrepostos encontrou 112 pares (MAQ1 (1) MAQ2 (4) MAQ3 (1) MAQ4 (10) MAQ5 (96)). Painel recalculado do zero a cada execução, direto da planilha.
+</section><footer>
+Fonte: planilha do Google Sheets informada pelo usuário (abas MAQ1–MAQ5), baixada como XLSX via conector do Google Drive e lida célula a célula direto do arquivo (sem leitura resumida) nesta execução (09/12/2026 às 07:21, horário de Brasília). Todos os totais deste painel foram recalculados do zero nesta checagem, sem reaproveitar números de execuções anteriores. Dados anteriores a 27/07/2026 continuam descartados a pedido do usuário (nenhuma linha anterior a essa data foi encontrada nas 5 abas nesta leitura). A MAQ2 esteve parada para manutenção programada de canhão e rosca entre 17/08 e 24/09/2026 (retorno na data prevista, sem atraso) e opera normalmente desde 25/09, há mais de dois meses — por isso entra nos agregados como uma máquina ativa normal. Totais por máquina, KPIs, tendência diária, causas e comparação mensal contam só horas com Esperado lançado (Realizado em branco conta como zero); o gráfico de peças por dia soma todo o Realizado lançado. A janela fechada analisada vai de 27/07 até 08/12 — hoje (09/12) tem apontamento parcial (poucas linhas lançadas até as 07:21) e fica fora dos números fechados. A varredura de horários sobrepostos encontrou 167 pares (MAQ1 (1) MAQ2 (4) MAQ3 (9) MAQ4 (10) MAQ5 (143)). Painel recalculado do zero a cada execução, direto da planilha.
 </footer>
 </div><script>
 (function(){
