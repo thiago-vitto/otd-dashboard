@@ -8,651 +8,390 @@
 <body>
 <div class="wrap">
 <header class="top">
-  <div class="header-top-row">
-    <span class="eyebrow">Chão de fábrica · Injeção plástica</span>
-    <span class="updated-badge"><span class="dot"></span>Última atualização: <b>23/12/2026 às 07:11</b> (horário de Brasília)</span>
-  </div>
-  <h1 class="title">Diagnóstico do apontamento horário</h1>
-  <p class="subtitle">Leitura da planilha de produção hora a hora (5 máquinas, operadores, moldes) — janela do mês civil corrente, recalculada do zero a cada checagem.</p>
-  <div class="meta-row">
-    <span>Período analisado: <b>Dezembro/2026 — 01/12 a 23/12</b> (recesso de fim de ano desde 23/12 às 12h). Janela reinicia automaticamente no dia 1º de cada mês. <b>A planilha não recebe nenhuma linha nova desde 15/12</b> — hoje, 23/12, é o 8º dia corrido seguido sem apontamento em nenhuma das 5 máquinas. Como hoje também é o dia do recesso (meio período, fábrica para às 12h e só volta no ano que vem), não é possível saber, só com os dados, se a fábrica já tinha reduzido ritmo antes do recesso oficial ou se é uma falha de apontamento que antecede o recesso em uma semana inteira. 13 dias com dado no mês (01/12 a 15/12, incluindo sábados 05/12 e 12/12).</span>
-    <span>Abas cobertas: <b>MAQ1–MAQ5</b> (5 máquinas ativas)</span>
-    <span>Achados desta checagem: nenhuma linha nova entrou na planilha desde 15/12 — a lacuna de apontamento chega a <b>8 dias corridos (16 a 23/12)</b>, dos quais 16, 17, 18, 19, 21 e 22/12 são dias úteis/sábado totalmente zerados (20/12 é domingo, sem turno esperado) e hoje, 23/12, é o dia do recesso (meio período por desenho, também sem nenhum apontamento). A perda total do mês com dado real é de <b>6.907 peças</b> (eficiência de 85,2%). A <b>MAQ2</b> segue como a máquina que mais perdeu peças no mês (eficiência 72,5%). Recomenda-se escalar a lacuna de apontamento para a liderança da fábrica — já é mais de uma semana sem qualquer registro novo, mesmo antes do recesso começar.</span>
-  </div>
+<div class="header-top-row">
+  <span class="eyebrow">Injeção · Apontamento Horário</span>
+  <span class="updated-badge"><span class="dot"></span>Última atualização: <b>24/12/2026 07:18</b> (horário de Brasília)</span>
+</div>
+<h1 class="title">Diagnóstico de Produção — Injeção Plástica</h1>
+<p class="subtitle">Dezembro/2026 — 01/12 a 22/12 com apontamento; recesso de fim de ano desde 23/12 às 12:00 até 31/12.</p>
+<div class="meta-row">
+  <span>Janela: <b>01/12 a 24/12/2026</b> (mês civil corrente)</span>
+  <span>Máquinas: <b>MAQ1 a MAQ5</b> (5 ativas)</span>
+  <span>Fonte: <b>Hora-Hora Injeção</b> (Google Sheets)</span>
+</div>
 </header>
 <section id="kpis">
-  <div class="section-head">
-    <h2>Panorama geral</h2>
-    <p class="section-note">Números recalculados direto das células da planilha nesta checagem (23/12/2026 às 07:11), só para o mês corrente.</p>
-  </div>
+<div class="section-head">
+  <h2>Visão geral do mês</h2>
+  <p class="section-note">Mês civil corrente. 13 dias com apontamento (01–15/12); 16–22/12 sem nenhum registro (anomalia, não é recesso); recesso de fim de ano desde 23/12 12h.</p>
+</div>
 <div class="kpi-grid">
-<div class="kpi good">
-  <span class="label">Janela analisada</span>
-  <span class="kpi-value">Dezembro/2026</span>
-  <span class="kpi-sub">13 dias com dado no mês (01/12 a 15/12, incluindo sábados 05/12 e 12/12), nas 5 máquinas ativas. 16/12 a 22/12 sem nenhum apontamento (anomalia confirmada, dias com turno esperado), 20/12 (domingo) sem turno esperado, e hoje 23/12 é o dia do recesso (meio período, também sem apontamento). Exclui linhas de ALMOÇO / JANTA / TROCA / VERSÃO / PARADA e linhas sem valor numérico.</span>
-</div>
-<div class="kpi warn">
-  <span class="label">Perda total no mês</span>
-  <span class="kpi-value">6.907 peças</span>
-  <span class="kpi-sub">Soma de Esperado − Realizado das 5 máquinas, só nos dias com dado real (01/12 a 15/12). Sem alteração frente à checagem anterior — nenhuma linha nova na planilha desde 15/12. Causas identificadas na coluna OBSERVAÇÃO — ver "Principais causas de perda".</span>
-</div>
-<div class="kpi crit">
-  <span class="label">Pior dia do mês</span>
-  <span class="kpi-value">08/12 — 53,1%</span>
-  <span class="kpi-sub">Esperado≈2.337, Realizado≈1.242 (-1.095 peças). Quase toda a perda do dia vem da MAQ2 (observação ATESTADO, ≈1.044 peças, turno inteiro perdido). Cálculo exclui 16/12 a 23/12 (recesso), sem dado lançado.</span>
-</div>
-<div class="kpi warn">
-  <span class="label">Pendência mais antiga</span>
-  <span class="kpi-value">MAQ3 — sem apontamento, desde 01/12</span>
-  <span class="kpi-sub">22 dias em aberto. MAQ3 não tem nenhuma linha lançada em 01/12 e 09/12 — ver "Inconsistências da planilha". A lacuna geral de todas as máquinas (desde 16/12) é mais recente, mas maior em impacto — ver "Inconsistências".</span>
-</div>
+  <div class="kpi warn">
+    <span class="label">Janela analisada</span>
+    <span class="kpi-value">13 dias</span>
+    <span class="kpi-sub">Dezembro/2026 · dados reais de 01 a 15/12</span>
+  </div>
+  <div class="kpi crit">
+    <span class="label">Perda total do mês</span>
+    <span class="kpi-value">6.907 pç</span>
+    <span class="kpi-sub">Esperado 45.445 − Realizado 38.537 (5 máquinas)</span>
+  </div>
+  <div class="kpi crit">
+    <span class="label">Pior dia do mês</span>
+    <span class="kpi-value">08/12</span>
+    <span class="kpi-sub">53,1% de eficiência — ATESTADO parou a MAQ2 o dia inteiro</span>
+  </div>
+  <div class="kpi warn">
+    <span class="label">Pendência mais antiga em aberto</span>
+    <span class="kpi-value">23 dias</span>
+    <span class="kpi-sub">MAQ3 sem nenhum apontamento em 01/12 e 09/12 — origem 01/12</span>
+  </div>
 </div>
 </section>
-<section id="machines">
-  <div class="section-head">
-    <h2>Desempenho por máquina — mês corrente</h2>
-    <p class="section-note">Soma de Esperado x Realizado de cada aba MAQ no mês corrente, ordenada da pior para a melhor eficiência.</p>
-  </div>
-  <div class="table-scroll">
-    <table>
-      <thead>
-        <tr><th>Máquina</th><th>Esperado</th><th>Realizado</th><th>Eficiência</th><th></th></tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>MAQ2</td><td class="num">9.537</td><td class="num">6.914</td><td class="num">72,5%</td>
-          <td><div class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width:72.5%;background:var(--warn);"></div></div> <span class="pill neutral">ver quadro individual</span></div></td>
-        </tr>
-        <tr>
-          <td>MAQ1</td><td class="num">10.911</td><td class="num">8.792</td><td class="num">80,6%</td>
-          <td><div class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width:80.6%;background:var(--warn);"></div></div> <span class="pill neutral">ver quadro individual</span></div></td>
-        </tr>
-        <tr>
-          <td>MAQ4</td><td class="num">12.798</td><td class="num">10.791</td><td class="num">84,3%</td>
-          <td><div class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width:84.3%;background:var(--warn);"></div></div> <span class="pill neutral">ver quadro individual</span></div></td>
-        </tr>
-        <tr>
-          <td>MAQ5</td><td class="num">6.107</td><td class="num">5.915</td><td class="num">96,8%</td>
-          <td><div class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width:96.8%;background:var(--good);"></div></div> <span class="pill neutral">ver quadro individual</span></div></td>
-        </tr>
-        <tr>
-          <td>MAQ3</td><td class="num">7.161</td><td class="num">7.196</td><td class="num">100,5%</td>
-          <td><div class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width:100.0%;background:var(--good);"></div></div> <span class="pill neutral">ver quadro individual</span></div></td>
-        </tr>
-        <tr class="total-row">
-          <td>Total (5 máquinas)</td><td class="num">46.515</td><td class="num">39.607</td><td class="num">85,2%</td>
-          <td></td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-  <p class="section-note" style="margin-top:14px;max-width:none;">Ranking do mês (pior → melhor): <b>MAQ2</b> (72,5%) <b>MAQ1</b> (80,6%) <b>MAQ4</b> (84,3%) <b>MAQ5</b> (96,8%) <b>MAQ3</b> (100,5%). As máquinas <b>MAQ2</b>, <b>MAQ1</b> e <b>MAQ4</b> seguem abaixo de 95% de eficiência; <b>MAQ5</b> e <b>MAQ3</b> superam os 95% no acumulado do mês. Ver "Principais causas de perda" e "Recomendações".</p>
-</section>
-<section id="trend">
-  <div class="section-head">
-    <h2>Tendência diária de eficiência — mês corrente</h2>
-    <p class="section-note">Eficiência combinada das 5 máquinas por dia, só no mês corrente, só exibindo dias em que pelo menos uma máquina tem Esperado lançado. Vermelho = eficiência &lt;70%; âmbar = 70–95%; verde = ≥95%. Domingos (06/12, 13/12, 20/12) aparecem em cinza tracejado — sem turno esperado. 16/12 a 22/12 aparecem em vermelho tracejado — dias com turno esperado e zero apontamento (anomalia confirmada). Hoje, 23/12, aparece em cinza tracejado com opacidade reduzida — dia do recesso (meio período por desenho), não é tratado como nova anomalia.</p>
-  </div>
-  <div class="table-scroll" style="padding:6px 18px;overflow-x:auto;">
-<div class="trend-row" style="min-width:1000px;">
-  <div class="trend-col">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:95.8%;background:var(--good);"></div></div>
-    <span class="trend-value">95,8%</span>
-    <span class="trend-label">01/12</span>
-    <span class="trend-flag"></span>
-  </div>
-  <div class="trend-col">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:95.4%;background:var(--good);"></div></div>
-    <span class="trend-value">95,4%</span>
-    <span class="trend-label">02/12</span>
-    <span class="trend-flag"></span>
-  </div>
-  <div class="trend-col">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:94.7%;background:var(--warn);"></div></div>
-    <span class="trend-value">94,7%</span>
-    <span class="trend-label">03/12</span>
-    <span class="trend-flag"></span>
-  </div>
-  <div class="trend-col">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:73.0%;background:var(--warn);"></div></div>
-    <span class="trend-value">73,0%</span>
-    <span class="trend-label">04/12</span>
-    <span class="trend-flag"></span>
-  </div>
-  <div class="trend-col">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:100.0%;background:var(--good);"></div></div>
-    <span class="trend-value">100,0%</span>
-    <span class="trend-label">05/12</span>
-    <span class="trend-flag"></span>
-  </div>
-  <div class="trend-col" style="opacity:.55;">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:4%;background:var(--text-dim);border:1px dashed var(--line);"></div></div>
-    <span class="trend-value">&mdash;</span>
-    <span class="trend-label">06/12</span>
-    <span class="trend-flag">domingo</span>
-  </div>
-  <div class="trend-col">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:73.4%;background:var(--warn);"></div></div>
-    <span class="trend-value">73,4%</span>
-    <span class="trend-label">07/12</span>
-    <span class="trend-flag"></span>
-  </div>
-  <div class="trend-col">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:53.1%;background:var(--crit);"></div></div>
-    <span class="trend-value">53,1%</span>
-    <span class="trend-label">08/12</span>
-    <span class="trend-flag"></span>
-  </div>
-  <div class="trend-col">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:70.3%;background:var(--warn);"></div></div>
-    <span class="trend-value">70,3%</span>
-    <span class="trend-label">09/12</span>
-    <span class="trend-flag"></span>
-  </div>
-  <div class="trend-col">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:87.0%;background:var(--warn);"></div></div>
-    <span class="trend-value">87,0%</span>
-    <span class="trend-label">10/12</span>
-    <span class="trend-flag"></span>
-  </div>
-  <div class="trend-col">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:68.5%;background:var(--crit);"></div></div>
-    <span class="trend-value">68,5%</span>
-    <span class="trend-label">11/12</span>
-    <span class="trend-flag"></span>
-  </div>
-  <div class="trend-col">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:100.0%;background:var(--good);"></div></div>
-    <span class="trend-value">100,0%</span>
-    <span class="trend-label">12/12</span>
-    <span class="trend-flag"></span>
-  </div>
-  <div class="trend-col" style="opacity:.55;">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:4%;background:var(--text-dim);border:1px dashed var(--line);"></div></div>
-    <span class="trend-value">&mdash;</span>
-    <span class="trend-label">13/12</span>
-    <span class="trend-flag">domingo</span>
-  </div>
-  <div class="trend-col">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:100.0%;background:var(--good);"></div></div>
-    <span class="trend-value">100,1%</span>
-    <span class="trend-label">14/12</span>
-    <span class="trend-flag"></span>
-  </div>
-  <div class="trend-col">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:96.6%;background:var(--good);"></div></div>
-    <span class="trend-value">96,6%</span>
-    <span class="trend-label">15/12</span>
-    <span class="trend-flag"></span>
-  </div>
-  <div class="trend-col" style="opacity:.60;">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:4%;background:var(--crit);border:1px dashed var(--crit);"></div></div>
-    <span class="trend-value">&mdash;</span>
-    <span class="trend-label">16/12</span>
-    <span class="trend-flag">sem dado</span>
-  </div>
-  <div class="trend-col" style="opacity:.60;">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:4%;background:var(--crit);border:1px dashed var(--crit);"></div></div>
-    <span class="trend-value">&mdash;</span>
-    <span class="trend-label">17/12</span>
-    <span class="trend-flag">sem dado</span>
-  </div>
-  <div class="trend-col" style="opacity:.60;">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:4%;background:var(--crit);border:1px dashed var(--crit);"></div></div>
-    <span class="trend-value">&mdash;</span>
-    <span class="trend-label">18/12</span>
-    <span class="trend-flag">sem dado</span>
-  </div>
-  <div class="trend-col" style="opacity:.60;">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:4%;background:var(--crit);border:1px dashed var(--crit);"></div></div>
-    <span class="trend-value">&mdash;</span>
-    <span class="trend-label">19/12</span>
-    <span class="trend-flag">sem dado</span>
-  </div>
-  <div class="trend-col" style="opacity:.55;">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:4%;background:var(--text-dim);border:1px dashed var(--line);"></div></div>
-    <span class="trend-value">&mdash;</span>
-    <span class="trend-label">20/12</span>
-    <span class="trend-flag">domingo</span>
-  </div>
-  <div class="trend-col" style="opacity:.60;">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:4%;background:var(--crit);border:1px dashed var(--crit);"></div></div>
-    <span class="trend-value">&mdash;</span>
-    <span class="trend-label">21/12</span>
-    <span class="trend-flag">sem dado</span>
-  </div>
-  <div class="trend-col" style="opacity:.60;">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:4%;background:var(--crit);border:1px dashed var(--crit);"></div></div>
-    <span class="trend-value">&mdash;</span>
-    <span class="trend-label">22/12</span>
-    <span class="trend-flag">sem dado</span>
-  </div>
-  <div class="trend-col" style="opacity:.55;">
-    <div class="trend-bar-wrap"><div class="trend-bar" style="height:4%;background:var(--text-dim);border:1px dashed var(--line);"></div></div>
-    <span class="trend-value">&mdash;</span>
-    <span class="trend-label">23/12 (hoje)</span>
-    <span class="trend-flag">recesso 12h — parcial</span>
-  </div>
+<section id="por-maquina">
+<div class="section-head">
+  <h2>Desempenho por máquina no mês</h2>
+  <p class="section-note">Ordenado da pior para a melhor eficiência. MAQ2 concentra a maior perda do mês.</p>
 </div>
-  </div>
-</section>
-<section id="volume">
-  <div class="section-head">
-    <h2>Volume diário — todas as máquinas (mês corrente)</h2>
-    <p class="section-note">Peças Realizado por dia somadas nas 5 máquinas, só mês corrente, linha + área. Dias sem nenhuma linha lançada aparecem como lacuna ("sem dado") — fins de semana (círculo tracejado cinza), 16/12 a 22/12 (anomalia confirmada, círculos tracejados vermelhos) e hoje 23/12 (recesso desde 12h, círculo tracejado cinza).</p>
-  </div>
-  <div class="volume-card">
-    <div class="volume-head-row">
-      <h3>Volume diário — todas as máquinas</h3>
-      <span class="pill crit">16/12 a 22/12: 6 dias úteis/sábado com turno esperado e zero apontamento — 8 dias corridos sem nenhuma linha nova até o recesso</span>
-    </div>
-    <div class="volume-chart-wrap">
-<svg class="volume-svg" viewBox="0 0 640 220" role="img" aria-label="Peças produzidas por dia, mês corrente">
-<line class="gridline" x1="50.0" y1="190.0" x2="620.0" y2="190.0"></line>  <text class="axis-label" x="44.0" y="193.0" text-anchor="end">0</text><line class="gridline" x1="50.0" y1="147.5" x2="620.0" y2="147.5"></line>  <text class="axis-label" x="44.0" y="150.5" text-anchor="end">2.000</text><line class="gridline" x1="50.0" y1="105.0" x2="620.0" y2="105.0"></line>  <text class="axis-label" x="44.0" y="108.0" text-anchor="end">4.000</text><line class="gridline" x1="50.0" y1="62.5" x2="620.0" y2="62.5"></line>  <text class="axis-label" x="44.0" y="65.5" text-anchor="end">6.000</text><line class="gridline" x1="50.0" y1="20.0" x2="620.0" y2="20.0"></line>  <text class="axis-label" x="44.0" y="23.0" text-anchor="end">8.000</text>
-<path class="area" d="M50.0,190.0 50.0,42.6 75.9,135.4 101.8,145.3 127.7,164.9 153.6,180.3 205.5,154.3 231.4,163.6 257.3,99.8 283.2,41.2 309.1,135.2 335.0,184.7 386.8,111.7 412.7,69.3 412.7,190.0 Z"></path>
-<path class="line" d="M50.0,42.6 L75.9,135.4 L101.8,145.3 L127.7,164.9 L153.6,180.3 L205.5,154.3 L231.4,163.6 L257.3,99.8 L283.2,41.2 L309.1,135.2 L335.0,184.7 L386.8,111.7 L412.7,69.3"></path>
-<text class="axis-label" x="50.0" y="210" text-anchor="middle">01/12</text><text class="axis-label" x="179.5" y="210" text-anchor="middle">06/12</text><text class="axis-label" x="335.0" y="210" text-anchor="middle">12/12</text><text class="axis-label" x="490.5" y="210" text-anchor="middle">18/12</text><text class="axis-label" x="620.0" y="210" text-anchor="middle">23/12</text>
-<text class="direct-label dim" x="283.2" y="32.7" text-anchor="middle">7.002 (pico)</text>
-<line class="crosshair" id="vol-crosshair" x1="50.0" y1="15" x2="620.0" y2="192"></line>
-<circle class="pt" cx="50.0" cy="42.6" r="4"></circle><circle class="pt" cx="75.9" cy="135.4" r="4"></circle><circle class="pt" cx="101.8" cy="145.3" r="4"></circle><circle class="pt" cx="127.7" cy="164.9" r="4"></circle><circle class="pt" cx="153.6" cy="180.3" r="4"></circle><circle class="pt" cx="205.5" cy="154.3" r="4"></circle><circle class="pt" cx="231.4" cy="163.6" r="4"></circle><circle class="pt" cx="257.3" cy="99.8" r="4"></circle><circle class="pt" cx="283.2" cy="41.2" r="4"></circle><circle class="pt" cx="309.1" cy="135.2" r="4"></circle><circle class="pt" cx="335.0" cy="184.7" r="4"></circle><circle class="pt" cx="386.8" cy="111.7" r="4"></circle><circle class="pt" cx="412.7" cy="69.3" r="4"></circle><circle cx="179.5" cy="190.0" r="6" fill="none" stroke="var(--text-dim)" stroke-width="2" stroke-dasharray="3 2" opacity="0.9"></circle><circle cx="360.9" cy="190.0" r="6" fill="none" stroke="var(--text-dim)" stroke-width="2" stroke-dasharray="3 2" opacity="0.9"></circle><circle cx="438.6" cy="190.0" r="6" fill="none" stroke="var(--crit)" stroke-width="2" stroke-dasharray="3 2" opacity="0.9"></circle><circle cx="464.5" cy="190.0" r="6" fill="none" stroke="var(--crit)" stroke-width="2" stroke-dasharray="3 2" opacity="0.9"></circle><circle cx="490.5" cy="190.0" r="6" fill="none" stroke="var(--crit)" stroke-width="2" stroke-dasharray="3 2" opacity="0.9"></circle><circle cx="516.4" cy="190.0" r="6" fill="none" stroke="var(--crit)" stroke-width="2" stroke-dasharray="3 2" opacity="0.9"></circle><circle cx="542.3" cy="190.0" r="6" fill="none" stroke="var(--text-dim)" stroke-width="2" stroke-dasharray="3 2" opacity="0.9"></circle><circle cx="568.2" cy="190.0" r="6" fill="none" stroke="var(--crit)" stroke-width="2" stroke-dasharray="3 2" opacity="0.9"></circle><circle cx="594.1" cy="190.0" r="6" fill="none" stroke="var(--crit)" stroke-width="2" stroke-dasharray="3 2" opacity="0.9"></circle><circle cx="620.0" cy="190.0" r="6" fill="none" stroke="var(--text-dim)" stroke-width="2" stroke-dasharray="3 2" opacity="0.9"></circle>
-<circle class="pt-hit" data-date="Terça-feira 01/12/2026" data-value="6.935 peças" cx="50.0" cy="42.6" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 02/12/2026" data-value="2.570 peças" cx="75.9" cy="135.4" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 03/12/2026" data-value="2.103 peças" cx="101.8" cy="145.3" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 04/12/2026" data-value="1.180 peças" cx="127.7" cy="164.9" r="14"></circle><circle class="pt-hit" data-date="Sábado 05/12/2026" data-value="457 peças" cx="153.6" cy="180.3" r="14"></circle><circle class="pt-hit" data-date="Domingo 06/12/2026" data-value="sem turno esperado (domingo)" cx="179.5" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 07/12/2026" data-value="1.679 peças" cx="205.5" cy="154.3" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 08/12/2026" data-value="1.242 peças" cx="231.4" cy="163.6" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 09/12/2026" data-value="4.246 peças" cx="257.3" cy="99.8" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 10/12/2026" data-value="7.002 peças" cx="283.2" cy="41.2" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 11/12/2026" data-value="2.579 peças" cx="309.1" cy="135.2" r="14"></circle><circle class="pt-hit" data-date="Sábado 12/12/2026" data-value="250 peças" cx="335.0" cy="184.7" r="14"></circle><circle class="pt-hit" data-date="Domingo 13/12/2026" data-value="sem turno esperado (domingo)" cx="360.9" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 14/12/2026" data-value="3.685 peças" cx="386.8" cy="111.7" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 15/12/2026" data-value="5.679 peças" cx="412.7" cy="69.3" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 16/12/2026" data-value="sem nenhum apontamento (anomalia)" cx="438.6" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Quinta-feira 17/12/2026" data-value="sem nenhum apontamento (anomalia)" cx="464.5" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Sexta-feira 18/12/2026" data-value="sem nenhum apontamento (anomalia)" cx="490.5" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Sábado 19/12/2026" data-value="sem nenhum apontamento (anomalia)" cx="516.4" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Domingo 20/12/2026" data-value="sem turno esperado (domingo)" cx="542.3" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Segunda-feira 21/12/2026" data-value="sem nenhum apontamento (anomalia)" cx="568.2" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Terça-feira 22/12/2026" data-value="sem nenhum apontamento (anomalia)" cx="594.1" cy="190.0" r="14"></circle><circle class="pt-hit" data-date="Quarta-feira 23/12/2026 (hoje)" data-value="recesso desde 12h — meio período, sem apontamento até o momento desta checagem" cx="620.0" cy="190.0" r="14"></circle>
-</svg>
-<div class="volume-tooltip" id="vol-tooltip"><span class="d" id="vol-tooltip-date"></span><br><span class="v" id="vol-tooltip-value"></span></div>
-    </div>
-    <p class="volume-foot-note">Dias sem nenhuma linha lançada em nenhuma máquina aparecem como "sem dado": 06/12, 13/12 e 20/12 (domingos) e <b>16/12, 17/12, 18/12, 19/12, 21/12 e 22/12</b> (anomalia confirmada — nenhuma das 5 máquinas apontou nada). Hoje, 23/12, aparece com marcador tracejado cinza — dia do recesso (meio período por desenho a partir das 12h).</p>
-  </div>
-</section>
-<section id="month-compare">
-  <div class="section-head">
-    <h2>Comparação mês a mês</h2>
-    <p class="section-note">Os 2 meses fechados anteriores + o mês corrente (incompleto, até 23/12, já sob recesso). Única seção do painel que olha fora do mês corrente.</p>
-  </div>
 <div class="table-scroll">
-    <table>
-      <thead><tr><th>Mês</th><th>Esperado</th><th>Realizado</th><th>Eficiência</th></tr></thead>
-      <tbody>
-        <tr><td>Outubro/2026 (fechado)</td><td class="num">62.321</td><td class="num">56.204</td><td class="num">90,2%</td></tr>
-        <tr><td>Novembro/2026 (fechado)</td><td class="num">74.195</td><td class="num">62.791</td><td class="num">84,6%</td></tr>
-        <tr class="total-row"><td>Dezembro/2026 (parcial — recesso desde 23/12 12h)</td><td class="num">46.515</td><td class="num">39.607</td><td class="num">85,2%</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p class="section-note" style="margin-top:12px;max-width:none;">Leitura: 90,2% → 84,6% → 85,2%. Eficiência caiu de outubro para novembro e dezembro (parcial, só 13 dias com dado, todos antes do recesso) ficou no mesmo patamar de novembro — sem repetir a queda, mas sem recuperar outubro. Dezembro é o mês mais curto dos três por causa do recesso de fim de ano (fábrica para em 23/12 às 12h e só retoma em janeiro/2027, data de volta ainda não confirmada) — peças produzidas não são comparáveis entre os meses nesta linha, só a eficiência % é. Nenhum dado novo desde 15/12 (8 dias corridos sem apontamento até esta checagem).</p>
+<table>
+<thead><tr><th>Máquina</th><th class="num">Esperado</th><th class="num">Realizado</th><th class="num">Eficiência</th><th class="num">Peças perdidas</th></tr></thead>
+<tbody>
+<tr>
+  <td><b>MAQ2</b></td>
+  <td class="num">9.537</td>
+  <td class="num">6.914</td>
+  <td class="num"><span class="pill crit">72,5%</span></td>
+  <td class="num">2.623</td>
+</tr><tr>
+  <td><b>MAQ1</b></td>
+  <td class="num">10.911</td>
+  <td class="num">8.792</td>
+  <td class="num"><span class="pill warn">80,6%</span></td>
+  <td class="num">2.119</td>
+</tr><tr>
+  <td><b>MAQ4</b></td>
+  <td class="num">12.798</td>
+  <td class="num">10.791</td>
+  <td class="num"><span class="pill warn">84,3%</span></td>
+  <td class="num">2.008</td>
+</tr><tr>
+  <td><b>MAQ5</b></td>
+  <td class="num">5.037</td>
+  <td class="num">4.845</td>
+  <td class="num"><span class="pill good">96,2%</span></td>
+  <td class="num">193</td>
+</tr><tr>
+  <td><b>MAQ3</b></td>
+  <td class="num">7.161</td>
+  <td class="num">7.196</td>
+  <td class="num"><span class="pill good">100,5%</span></td>
+  <td class="num">−35</td>
+</tr>
+<tr class="total-row">
+  <td>TOTAL</td>
+  <td class="num">45.445</td>
+  <td class="num">38.537</td>
+  <td class="num">84,8%</td>
+  <td class="num">6.907</td>
+</tr>
+</tbody>
+</table>
+</div>
 </section>
-<section id="machine-cards">
-  <div class="section-head">
-    <h2>Quadros individuais por máquina</h2>
-    <p class="section-note">Peças Realizado/dia nos últimos dias úteis com dado do mês corrente (até 5), com linha de tendência ligando os dias com dado real. Barra verde = dia na média do mês da máquina ou acima; âmbar = abaixo da média. Sem nenhum dado novo desde 15/12, os quadros abaixo refletem só os dias reais de produção (01/12 a 15/12).</p>
-  </div>
-  <div class="machine-grid">
+<section id="tendencia-diaria">
+<div class="section-head">
+  <h2>Tendência diária de eficiência (%)</h2>
+  <p class="section-note">01 a 15/12 — únicos dias com apontamento no mês. Verde ≥ 85%, âmbar 65–85%, vermelho &lt; 65%. Sem barras de 16 a 24/12 (ver alerta abaixo).</p>
+</div>
+<div class="volume-card">
+<svg class="volume-svg" viewBox="0 0 640 166" role="img" aria-label="Eficiencia diaria">
+<line class="gridline" x1="10" y1="98.7" x2="630" y2="98.7" stroke-dasharray="2 3"/><line class="gridline" x1="10" y1="69.8" x2="630" y2="69.8" stroke-dasharray="2 3"/><line class="gridline" x1="10" y1="57.4" x2="630" y2="57.4" stroke-dasharray="2 3"/>
+<line x1="10" y1="140" x2="630" y2="140" stroke="var(--line)" stroke-width="1"/>
+<rect x="10.0" y="61.3" width="38.5" height="78.7" rx="3" fill="var(--good)"/><text class="axis-label" x="29.2" y="55.3" text-anchor="middle" font-size="10.5">95,3%</text><text class="axis-label" x="29.2" y="156.0" text-anchor="middle">01/12</text><rect x="58.5" y="61.4" width="38.5" height="78.6" rx="3" fill="var(--good)"/><text class="axis-label" x="77.7" y="55.4" text-anchor="middle" font-size="10.5">95,2%</text><text class="axis-label" x="77.7" y="156.0" text-anchor="middle">02/12</text><rect x="106.9" y="62.0" width="38.5" height="78.0" rx="3" fill="var(--good)"/><text class="axis-label" x="126.2" y="56.0" text-anchor="middle" font-size="10.5">94,4%</text><text class="axis-label" x="126.2" y="156.0" text-anchor="middle">03/12</text><rect x="155.4" y="79.7" width="38.5" height="60.3" rx="3" fill="var(--warn)"/><text class="axis-label" x="174.6" y="73.7" text-anchor="middle" font-size="10.5">73,0%</text><text class="axis-label" x="174.6" y="156.0" text-anchor="middle">04/12</text><rect x="203.8" y="57.4" width="38.5" height="82.6" rx="3" fill="var(--good)"/><text class="axis-label" x="223.1" y="51.4" text-anchor="middle" font-size="10.5">100,0%</text><text class="axis-label" x="223.1" y="156.0" text-anchor="middle">05/12</text><rect x="252.3" y="79.3" width="38.5" height="60.7" rx="3" fill="var(--warn)"/><text class="axis-label" x="271.5" y="73.3" text-anchor="middle" font-size="10.5">73,4%</text><text class="axis-label" x="271.5" y="156.0" text-anchor="middle">07/12</text><rect x="300.8" y="96.1" width="38.5" height="43.9" rx="3" fill="var(--crit)"/><text class="axis-label" x="320.0" y="90.1" text-anchor="middle" font-size="10.5">53,1%</text><text class="axis-label" x="320.0" y="156.0" text-anchor="middle">08/12</text><rect x="349.2" y="81.9" width="38.5" height="58.1" rx="3" fill="var(--warn)"/><text class="axis-label" x="368.5" y="75.9" text-anchor="middle" font-size="10.5">70,3%</text><text class="axis-label" x="368.5" y="156.0" text-anchor="middle">09/12</text><rect x="397.7" y="68.2" width="38.5" height="71.8" rx="3" fill="var(--good)"/><text class="axis-label" x="416.9" y="62.2" text-anchor="middle" font-size="10.5">87,0%</text><text class="axis-label" x="416.9" y="156.0" text-anchor="middle">10/12</text><rect x="446.2" y="83.4" width="38.5" height="56.6" rx="3" fill="var(--warn)"/><text class="axis-label" x="465.4" y="77.4" text-anchor="middle" font-size="10.5">68,5%</text><text class="axis-label" x="465.4" y="156.0" text-anchor="middle">11/12</text><rect x="494.6" y="57.4" width="38.5" height="82.6" rx="3" fill="var(--good)"/><text class="axis-label" x="513.8" y="51.4" text-anchor="middle" font-size="10.5">100,0%</text><text class="axis-label" x="513.8" y="156.0" text-anchor="middle">12/12</text><rect x="543.1" y="57.3" width="38.5" height="82.7" rx="3" fill="var(--good)"/><text class="axis-label" x="562.3" y="51.3" text-anchor="middle" font-size="10.5">100,1%</text><text class="axis-label" x="562.3" y="156.0" text-anchor="middle">14/12</text><rect x="591.5" y="60.2" width="38.5" height="79.8" rx="3" fill="var(--good)"/><text class="axis-label" x="610.8" y="54.2" text-anchor="middle" font-size="10.5">96,6%</text><text class="axis-label" x="610.8" y="156.0" text-anchor="middle">15/12</text>
+</svg>
+<p class="volume-foot-note"><b style="color:var(--crit)">Sem nenhum apontamento de 16 a 22/12 (5 dias úteis) e na manhã de 23/12</b> — isso é anterior ao recesso e não é esperado; a planilha simplesmente não recebeu lançamentos nesse período, em nenhuma das 5 máquinas. 23/12 é meio período por desenho (recesso às 12h) e 24 a 31/12 é recesso total — esses dias não entram nesta média.</p>
+</div>
+</section>
+<section id="pecas-dia">
+<div class="section-head">
+  <h2>Peças produzidas por dia</h2>
+  <p class="section-note">Realizado diário somado das 5 máquinas, 01 a 15/12/2026.</p>
+</div>
+<div class="volume-card">
+<div class="volume-chart-wrap">
+<svg class="volume-svg" viewBox="0 0 640 220" role="img" aria-label="Pecas produzidas por dia">
+<line class="gridline" x1="10" y1="132.5" x2="630" y2="132.5"/><text class="axis-label" x="10" y="129.5" font-size="9.5">1.750</text><line class="gridline" x1="10" y1="95.0" x2="630" y2="95.0"/><text class="axis-label" x="10" y="92.0" font-size="9.5">3.501</text><line class="gridline" x1="10" y1="57.5" x2="630" y2="57.5"/><text class="axis-label" x="10" y="54.5" font-size="9.5">5.251</text><line class="gridline" x1="10" y1="20.0" x2="630" y2="20.0"/><text class="axis-label" x="10" y="17.0" font-size="9.5">7.002</text>
+<line x1="10" y1="170" x2="630" y2="170" stroke="var(--line)" stroke-width="1"/>
+<path class="area" d="M 10.0 39.0 L 61.7 117.5 L 113.3 127.7 L 165.0 144.7 L 216.7 160.2 L 268.3 134.0 L 320.0 143.4 L 371.7 79.0 L 423.3 20.0 L 475.0 114.8 L 526.7 164.6 L 578.3 91.0 L 630.0 48.3 L 630.0 170 L 10.0 170 Z"/>
+<path class="line" d="M 10.0 39.0 L 61.7 117.5 L 113.3 127.7 L 165.0 144.7 L 216.7 160.2 L 268.3 134.0 L 320.0 143.4 L 371.7 79.0 L 423.3 20.0 L 475.0 114.8 L 526.7 164.6 L 578.3 91.0 L 630.0 48.3"/>
+<circle class="pt" cx="10.0" cy="39.0" r="3.5"/><circle class="pt-hit" cx="10.0" cy="39.0" r="12" data-date="01/12/2026" data-value="6.113 pecas"/><circle class="pt" cx="61.7" cy="117.5" r="3.5"/><circle class="pt-hit" cx="61.7" cy="117.5" r="12" data-date="02/12/2026" data-value="2.450 pecas"/><circle class="pt" cx="113.3" cy="127.7" r="3.5"/><circle class="pt-hit" cx="113.3" cy="127.7" r="12" data-date="03/12/2026" data-value="1.974 pecas"/><circle class="pt" cx="165.0" cy="144.7" r="3.5"/><circle class="pt-hit" cx="165.0" cy="144.7" r="12" data-date="04/12/2026" data-value="1.180 pecas"/><circle class="pt" cx="216.7" cy="160.2" r="3.5"/><circle class="pt-hit" cx="216.7" cy="160.2" r="12" data-date="05/12/2026" data-value="457 pecas"/><circle class="pt" cx="268.3" cy="134.0" r="3.5"/><circle class="pt-hit" cx="268.3" cy="134.0" r="12" data-date="07/12/2026" data-value="1.680 pecas"/><circle class="pt" cx="320.0" cy="143.4" r="3.5"/><circle class="pt-hit" cx="320.0" cy="143.4" r="12" data-date="08/12/2026" data-value="1.242 pecas"/><circle class="pt" cx="371.7" cy="79.0" r="3.5"/><circle class="pt-hit" cx="371.7" cy="79.0" r="12" data-date="09/12/2026" data-value="4.246 pecas"/><circle class="pt" cx="423.3" cy="20.0" r="3.5"/><circle class="pt-hit" cx="423.3" cy="20.0" r="12" data-date="10/12/2026" data-value="7.002 pecas"/><circle class="pt" cx="475.0" cy="114.8" r="3.5"/><circle class="pt-hit" cx="475.0" cy="114.8" r="12" data-date="11/12/2026" data-value="2.579 pecas"/><circle class="pt" cx="526.7" cy="164.6" r="3.5"/><circle class="pt-hit" cx="526.7" cy="164.6" r="12" data-date="12/12/2026" data-value="250 pecas"/><circle class="pt" cx="578.3" cy="91.0" r="3.5"/><circle class="pt-hit" cx="578.3" cy="91.0" r="12" data-date="14/12/2026" data-value="3.685 pecas"/><circle class="pt" cx="630.0" cy="48.3" r="3.5"/><circle class="pt-hit" cx="630.0" cy="48.3" r="12" data-date="15/12/2026" data-value="5.679 pecas"/>
+<text class="axis-label" x="10.0" y="186.0" text-anchor="middle">01/12</text><text class="axis-label" x="61.7" y="186.0" text-anchor="middle">02/12</text><text class="axis-label" x="113.3" y="186.0" text-anchor="middle">03/12</text><text class="axis-label" x="165.0" y="186.0" text-anchor="middle">04/12</text><text class="axis-label" x="216.7" y="186.0" text-anchor="middle">05/12</text><text class="axis-label" x="268.3" y="186.0" text-anchor="middle">07/12</text><text class="axis-label" x="320.0" y="186.0" text-anchor="middle">08/12</text><text class="axis-label" x="371.7" y="186.0" text-anchor="middle">09/12</text><text class="axis-label" x="423.3" y="186.0" text-anchor="middle">10/12</text><text class="axis-label" x="475.0" y="186.0" text-anchor="middle">11/12</text><text class="axis-label" x="526.7" y="186.0" text-anchor="middle">12/12</text><text class="axis-label" x="578.3" y="186.0" text-anchor="middle">14/12</text><text class="axis-label" x="630.0" y="186.0" text-anchor="middle">15/12</text>
+<line id="vol-crosshair" class="crosshair" x1="0" y1="20" x2="0" y2="170"/>
+</svg>
+<div class="volume-tooltip" id="vol-tooltip">
+  <div class="d" id="vol-tooltip-date"></div>
+  <div class="v" id="vol-tooltip-value"></div>
+</div>
+</div>
+</div>
+</section>
+<section id="comparacao-meses">
+<div class="section-head">
+  <h2>Comparação mês a mês</h2>
+  <p class="section-note">Últimos 3 meses civis. Dezembro está incompleto (13 dias de dado) e o recesso de fim de ano encurta o mês a partir de 23/12.</p>
+</div>
+<div class="table-scroll">
+<table>
+<thead><tr><th>Mês</th><th class="num">Esperado</th><th class="num">Realizado</th><th class="num">Eficiência</th></tr></thead>
+<tbody>
+<tr>
+  <td>Outubro/2026</td>
+  <td class="num">62.321</td>
+  <td class="num">56.204</td>
+  <td class="num">90,2%</td>
+</tr><tr>
+  <td>Novembro/2026</td>
+  <td class="num">72.359</td>
+  <td class="num">61.082</td>
+  <td class="num">84,4%</td>
+</tr><tr>
+  <td>Dezembro/2026 <span class="pill warn">parcial · recesso encurta o mês</span></td>
+  <td class="num">45.445</td>
+  <td class="num">38.537</td>
+  <td class="num">84,8%</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="volume-foot-note">Leitura: eficiência caiu de out (90,2%) para nov (84,4%) e ficou estável em dez até aqui (84,8%, mas ainda parcial — os 9 dias sem apontamento de 16 a 23/12 ainda podem mudar esse número se forem lançados retroativamente).</p>
+</section>
+<section id="por-maquina-grafico">
+<div class="section-head">
+  <h2>Produção diária por máquina</h2>
+  <p class="section-note">Últimos 5 dias úteis com dado de cada máquina no mês + linha de tendência linear. Verde = dia na média da máquina ou acima; âmbar = abaixo.</p>
+</div>
+<div class="machine-grid">
 <div class="machine-card">
-      <div class="machine-card-head"><h3>MAQ1</h3><span class="pill neutral">estável</span></div>
-<svg class="mini-combo" viewBox="0 0 260 160" role="img" aria-label="produção diária dos últimos dias úteis com dado">
-<line x1="10" y1="124" x2="250" y2="124" stroke="var(--line)" stroke-width="1"></line>
-<rect class="mbar warn" x="23"  y="69.0" width="22" height="55.0"></rect><rect class="mbar ok" x="71"  y="25.4" width="22" height="98.6"></rect><rect class="mbar ok" x="119"  y="24.0" width="22" height="100.0"></rect><rect class="mbar warn" x="167"  y="79.0" width="22" height="45.0"></rect><rect class="mbar ok" x="215"  y="32.1" width="22" height="91.9"></rect>
-<text class="mval dim" x="34.0" y="66.0">669</text><text class="mdate" x="34.0" y="138">08/12</text><text class="mval" x="82.0" y="22.4">1.198</text><text class="mdate" x="82.0" y="138">09/12</text><text class="mval" x="130.0" y="21.0">1.216</text><text class="mdate" x="130.0" y="138">10/12</text><text class="mval dim" x="178.0" y="76.0">547</text><text class="mdate" x="178.0" y="138">14/12</text><text class="mval" x="226.0" y="29.1">1.118</text><text class="mdate" x="226.0" y="138">15/12</text>
-<path class="mtrend" d="M34.0,69.0 L82.0,25.4 L130.0,24.0 L178.0,79.0 L226.0,32.1"></path>
-<circle class="mtrend-dot" cx="34.0" cy="69.0" r="3"></circle><circle class="mtrend-dot" cx="82.0" cy="25.4" r="3"></circle><circle class="mtrend-dot" cx="130.0" cy="24.0" r="3"></circle><circle class="mtrend-dot" cx="178.0" cy="79.0" r="3"></circle><circle class="mtrend-dot" cx="226.0" cy="32.1" r="3"></circle>
-</svg>
-      <p class="machine-foot">10 dias com dado numérico no mês, com média do mês de 879 peças/dia (limiar verde/âmbar das barras). Sequência dos últimos dias com dado: 669→1.198→1.216→547→1.118 peças/dia. Classificação: <b>estável</b>. A MAQ1 é a segunda pior máquina do mês (80,6%).</p>
-    </div><div class="machine-card">
-      <div class="machine-card-head"><h3>MAQ2</h3><span class="pill neutral">dados insuficientes</span></div>
-<svg class="mini-combo" viewBox="0 0 260 160" role="img" aria-label="produção diária dos últimos dias úteis com dado">
-<line x1="10" y1="124" x2="250" y2="124" stroke="var(--line)" stroke-width="1"></line>
-<rect class="mbar warn" x="23"  y="73.6" width="22" height="50.4"></rect><rect class="mbar ok" x="71"  y="28.9" width="22" height="95.1"></rect><rect class="mbar warn" x="119"  y="124.0" width="22" height="0.0"></rect><rect class="mbar ok" x="167"  y="24.0" width="22" height="100.0"></rect><rect class="mbar warn" x="215"  y="116.1" width="22" height="7.9"></rect>
-<text class="mval dim" x="34.0" y="70.6">576</text><text class="mdate" x="34.0" y="138">09/12</text><text class="mval" x="82.0" y="25.9">1.086</text><text class="mdate" x="82.0" y="138">10/12</text><text class="mval dim" x="130.0" y="121.0">0</text><text class="mdate" x="130.0" y="138">11/12</text><text class="mval" x="178.0" y="21.0">1.142</text><text class="mdate" x="178.0" y="138">14/12</text><text class="mval dim" x="226.0" y="113.1">90</text><text class="mdate" x="226.0" y="138">15/12</text>
-<path class="mtrend" d="M34.0,73.6 L82.0,28.9 L130.0,124.0 L178.0,24.0 L226.0,116.1"></path>
-<circle class="mtrend-dot" cx="34.0" cy="73.6" r="3"></circle><circle class="mtrend-dot" cx="82.0" cy="28.9" r="3"></circle><circle class="mtrend-dot" cx="130.0" cy="124.0" r="3"></circle><circle class="mtrend-dot" cx="178.0" cy="24.0" r="3"></circle><circle class="mtrend-dot" cx="226.0" cy="116.1" r="3"></circle>
-</svg>
-      <p class="machine-foot">12 dias com dado numérico no mês, com média do mês de 576 peças/dia (limiar verde/âmbar das barras). Sequência dos últimos dias com dado: 576→1.086→0→1.142→90 peças/dia. Classificação: <b>dados insuficientes</b> (variação alta entre os dias — série ruidosa, sem tendência clara confiável). A MAQ2 é a pior máquina do mês (72,5%).</p>
-    </div><div class="machine-card">
-      <div class="machine-card-head"><h3>MAQ3</h3><span class="pill neutral">dados insuficientes</span></div>
-<svg class="mini-combo" viewBox="0 0 260 160" role="img" aria-label="produção diária dos últimos dias úteis com dado">
-<line x1="10" y1="124" x2="250" y2="124" stroke="var(--line)" stroke-width="1"></line>
-<rect class="mbar warn" x="23"  y="93.1" width="22" height="30.9"></rect><rect class="mbar ok" x="71"  y="24.0" width="22" height="100.0"></rect><rect class="mbar warn" x="119"  y="100.9" width="22" height="23.1"></rect><rect class="mbar warn" x="167"  y="92.6" width="22" height="31.4"></rect><rect class="mbar warn" x="215"  y="90.8" width="22" height="33.2"></rect>
-<text class="mval dim" x="34.0" y="90.1">920</text><text class="mdate" x="34.0" y="138">03/12</text><text class="mval" x="82.0" y="21.0">2.972</text><text class="mdate" x="82.0" y="138">10/12</text><text class="mval dim" x="130.0" y="97.9">688</text><text class="mdate" x="130.0" y="138">11/12</text><text class="mval dim" x="178.0" y="89.6">934</text><text class="mdate" x="178.0" y="138">14/12</text><text class="mval dim" x="226.0" y="87.8">987</text><text class="mdate" x="226.0" y="138">15/12</text>
-<path class="mtrend" d="M34.0,93.1 L82.0,24.0 L130.0,100.9 L178.0,92.6 L226.0,90.8"></path>
-<circle class="mtrend-dot" cx="34.0" cy="93.1" r="3"></circle><circle class="mtrend-dot" cx="82.0" cy="24.0" r="3"></circle><circle class="mtrend-dot" cx="130.0" cy="100.9" r="3"></circle><circle class="mtrend-dot" cx="178.0" cy="92.6" r="3"></circle><circle class="mtrend-dot" cx="226.0" cy="90.8" r="3"></circle>
-</svg>
-      <p class="machine-foot">6 dias com dado numérico no mês, com média do mês de 1.199 peças/dia (limiar verde/âmbar das barras). Sequência dos últimos dias com dado: 920→2.972→688→934→987 peças/dia. Classificação: <b>dados insuficientes</b> (variação alta entre os dias — série ruidosa, sem tendência clara confiável). A MAQ3 é a melhor máquina do mês (100,5%).</p>
-    </div><div class="machine-card">
-      <div class="machine-card-head"><h3>MAQ4</h3><span class="pill neutral">dados insuficientes</span></div>
-<svg class="mini-combo" viewBox="0 0 260 160" role="img" aria-label="produção diária dos últimos dias úteis com dado">
-<line x1="10" y1="124" x2="250" y2="124" stroke="var(--line)" stroke-width="1"></line>
-<rect class="mbar ok" x="23"  y="52.8" width="22" height="71.2"></rect><rect class="mbar warn" x="71"  y="94.6" width="22" height="29.4"></rect><rect class="mbar warn" x="119"  y="79.0" width="22" height="45.0"></rect><rect class="mbar warn" x="167"  y="102.8" width="22" height="21.2"></rect><rect class="mbar ok" x="215"  y="24.0" width="22" height="100.0"></rect>
-<text class="mval" x="34.0" y="49.8">2.090</text><text class="mdate" x="34.0" y="138">09/12</text><text class="mval dim" x="82.0" y="91.6">862</text><text class="mdate" x="82.0" y="138">10/12</text><text class="mval dim" x="130.0" y="76.0">1.321</text><text class="mdate" x="130.0" y="138">11/12</text><text class="mval dim" x="178.0" y="99.8">623</text><text class="mdate" x="178.0" y="138">14/12</text><text class="mval" x="226.0" y="21.0">2.933</text><text class="mdate" x="226.0" y="138">15/12</text>
-<path class="mtrend" d="M34.0,52.8 L82.0,94.6 L130.0,79.0 L178.0,102.8 L226.0,24.0"></path>
-<circle class="mtrend-dot" cx="34.0" cy="52.8" r="3"></circle><circle class="mtrend-dot" cx="82.0" cy="94.6" r="3"></circle><circle class="mtrend-dot" cx="130.0" cy="79.0" r="3"></circle><circle class="mtrend-dot" cx="178.0" cy="102.8" r="3"></circle><circle class="mtrend-dot" cx="226.0" cy="24.0" r="3"></circle>
-</svg>
-      <p class="machine-foot">6 dias com dado numérico no mês, com média do mês de 1.798 peças/dia (limiar verde/âmbar das barras). Sequência dos últimos dias com dado: 2.090→862→1.321→623→2.933 peças/dia. Classificação: <b>dados insuficientes</b> (variação alta entre os dias — série ruidosa, sem tendência clara confiável).</p>
-    </div><div class="machine-card">
-      <div class="machine-card-head"><h3>MAQ5</h3><span class="pill neutral">caindo</span></div>
-<svg class="mini-combo" viewBox="0 0 260 160" role="img" aria-label="produção diária dos últimos dias úteis com dado">
-<line x1="10" y1="124" x2="250" y2="124" stroke="var(--line)" stroke-width="1"></line>
-<rect class="mbar ok" x="23"  y="24.0" width="22" height="100.0"></rect><rect class="mbar ok" x="71"  y="58.2" width="22" height="65.8"></rect><rect class="mbar warn" x="119"  y="95.1" width="22" height="28.9"></rect><rect class="mbar warn" x="167"  y="73.3" width="22" height="50.7"></rect><rect class="mbar ok" x="215"  y="60.4" width="22" height="63.6"></rect>
-<text class="mval" x="34.0" y="21.0">866</text><text class="mdate" x="34.0" y="138">10/12</text><text class="mval" x="82.0" y="55.2">570</text><text class="mdate" x="82.0" y="138">11/12</text><text class="mval dim" x="130.0" y="92.1">250</text><text class="mdate" x="130.0" y="138">12/12</text><text class="mval dim" x="178.0" y="70.3">439</text><text class="mdate" x="178.0" y="138">14/12</text><text class="mval" x="226.0" y="57.4">551</text><text class="mdate" x="226.0" y="138">15/12</text>
-<path class="mtrend" d="M34.0,24.0 L82.0,58.2 L130.0,95.1 L178.0,73.3 L226.0,60.4"></path>
-<circle class="mtrend-dot" cx="34.0" cy="24.0" r="3"></circle><circle class="mtrend-dot" cx="82.0" cy="58.2" r="3"></circle><circle class="mtrend-dot" cx="130.0" cy="95.1" r="3"></circle><circle class="mtrend-dot" cx="178.0" cy="73.3" r="3"></circle><circle class="mtrend-dot" cx="226.0" cy="60.4" r="3"></circle>
-</svg>
-      <p class="machine-foot">13 dias com dado numérico no mês, com média do mês de 455 peças/dia (limiar verde/âmbar das barras). Sequência dos últimos dias com dado: 866→570→250→439→551 peças/dia. Classificação: <b>caindo</b>.</p>
-    </div>
+  <div class="machine-card-head">
+    <h3>MAQ1</h3>
+    <span class="pill neutral">estável</span>
   </div>
+  <svg class="mini-combo" viewBox="0 0 300 150" role="img" aria-label="Producao MAQ1">
+<line x1="16" y1="100" x2="284" y2="100" stroke="var(--line)" stroke-width="1"/>
+<rect class="mbar warn" x="16.0" y="58.2" width="42.4" height="41.8" rx="3"/><rect class="mbar ok" x="72.4" y="25.1" width="42.4" height="74.9" rx="3"/><rect class="mbar ok" x="128.8" y="24.0" width="42.4" height="76.0" rx="3"/><rect class="mbar warn" x="185.2" y="65.8" width="42.4" height="34.2" rx="3"/><rect class="mbar ok" x="241.6" y="30.1" width="42.4" height="69.9" rx="3"/>
+<path class="mtrend" d="M 37.2 43.7 L 93.6 42.2 L 150.0 40.6 L 206.4 39.1 L 262.8 37.6"/>
+<text class="mval dim" x="37.2" y="52.2">669</text><text class="mdate" x="37.2" y="114.0">08/12</text><text class="mval" x="93.6" y="19.1">1.198</text><text class="mdate" x="93.6" y="114.0">09/12</text><text class="mval" x="150.0" y="18.0">1.216</text><text class="mdate" x="150.0" y="114.0">10/12</text><text class="mval dim" x="206.4" y="59.8">547</text><text class="mdate" x="206.4" y="114.0">14/12</text><text class="mval" x="262.8" y="24.1">1.118</text><text class="mdate" x="262.8" y="114.0">15/12</text>
+</svg>
+  <p class="machine-foot">Oscila entre ~550 e ~1.220 pç/dia, sem direção clara. Média do mês: 879 pç/dia.</p>
+</div><div class="machine-card">
+  <div class="machine-card-head">
+    <h3>MAQ2</h3>
+    <span class="pill crit">caindo</span>
+  </div>
+  <svg class="mini-combo" viewBox="0 0 300 150" role="img" aria-label="Producao MAQ2">
+<line x1="16" y1="100" x2="284" y2="100" stroke="var(--line)" stroke-width="1"/>
+<rect class="mbar warn" x="16.0" y="61.7" width="42.4" height="38.3" rx="3"/><rect class="mbar ok" x="72.4" y="27.7" width="42.4" height="72.3" rx="3"/><rect class="mbar warn" x="128.8" y="98.0" width="42.4" height="2.0" rx="3"/><rect class="mbar ok" x="185.2" y="24.0" width="42.4" height="76.0" rx="3"/><rect class="mbar warn" x="241.6" y="94.0" width="42.4" height="6.0" rx="3"/>
+<path class="mtrend" d="M 37.2 49.3 L 93.6 55.4 L 150.0 61.5 L 206.4 67.6 L 262.8 73.7"/>
+<text class="mval dim" x="37.2" y="55.7">576</text><text class="mdate" x="37.2" y="114.0">09/12</text><text class="mval" x="93.6" y="21.7">1.086</text><text class="mdate" x="93.6" y="114.0">10/12</text><text class="mval dim" x="150.0" y="92.0">0</text><text class="mdate" x="150.0" y="114.0">11/12</text><text class="mval" x="206.4" y="18.0">1.142</text><text class="mdate" x="206.4" y="114.0">14/12</text><text class="mval dim" x="262.8" y="88.0">90</text><text class="mdate" x="262.8" y="114.0">15/12</text>
+</svg>
+  <p class="machine-foot">Puxado para baixo pelo dia zerado de 11/12 (sem observação) e pela queda de 15/12. Média do mês: 576 pç/dia.</p>
+</div><div class="machine-card">
+  <div class="machine-card-head">
+    <h3>MAQ3</h3>
+    <span class="pill crit">caindo</span>
+  </div>
+  <svg class="mini-combo" viewBox="0 0 300 150" role="img" aria-label="Producao MAQ3">
+<line x1="16" y1="100" x2="284" y2="100" stroke="var(--line)" stroke-width="1"/>
+<rect class="mbar warn" x="16.0" y="76.5" width="42.4" height="23.5" rx="3"/><rect class="mbar ok" x="72.4" y="24.0" width="42.4" height="76.0" rx="3"/><rect class="mbar warn" x="128.8" y="82.4" width="42.4" height="17.6" rx="3"/><rect class="mbar warn" x="185.2" y="76.1" width="42.4" height="23.9" rx="3"/><rect class="mbar warn" x="241.6" y="74.8" width="42.4" height="25.2" rx="3"/>
+<path class="mtrend" d="M 37.2 57.0 L 93.6 61.9 L 150.0 66.8 L 206.4 71.6 L 262.8 76.5"/>
+<text class="mval dim" x="37.2" y="70.5">920</text><text class="mdate" x="37.2" y="114.0">03/12</text><text class="mval" x="93.6" y="18.0">2.972</text><text class="mdate" x="93.6" y="114.0">10/12</text><text class="mval dim" x="150.0" y="76.4">688</text><text class="mdate" x="150.0" y="114.0">11/12</text><text class="mval dim" x="206.4" y="70.1">934</text><text class="mdate" x="206.4" y="114.0">14/12</text><text class="mval dim" x="262.8" y="68.8">987</text><text class="mdate" x="262.8" y="114.0">15/12</text>
+</svg>
+  <p class="machine-foot">Leitura distorcida pelo pico de 10/12 (2.972 pç); fora esse dia a produção é mais estável. Média do mês: 1.199 pç/dia.</p>
+</div><div class="machine-card">
+  <div class="machine-card-head">
+    <h3>MAQ4</h3>
+    <span class="pill good">subindo</span>
+  </div>
+  <svg class="mini-combo" viewBox="0 0 300 150" role="img" aria-label="Producao MAQ4">
+<line x1="16" y1="100" x2="284" y2="100" stroke="var(--line)" stroke-width="1"/>
+<rect class="mbar ok" x="16.0" y="45.9" width="42.4" height="54.1" rx="3"/><rect class="mbar warn" x="72.4" y="77.7" width="42.4" height="22.3" rx="3"/><rect class="mbar warn" x="128.8" y="65.8" width="42.4" height="34.2" rx="3"/><rect class="mbar warn" x="185.2" y="83.8" width="42.4" height="16.1" rx="3"/><rect class="mbar ok" x="241.6" y="24.0" width="42.4" height="76.0" rx="3"/>
+<path class="mtrend" d="M 37.2 66.9 L 93.6 63.2 L 150.0 59.4 L 206.4 55.7 L 262.8 51.9"/>
+<text class="mval" x="37.2" y="39.9">2.090</text><text class="mdate" x="37.2" y="114.0">09/12</text><text class="mval dim" x="93.6" y="71.7">862</text><text class="mdate" x="93.6" y="114.0">10/12</text><text class="mval dim" x="150.0" y="59.8">1.321</text><text class="mdate" x="150.0" y="114.0">11/12</text><text class="mval dim" x="206.4" y="77.8">623</text><text class="mdate" x="206.4" y="114.0">14/12</text><text class="mval" x="262.8" y="18.0">2.933</text><text class="mdate" x="262.8" y="114.0">15/12</text>
+</svg>
+  <p class="machine-foot">Fechou 15/12 em alta (2.933 pç), mas com forte oscilação nos dias anteriores. Média do mês: 1.798 pç/dia.</p>
+</div><div class="machine-card">
+  <div class="machine-card-head">
+    <h3>MAQ5</h3>
+    <span class="pill crit">caindo</span>
+  </div>
+  <svg class="mini-combo" viewBox="0 0 300 150" role="img" aria-label="Producao MAQ5">
+<line x1="16" y1="100" x2="284" y2="100" stroke="var(--line)" stroke-width="1"/>
+<rect class="mbar ok" x="16.0" y="24.0" width="42.4" height="76.0" rx="3"/><rect class="mbar ok" x="72.4" y="50.0" width="42.4" height="50.0" rx="3"/><rect class="mbar warn" x="128.8" y="78.1" width="42.4" height="21.9" rx="3"/><rect class="mbar ok" x="185.2" y="61.4" width="42.4" height="38.6" rx="3"/><rect class="mbar ok" x="241.6" y="51.6" width="42.4" height="48.4" rx="3"/>
+<path class="mtrend" d="M 37.2 39.7 L 93.6 46.3 L 150.0 53.0 L 206.4 59.7 L 262.8 66.4"/>
+<text class="mval" x="37.2" y="18.0">866</text><text class="mdate" x="37.2" y="114.0">10/12</text><text class="mval" x="93.6" y="44.0">570</text><text class="mdate" x="93.6" y="114.0">11/12</text><text class="mval dim" x="150.0" y="72.1">250</text><text class="mdate" x="150.0" y="114.0">12/12</text><text class="mval" x="206.4" y="55.4">439</text><text class="mdate" x="206.4" y="114.0">14/12</text><text class="mval" x="262.8" y="45.6">551</text><text class="mdate" x="262.8" y="114.0">15/12</text>
+</svg>
+  <p class="machine-foot">Queda gradual desde 10/12, com o menor valor em 12/12. Média do mês: 373 pç/dia.</p>
+</div>
+</div>
 </section>
-<section id="causes">
-  <div class="section-head">
-    <h2>Principais causas de perda — mês corrente</h2>
-    <p class="section-note">Coluna OBSERVAÇÃO agrupada e ordenada por peças perdidas (não por número de ocorrências), só linhas com perda &gt;0. "FALTA ENERGIA" e "FALTA DE ENERGIA" foram tratadas como a mesma causa (grafia inconsistente na planilha — ver "Inconsistências da planilha").</p>
-  </div>
+<section id="causas-perda">
+<div class="section-head">
+  <h2>Principais causas de perda do mês</h2>
+  <p class="section-note">Agrupado pela coluna OBSERVAÇÃO, ordenado por peças perdidas. Perda total com causa identificável: 7.193 pç.</p>
+</div>
 <div class="cause-list">
 <div class="cause">
-    <span class="rank">01</span>
-    <div>
-      <span class="name">ATESTADO</span>
-    </div>
-    <span class="freq">≈1.044 peças (9 ocorrências)</span>
-  </div><div class="cause">
-    <span class="rank">02</span>
-    <div>
-      <span class="name">FALTA ENERGIA</span>
-    </div>
-    <span class="freq">≈1.019 peças (9 ocorrências)</span>
-  </div><div class="cause">
-    <span class="rank">03</span>
-    <div>
-      <span class="name">PROBLEMA ROSCA</span>
-    </div>
-    <span class="freq">≈786 peças (25 ocorrências)</span>
-  </div><div class="cause">
-    <span class="rank">04</span>
-    <div>
-      <span class="name">PROBLEMA COM MATERIAL</span>
-    </div>
-    <span class="freq">≈642 peças (3 ocorrências)</span>
-  </div><div class="cause">
-    <span class="rank">05</span>
-    <div>
-      <span class="name">MATERIAL ESTUFANDO</span>
-    </div>
-    <span class="freq">≈440 peças (2 ocorrências)</span>
-  </div><div class="cause">
-    <span class="rank">06</span>
-    <div>
-      <span class="name">PROBLEMA RELE</span>
-    </div>
-    <span class="freq">≈420 peças (7 ocorrências)</span>
-  </div><div class="cause">
-    <span class="rank">07</span>
-    <div>
-      <span class="name">FERRAMENTARIA</span>
-    </div>
-    <span class="freq">≈404 peças (4 ocorrências)</span>
-  </div><div class="cause">
-    <span class="rank">08</span>
-    <div>
-      <span class="name">ATRASO OPERADOR</span>
-    </div>
-    <span class="freq">≈239 peças (6 ocorrências)</span>
-  </div><div class="cause">
-    <span class="rank">09</span>
-    <div>
-      <span class="name">BICO ESFRIOU</span>
-    </div>
-    <span class="freq">≈192 peças (3 ocorrências)</span>
-  </div><div class="cause">
-    <span class="rank">10</span>
-    <div>
-      <span class="name">ATRASO</span>
-    </div>
-    <span class="freq">≈114 peças (3 ocorrências)</span>
-  </div><div class="cause">
-    <span class="rank">11</span>
-    <div>
-      <span class="name">BANHEIRO</span>
-    </div>
-    <span class="freq">≈100 peças (1 ocorrência)</span>
-  </div><div class="cause">
-    <span class="rank">12</span>
-    <div>
-      <span class="name">MAQUINA DESLIGADA</span>
-    </div>
-    <span class="freq">≈80 peças (1 ocorrência)</span>
-  </div><div class="cause">
-    <span class="rank">13</span>
-    <div>
-      <span class="name">OPERADOR ATRASADO</span>
-    </div>
-    <span class="freq">≈80 peças (1 ocorrência)</span>
-  </div><div class="cause">
-    <span class="rank">14</span>
-    <div>
-      <span class="name">BORRA</span>
-    </div>
-    <span class="freq">≈72 peças (1 ocorrência)</span>
-  </div><div class="cause">
-    <span class="rank">15</span>
-    <div>
-      <span class="name">BICO DESREGULADO</span>
-    </div>
-    <span class="freq">≈51 peças (1 ocorrência)</span>
-  </div><div class="cause">
-    <span class="rank">16</span>
-    <div>
-      <span class="name">DISJUNTOR DESLIGOU</span>
-    </div>
-    <span class="freq">≈46 peças (1 ocorrência)</span>
-  </div><div class="cause">
-    <span class="rank">17</span>
-    <div>
-      <span class="name">BICO FRIO</span>
-    </div>
-    <span class="freq">≈38 peças (1 ocorrência)</span>
-  </div><div class="cause">
-    <span class="rank">18</span>
-    <div>
-      <span class="name">PROBLEMA REGULAGEM</span>
-    </div>
-    <span class="freq">≈30 peças (2 ocorrências)</span>
-  </div><div class="cause">
-    <span class="rank">19</span>
-    <div>
-      <span class="name">VERSÃO/FERRAMENTARIA</span>
-    </div>
-    <span class="freq">≈18 peças (1 ocorrência)</span>
-  </div><div class="cause">
-    <span class="rank">20</span>
-    <div>
-      <span class="name">TROCA MAQ 3</span>
-    </div>
-    <span class="freq">≈14 peças (1 ocorrência)</span>
-  </div><div class="cause">
-    <span class="rank">21</span>
-    <div>
-      <span class="name">PROGRAMAÇÃO PCP</span>
-    </div>
-    <span class="freq">≈12 peças (1 ocorrência)</span>
-  </div><div class="cause">
-    <span class="rank">22</span>
-    <div>
-      <span class="name">ATRASO TROCADOR+AQUECIMENTO+REGULAGEM</span>
-    </div>
-    <span class="freq">≈11 peças (1 ocorrência)</span>
-  </div><div class="cause">
-    <span class="rank">23</span>
-    <div>
-      <span class="name">EXTRA</span>
-    </div>
-    <span class="freq">≈6 peças (1 ocorrência)</span>
-  </div><div class="cause">
-    <span class="rank">24</span>
-    <div>
-      <span class="name">TROCA</span>
-    </div>
-    <span class="freq">≈4 peças (4 ocorrências)</span>
+  <span class="rank">01</span>
+  <div>
+    <div class="name">SEM OBSERVAÇÃO</div>
+    <div class="desc">Maior lacuna de apontamento do mês — nenhum motivo registrado para quase 1.331 peças perdidas.</div>
   </div>
+  <div class="freq">1.331 pç<br>28 ocorrências</div>
+</div><div class="cause">
+  <span class="rank">02</span>
+  <div>
+    <div class="name">ATESTADO</div>
+    <div class="desc">Afastamento de operador na MAQ2 em 08/12 — derrubou o dia inteiro para 53,1% de eficiência.</div>
+  </div>
+  <div class="freq">1.044 pç<br>9 ocorrências</div>
+</div><div class="cause">
+  <span class="rank">03</span>
+  <div>
+    <div class="name">FALTA DE ENERGIA</div>
+    <div class="desc">Queda de energia em 09/12 atingiu MAQ1, MAQ2, MAQ4 e MAQ5 no mesmo dia — grafado como "FALTA ENERGIA" e "FALTA DE ENERGIA".</div>
+  </div>
+  <div class="freq">1.019 pç<br>9 ocorrências</div>
+</div><div class="cause">
+  <span class="rank">04</span>
+  <div>
+    <div class="name">PROBLEMA ROSCA</div>
+    <div class="desc">Recorrente na MAQ1 em 01, 03, 04 e 07/12.</div>
+  </div>
+  <div class="freq">786 pç<br>25 ocorrências</div>
+</div><div class="cause">
+  <span class="rank">05</span>
+  <div>
+    <div class="name">PROBLEMA COM MATERIAL</div>
+    <div class="desc">MAQ4, 09/12.</div>
+  </div>
+  <div class="freq">642 pç<br>3 ocorrências</div>
+</div><div class="cause">
+  <span class="rank">06</span>
+  <div>
+    <div class="name">MATERIAL ESTUFANDO</div>
+    <div class="desc">MAQ4, 10/12 — mesma linha de problema de matéria-prima do dia anterior.</div>
+  </div>
+  <div class="freq">440 pç<br>2 ocorrências</div>
+</div><div class="cause">
+  <span class="rank">07</span>
+  <div>
+    <div class="name">PROBLEMA RELÉ</div>
+    <div class="desc">MAQ4.</div>
+  </div>
+  <div class="freq">420 pç<br>7 ocorrências</div>
+</div><div class="cause">
+  <span class="rank">08</span>
+  <div>
+    <div class="name">FERRAMENTARIA</div>
+    <div class="desc">Ajuste de molde/ferramenta em mais de uma máquina.</div>
+  </div>
+  <div class="freq">404 pç<br>4 ocorrências</div>
 </div>
-  <p class="section-note" style="margin-top:14px;max-width:none;">As 2 causas de maior porte (ATESTADO e FALTA ENERGIA) somam ≈2.063 peças; somando todas as causas nomeadas, chegam a ≈5.862 peças. Além disso, <b>≈1.331 peças (28 linhas-hora)</b> abaixo do Esperado não têm nenhuma OBSERVAÇÃO lançada no mês. O maior bloco isolado é o turno zerado da MAQ2 em 11/12 (8 linhas, ≈1.044 peças, colaborador CRISTIANO) — é a principal lacuna de apontamento de causa.</p>
+</div>
+<p class="volume-foot-note"><b>1.331 peças (18,5% da perda com causa identificável) ficaram sem nenhuma observação</b> — o maior bloco isolado é o turno de 11/12 da MAQ2 (zerado, sem justificativa, ≈1.044 pç).</p>
 </section>
-<section id="issues">
-  <div class="section-head">
-    <h2>Inconsistências da planilha</h2>
-    <p class="section-note">Itens de qualidade de dado identificados direto na planilha, recalculados do zero nesta checagem, só no mês corrente.</p>
-  </div>
-<div>
+<section id="inconsistencias">
+<div class="section-head">
+  <h2>Inconsistências da planilha</h2>
+  <p class="section-note">Todas em aberto nesta execução — nenhuma foi corrigida desde a última checagem.</p>
+</div>
 <div class="issue">
-      <span class="sev"><span class="pill crit">aberto — escalou, agora sob recesso</span></span>
-      <div>
-        <span class="loc">Todas as 5 máquinas — nenhuma linha entre 16/12 e 23/12/2026 (até o momento desta checagem)</span>
-        <h4>Lacuna total de apontamento já dura 8 dias corridos e agora coincide com o início do recesso</h4>
-        <p>Nenhuma linha nova entrou na planilha (modificação registrada em 16/12 às 10:48) desde o fechamento de 15/12. São <b>6 dias úteis/sábado totalmente zerados nas 5 máquinas</b> (16, 17, 18, 19, 21 e 22/12), além de 20/12 (domingo, sem turno esperado). Hoje, 23/12, é o dia do recesso de fim de ano (meio período por desenho, fábrica para às 12h) — então a partir de hoje a ausência de apontamento passa a ser esperada por desenho, não mais uma anomalia isolada.</p>
-        <p class="impact"><b>Impacto:</b> não é possível afirmar, só com os dados, se a fábrica reduziu ritmo de produção/apontamento antes do recesso formal ou se houve falha no processo de apontamento por quase uma semana útil inteira antes do recesso começar. Recomenda-se confirmar com a liderança da fábrica se houve produção real entre 16/12 e 22/12 que precisa ser lançada retroativamente, antes que a planilha feche o mês com essa lacuna.</p>
-      </div>
-    </div><div class="issue">
-      <span class="sev"><span class="pill crit">aberto</span></span>
-      <div>
-        <span class="loc">MAQ2 — 05:30–14:00 de 11/12/2026, SKU MP1552, 8 blocos de hora, colaborador CRISTIANO</span>
-        <h4>Turno inteiro com Realizado zerado e nenhuma observação</h4>
-        <p>Na MAQ2, o dia 11/12 lançou Esperado normalmente das 05:30 às 14:00 (exceto almoço), mas Realizado = 0 em todos os 8 blocos, sem nenhum texto na coluna OBSERVAÇÃO explicando o motivo.</p>
-        <p class="impact"><b>Impacto:</b> ≈1.044 peças de perda sem causa raiz — boa parte da perda do mês inteiro na MAQ2. Confirmar com o supervisor da MAQ2 o que aconteceu nesse turno.</p>
-      </div>
-    </div><div class="issue">
-      <span class="sev"><span class="pill warn">aberto</span></span>
-      <div>
-        <span class="loc">MAQ3 — nenhuma linha em 01/12 e 09/12/2026 (dias úteis)</span>
-        <h4>MAQ3 sem nenhum apontamento em 2 dias úteis do mês</h4>
-        <p>A MAQ3 não tem nenhuma linha lançada (nem placeholder) em 01/12 e 09/12. Há também outros dias (04/12, 05/12, 07/12, 08/12, 12/12) sem dado numérico, parte deles com linha-modelo em branco, sugerindo que a máquina não operou ou não foi apontada nesses dias.</p>
-        <p class="impact"><b>Impacto:</b> 22 dias em aberto (desde 01/12) — é a pendência mais antiga do mês. Confirmar com o supervisor da MAQ3 se a máquina esteve parada nesses dias e por quê.</p>
-      </div>
-    </div><div class="issue">
-      <span class="sev"><span class="pill warn">aberto</span></span>
-      <div>
-        <span class="loc">MAQ1 — nenhuma linha em 05/12, 11/12 e 12/12/2026</span>
-        <h4>MAQ1 com apontamento intermitente em alguns dias do mês</h4>
-        <p>A MAQ1 não tem nenhuma linha lançada em 05/12, 11/12 e 12/12 (05/12 e 12/12 são sábados, mas a MAQ2 e MAQ5 apontaram normalmente nesses mesmos sábados, então não é certo que seja dia não-útil para a MAQ1). A máquina retomou normalmente em 14/12 e apontou até 15/12.</p>
-        <p class="impact"><b>Impacto:</b> reduz os dias com dado real da MAQ1 para só 10 no mês. Confirmar com o supervisor da MAQ1 se 05/12 e 12/12 são sábados sem turno para essa máquina especificamente, e o que houve em 11/12.</p>
-      </div>
-    </div><div class="issue">
-      <span class="sev"><span class="pill neutral">aberto — estrutural</span></span>
-      <div>
-        <span class="loc">MAQ3 — 14/12/2026, SKU MP501, Esperado 0 / Realizado 40, colaborador THIAGO</span>
-        <h4>Linha triplicada com Esperado zerado e Realizado positivo</h4>
-        <p>Na MAQ3, uma linha de 14/12 (sem horário de início/fim preenchido, SKU MP501, Esperado 0 e Realizado 40) aparece exatamente 3 vezes na planilha, de forma idêntica — confirmado novamente célula a célula nesta checagem.</p>
-        <p class="impact"><b>Impacto:</b> infla o Realizado da MAQ3 em ≈80 peças (2 cópias extras de 40) sem Esperado correspondente, distorcendo a eficiência da MAQ3 para cima — parte do motivo da MAQ3 aparecer acima de 100% no mês. Pedir para quem apontou a MAQ3 em 14/12 verificar e remover as duplicatas.</p>
-      </div>
-    </div><div class="issue">
-      <span class="sev"><span class="pill neutral">aberto — estrutural</span></span>
-      <div>
-        <span class="loc">29 pares de horário sobreposto no mês — MAQ1: 1, MAQ2: 2, MAQ5: 26</span>
-        <h4>Horário sobreposto com produção duplicada, concentrado na MAQ5</h4>
-        <p>29 pares de linhas com INÍCIO/FIM sobrepostos no mesmo dia e máquina no mês corrente (recalculado do zero nesta checagem), a grande maioria na MAQ5, concentrados em 01/12 e 03/12 — blocos de hora repetidos em dois pontos diferentes da aba, com os mesmos horários e colaboradores.</p>
-        <p class="impact"><b>Impacto:</b> infla Esperado/Realizado brutos da MAQ5 (e em menor grau MAQ1/MAQ2) na tabela por máquina e no total do mês — pouco efeito na eficiência em si (os dois lados tendem a dobrar juntos), mas distorce o volume reportado. Confirmar com os supervisores se há produção em paralelo real nesses blocos; se não, tratar como duplicata a remover.</p>
-      </div>
-    </div><div class="issue">
-      <span class="sev"><span class="pill neutral">aberto — estrutural</span></span>
-      <div>
-        <span class="loc">28 linhas-hora com Realizado abaixo do Esperado e nenhuma OBSERVAÇÃO, ≈1.331 peças</span>
-        <h4>Parte da perda do mês não tem causa raiz registrada</h4>
-        <p>28 horas-linha abaixo do Esperado (≈1.331 peças) não têm nenhum texto em OBSERVAÇÃO no mês corrente. O maior bloco (8 linhas, ≈1.044 peças) é o turno zerado de 11/12 da MAQ2 já listado acima (≈1.091 peças da MAQ2 no total); o restante está espalhado em pequenos blocos de 1 a 3 linhas nas 5 máquinas, principalmente MAQ1 (≈214 peças) e MAQ5 (≈26 peças).</p>
-        <p class="impact"><b>Impacto:</b> sem causa raiz, essas horas não entram em nenhuma das "Principais causas de perda" e dificultam priorizar ação de melhoria. Reforçar com os operadores que toda hora abaixo do Esperado deve vir com uma OBSERVAÇÃO, mesmo que breve.</p>
-      </div>
-    </div><div class="issue">
-      <span class="sev"><span class="pill neutral">aberto — nit</span></span>
-      <div>
-        <span class="loc">MAQ5 — 09/12/2026, SKU TR-504, célula REALIZADO, colaborador RENAN</span>
-        <h4>Valor de Realizado lançado como texto, não como número</h4>
-        <p>Na MAQ5, a célula REALIZADO de um bloco de 09/12 (21:00–22:00, SKU TR-504, Esperado 36) está preenchida como o texto "36." em vez do número 36 — a planilha guarda isso como texto. Confirmado novamente nesta checagem, sem correção.</p>
-        <p class="impact"><b>Impacto:</b> baixo neste painel (o valor foi reconhecido e contabilizado corretamente como 36), mas qualquer fórmula da própria planilha que some a coluna REALIZADO (ex.: SOMA de Google Sheets) ignora células de texto e trataria esse bloco como zero. Padronizar a entrada de REALIZADO sempre como número evita esse risco.</p>
-      </div>
-    </div><div class="issue">
-      <span class="sev"><span class="pill neutral">aberto — nit</span></span>
-      <div>
-        <span class="loc">Coluna OBSERVAÇÃO — "FALTA ENERGIA" e "FALTA DE ENERGIA"</span>
-        <h4>Mesma causa lançada com duas grafias diferentes</h4>
-        <p>A planilha tem a mesma causa de perda de energia registrada com dois textos diferentes na coluna OBSERVAÇÃO (ambas em 09/12, atingindo MAQ1, MAQ2, MAQ4 e MAQ5 no mesmo dia). Este painel somou as duas como uma causa só (≈1.019 peças, 9 ocorrências) para não subestimar o impacto, mas na planilha elas seguem separadas.</p>
-        <p class="impact"><b>Impacto:</b> baixo isoladamente, mas o mesmo padrão pode se repetir em outras causas, e o fato de 4 das 5 máquinas terem perdido produção por falta de energia no mesmo dia (09/12) sugere uma queda de energia na fábrica inteira, não um problema pontual de uma máquina. Padronizar uma lista fixa de causas ajudaria a evitar a fragmentação e facilitaria enxergar esse padrão.</p>
-      </div>
-    </div>
+  <div class="sev"><span class="pill crit">ABERTO</span></div>
+  <div>
+    <h4>Bloco de linhas duplicado na aba MAQ5</h4>
+    <span class="loc">MAQ5 · linhas 5177–5204</span>
+    <p>As linhas 5177 a 5204 da aba MAQ5 repetem, quase exatamente, os lançamentos de 01 a 03/12 (mesmo operador, SKU, horário e quantidade — só muda ruído de ponto flutuante). Esta análise já excluiu esse bloco dos totais, mas a duplicata continua na planilha.</p>
+    <p class="impact"><b>Impacto:</b> Se alguém somar a aba MAQ5 sem filtrar, o resultado de 01–03/12 (e também 25–30/11) sai em dobro.</p>
+  </div>
+</div><div class="issue">
+  <div class="sev"><span class="pill warn">ABERTO</span></div>
+  <div>
+    <h4>REALIZADO gravado como texto em vez de número</h4>
+    <span class="loc">MAQ5 · linha 1369 (09/12)</span>
+    <p>A célula K1369 contém o texto "36." em vez do número 36. O valor foi recuperado manualmente nesta análise.</p>
+    <p class="impact"><b>Impacto:</b> Uma soma direta da coluna REALIZADO nessa aba ignora essa linha e subestima a produção em 36 peças.</p>
+  </div>
+</div><div class="issue">
+  <div class="sev"><span class="pill warn">ABERTO</span></div>
+  <div>
+    <h4>Linha triplicada na MAQ3</h4>
+    <span class="loc">MAQ3 · linhas 945–947 (14/12)</span>
+    <p>Três linhas idênticas do operador THIAGO (SKU MP501, Esperado 0 / Realizado 40, observação "EXTRA ", sem horário de início/fim) aparecem seguidas. Já estava em aberto no diagnóstico anterior e segue sem correção.</p>
+    <p class="impact"><b>Impacto:</b> Como o Esperado é 0, cada repetição só soma ao Realizado — infla artificialmente a eficiência da MAQ3 em até 80 peças se forem de fato duplicatas e não 3 turnos extras reais.</p>
+  </div>
+</div><div class="issue">
+  <div class="sev"><span class="pill crit">ABERTO</span></div>
+  <div>
+    <h4>MAQ3 sem nenhuma linha lançada em 01/12 e 09/12</h4>
+    <span class="loc">MAQ3 · 01/12 e 09/12</span>
+    <p>Diferente dos dias "sem apontamento" normais, aqui não existe nem linha em branco — a aba simplesmente não tem registro para essas datas. Pendência mais antiga em aberto no mês (origem 01/12, 23 dias).</p>
+    <p class="impact"><b>Impacto:</b> Sem confirmação se a MAQ3 esteve parada ou se faltou lançamento, o Esperado do mês para essa máquina fica subestimado.</p>
+  </div>
 </div>
 </section>
-<section id="reco">
-  <div class="section-head">
-    <h2>Recomendações</h2>
-    <p class="section-note">Priorizadas pela máquina que mais perdeu peças no mês corrente (MAQ2, ≈2.623 peças). Cada item traz a data do achado que o originou — nenhuma recomendação com origem anterior a 01/11/2026.</p>
-  </div>
+<section id="recomendacoes">
+<div class="section-head">
+  <h2>Recomendações</h2>
+  <p class="section-note">Priorizadas pela máquina/causa que mais perdeu peças no mês corrente. Nenhum achado anterior a 01/11/2026.</p>
+</div>
 <div class="reco-cols">
 <div class="reco-card">
-      <span class="tag">Urgente — escalar</span>
-      <h3>Escalar a lacuna de apontamento para a liderança da fábrica</h3>
-      <ul>
-        <li>8 dias corridos (16 a 23/12) sem nenhuma linha nova em nenhuma das 5 máquinas — 6 deles são dias úteis/sábado que deveriam ter turno normal, antes do recesso começar. <i>origem: 22/12</i></li>
-        <li>Como o recesso começou hoje (23/12), a partir de amanhã a ausência de apontamento passa a ser esperada — mas a lacuna de 16 a 22/12 (antes do recesso) continua sem explicação e deveria ser escalada antes do retorno. <i>origem: 16/12</i></li>
-        <li>Se houve produção real entre 16/12 e 22/12, lançar os dados retroativamente na planilha assim que possível, para não perder a rastreabilidade do mês. <i>origem: 16/12</i></li>
-      </ul>
-    </div>
-    <div class="reco-card">
-      <span class="tag">Chão de fábrica — MAQ2</span>
-      <h3>Investigar a maior perda do mês, na MAQ2</h3>
-      <ul>
-        <li>A MAQ2 é a máquina que mais perdeu peças no mês (≈2.623 peças, eficiência 72,5%) — dois eventos isolados explicam boa parte: o ATESTADO de 08/12 (≈1.044 peças, dia inteiro perdido) e o turno de 11/12 com Realizado zerado e sem observação (≈1.044 peças). <i>origem: 11/12</i></li>
-        <li>Montar um plano de contingência de mão de obra para faltas/atestados na MAQ2 — um único ATESTADO em 08/12 derrubou o dia inteiro para 53,1% de eficiência, o pior do mês. <i>origem: 08/12</i></li>
-        <li>Checar se a MAQ2 tem backup de operador treinado para cobrir ausências sem perder o turno inteiro. <i>origem: 08/12</i></li>
-      </ul>
-    </div>
-    <div class="reco-card">
-      <span class="tag">Infraestrutura — fábrica</span>
-      <h3>Falta de energia em 09/12 atingiu 4 das 5 máquinas</h3>
-      <ul>
-        <li>Em 09/12, MAQ1, MAQ2, MAQ4 e MAQ5 perderam produção por "FALTA ENERGIA"/"FALTA DE ENERGIA" no mesmo dia — ≈1.019 peças ao todo — padrão consistente com queda de energia na fábrica inteira, não falha pontual de uma máquina. <i>origem: 09/12</i></li>
-        <li>Avaliar contingência elétrica (gerador/nobreak para os pontos mais críticos) e registrar o incidente junto à concessionária de energia. <i>origem: 09/12</i></li>
-        <li>MAQ4 também perdeu ≈642 peças com "PROBLEMA COM MATERIAL" e ≈440 com "MATERIAL ESTUFANDO" em 09–10/12 — verificar condições de armazenamento da matéria-prima dessa máquina. <i>origem: 10/12</i></li>
-      </ul>
-    </div>
-    <div class="reco-card">
-      <span class="tag">Integridade dos dados</span>
-      <h3>Antes de confiar nos totais do mês</h3>
-      <ul>
-        <li>Reforçar com os operadores que toda hora sem Realizado deve receber uma OBSERVAÇÃO — 28 linhas-hora abaixo do Esperado seguem sem nenhuma observação no mês (≈1.331 peças). <i>origem: 11/12</i></li>
-        <li>Confirmar se a MAQ3 esteve parada em 01/12 e 09/12 (sem nenhuma linha lançada, nem justificativa) — pendência mais antiga aberta no mês, agora com 22 dias. <i>origem: 01/12</i></li>
-        <li>Verificar a linha triplicada da MAQ3 em 14/12 (SKU MP501, Esperado 0 / Realizado 40) — infla artificialmente a eficiência da máquina. <i>origem: 14/12</i></li>
-        <li>MAQ1 recorrente com "PROBLEMA ROSCA" em 4 dias (01, 03, 04 e 07/12, ≈786 peças, 25 ocorrências) — avaliar manutenção preventiva da rosca dessa máquina antes do retorno do recesso. <i>origem: 07/12</i></li>
-      </ul>
-    </div>
+  <span class="tag">prioridade</span>
+  <h3>MAQ2 · maior perda do mês</h3>
+  <ul><li>MAQ2 perdeu ≈2.623 peças no mês (eficiência 72,5%, a pior entre as 5) — dois eventos isolados explicam boa parte: ATESTADO em 08/12 (dia inteiro, ≈1.044 pç) e turno de 11/12 zerado sem observação (≈1.044 pç). <i>origem: 11/12</i></li><li>Montar plano de contingência de mão de obra para faltas/atestados — um único ATESTADO derrubou o dia inteiro para 53,1% de eficiência, o pior do mês. <i>origem: 08/12</i></li><li>Cobrar do operador do turno de 11/12 (ou de quem apontou) o motivo da parada total sem registro. <i>origem: 11/12</i></li></ul>
+</div><div class="reco-card">
+  <span class="tag">prioridade</span>
+  <h3>Lacuna de apontamento (16–23/12)</h3>
+  <ul><li>9 dias corridos (16 a 23/12, sendo 16–22 dias úteis) sem nenhuma linha nova em nenhuma das 5 máquinas — anterior ao recesso, não é explicado pela parada de fim de ano. <i>origem: 16/12</i></li><li>Se houve produção real entre 16 e 22/12, lançar os dados retroativamente assim que possível para não perder a rastreabilidade do mês antes do retorno do recesso. <i>origem: 16/12</i></li><li>Confirmar se a manhã de 23/12 (meio período antes da parada às 12h) teve produção e, se teve, lançá-la. <i>origem: 23/12</i></li></ul>
+</div><div class="reco-card">
+  <span class="tag">prioridade</span>
+  <h3>Energia e material (MAQ1/MAQ4)</h3>
+  <ul><li>Em 09/12, MAQ1, MAQ2, MAQ4 e MAQ5 perderam produção por queda de energia no mesmo dia (≈1.019 pç) — padrão de falha elétrica da fábrica, não de uma máquina isolada. <i>origem: 09/12</i></li><li>Avaliar contingência elétrica (gerador/nobreak nos pontos críticos) e registrar o incidente junto à concessionária. <i>origem: 09/12</i></li><li>MAQ1 teve "PROBLEMA ROSCA" recorrente em 4 dias (01, 03, 04 e 07/12, ≈786 pç, 25 ocorrências) — avaliar manutenção preventiva da rosca antes do retorno do recesso. <i>origem: 07/12</i></li></ul>
+</div><div class="reco-card">
+  <span class="tag">prioridade</span>
+  <h3>Qualidade do apontamento</h3>
+  <ul><li>Reforçar com os operadores que toda hora sem Realizado completo precisa de OBSERVAÇÃO — 28 linhas-hora no mês seguem sem nenhuma observação (≈1.331 pç). <i>origem: 11/12</i></li><li>Verificar a linha triplicada da MAQ3 em 14/12 (SKU MP501, Esperado 0 / Realizado 40) — já estava aberta na checagem anterior e continua sem correção. <i>origem: 14/12</i></li><li>Confirmar se a MAQ3 esteve parada em 01/12 e 09/12 — pendência mais antiga em aberto no mês, agora com 23 dias. <i>origem: 01/12</i></li></ul>
+</div>
 </div>
 </section>
-<section id="monitor">
-  <div class="section-head">
-    <h2>Plano de monitoramento contínuo</h2>
-    <p class="section-note">Cadência sugerida para acompanhar a evolução do mês sem esperar o fechamento.</p>
-  </div>
+<section id="plano-monitoramento">
+<div class="section-head">
+  <h2>Plano de monitoramento contínuo</h2>
+</div>
 <div class="plan-grid">
 <div class="plan-card">
-      <span class="freq">A cada hora (quando a fábrica estiver operando)</span>
-      <h3>Apontamento no ato</h3>
-      <p>Operador registra SKU/Esperado/Realizado/Observação ao fechar o bloco de hora, inclusive em paradas e changeovers, e nunca deixa Realizado vazio sem OBSERVAÇÃO.</p>
-    </div>
-    <div class="plan-card">
-      <span class="freq">Diário — pendente antes do recesso fechar</span>
-      <h3>Escalar e revisar exceções</h3>
-      <p>Supervisor revisa linhas com Esperado lançado e Realizado em branco sem OBSERVAÇÃO, e turnos sem nenhum apontamento. Prioridade desta checagem: confirmar com a liderança se houve produção real entre 16/12 e 22/12 antes do recesso começar, para lançar retroativamente se necessário.</p>
-    </div>
-    <div class="plan-card">
-      <span class="freq">Semanal</span>
-      <h3>Horários sobrepostos e duplicatas</h3>
-      <p>Revisar com os supervisores os 29 pares de horário sobreposto do mês (concentrados na MAQ5, em 01/12 e 03/12) e a linha triplicada da MAQ3 em 14/12, e padronizar o apontamento de produção em paralelo.</p>
-    </div>
-    <div class="plan-card">
-      <span class="freq">Retorno do recesso — data a confirmar</span>
-      <h3>Retomada de janeiro/2027</h3>
-      <p>A fábrica para em 23/12/2026 às 12h e a data exata de retorno em janeiro/2027 ainda não foi confirmada pelo usuário. Quando a janela virar para janeiro, dias sem apontamento logo no início do mês devem ser lidos como possível continuação do recesso, não como anomalia, até a data de volta ser confirmada.</p>
-    </div>
-    <div class="plan-card">
-      <span class="freq">Mensal</span>
-      <h3>Comparação mês a mês</h3>
-      <p>Acompanhar a tendência de eficiência entre outubro, novembro e dezembro e investigar se dezembro confirma ficar no mesmo patamar de novembro quando o mês fechar — hoje em risco de fechar com só 13 dias úteis de dado por causa da lacuna de 16–22/12 somada ao recesso.</p>
-    </div>
+  <span class="freq">Diário, 07h</span>
+  <h3>Checagem de apontamento</h3>
+  <p>Conferir se o dia anterior foi lançado em todas as 5 máquinas antes das 08h — a lacuna de 16–23/12 só foi percebida porque ninguém conferiu diariamente.</p>
+</div><div class="plan-card">
+  <span class="freq">Diário</span>
+  <h3>Observação obrigatória</h3>
+  <p>Toda hora com Realizado abaixo do Esperado precisa ter OBSERVAÇÃO preenchida — hoje 28 linhas no mês não têm.</p>
+</div><div class="plan-card">
+  <span class="freq">Semanal</span>
+  <h3>Limpeza de duplicatas</h3>
+  <p>Revisar a aba MAQ5 (bloco 5126–5204) e a linha triplicada da MAQ3 (945–947) até serem removidas da planilha.</p>
+</div><div class="plan-card">
+  <span class="freq">No retorno do recesso</span>
+  <h3>Confirmar data de volta</h3>
+  <p>A data exata de retorno da produção em janeiro/2027 ainda não foi confirmada — atualizar a janela assim que confirmada.</p>
+</div>
 </div>
 </section>
 <footer>
-Fonte: planilha do Google Sheets informada pelo usuário (abas MAQ1–MAQ5), baixada como XLSX via conector do Google Drive e lida célula a célula direto do arquivo (sem leitura resumida) nesta execução (23/12/2026 às 07:11, horário de Brasília). Todos os totais deste painel foram recalculados do zero nesta checagem, sem reaproveitar números de execuções anteriores. A janela analisada é só o mês civil corrente (dezembro/2026, 01/12 a 23/12) — reinicia automaticamente a cada dia 1º. A única exceção é a seção "Comparação mês a mês", que olha também para outubro e novembro/2026 (também recalculados do zero nesta checagem). As 5 máquinas (MAQ1–MAQ5) estão ativas e entram nos agregados. KPIs, tabela por máquina, tendências e causas excluem linhas de ALMOÇO/JANTA/TROCA/VERSÃO/PARADA e linhas sem valor numérico. A varredura de horários sobrepostos, recalculada do zero nesta checagem, encontrou 29 pares no mês (MAQ1: 1, MAQ2: 2, MAQ5: 26). A planilha não recebe nenhuma linha nova desde 15/12 (última modificação registrada: 16/12 às 10:48) — 8 dias corridos sem apontamento até esta checagem, dos quais 6 são dias úteis/sábado (16, 17, 18, 19, 21 e 22/12) e hoje (23/12) já é o dia do recesso de fim de ano (meio período por desenho, fábrica para às 12h e só retoma em janeiro/2027 — data de volta ainda não confirmada). Painel recalculado do zero a cada execução, direto da planilha.
+Painel gerado automaticamente a partir da planilha "Hora-Hora Injeção" (Google Sheets) · recalculado do zero a cada execução ·
+<a href="https://thiago-vitto.github.io/otd-dashboard/injecao/" target="_blank">thiago-vitto.github.io/otd-dashboard/injecao</a>
 </footer>
 </div>
 <script src="painel.js" defer></script>
