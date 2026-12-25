@@ -10,12 +10,12 @@
 <header class="top">
 <div class="header-top-row">
   <span class="eyebrow">Injeção · Apontamento Horário</span>
-  <span class="updated-badge"><span class="dot"></span>Última atualização: <b>24/12/2026 07:18</b> (horário de Brasília)</span>
+  <span class="updated-badge"><span class="dot"></span>Última atualização: <b>25/12/2026 07:13</b> (horário de Brasília)</span>
 </div>
 <h1 class="title">Diagnóstico de Produção — Injeção Plástica</h1>
-<p class="subtitle">Dezembro/2026 — 01/12 a 22/12 com apontamento; recesso de fim de ano desde 23/12 às 12:00 até 31/12.</p>
+<p class="subtitle">Dezembro/2026 — fábrica em recesso de fim de ano desde 23/12 às 12:00 até 31/12; dado real do mês cobre 01 a 15/12 (ver lacuna abaixo).</p>
 <div class="meta-row">
-  <span>Janela: <b>01/12 a 24/12/2026</b> (mês civil corrente)</span>
+  <span>Janela: <b>01/12 a 25/12/2026</b> (mês civil corrente)</span>
   <span>Máquinas: <b>MAQ1 a MAQ5</b> (5 ativas)</span>
   <span>Fonte: <b>Hora-Hora Injeção</b> (Google Sheets)</span>
 </div>
@@ -23,7 +23,7 @@
 <section id="kpis">
 <div class="section-head">
   <h2>Visão geral do mês</h2>
-  <p class="section-note">Mês civil corrente. 13 dias com apontamento (01–15/12); 16–22/12 sem nenhum registro (anomalia, não é recesso); recesso de fim de ano desde 23/12 12h.</p>
+  <p class="section-note">Mês civil corrente. 13 dias com apontamento (01–15/12); 16–22/12 sem nenhum registro (anomalia, anterior ao recesso); fábrica parada desde 23/12 12h (meio período) até 31/12 — sem produção esperada nesse intervalo.</p>
 </div>
 <div class="kpi-grid">
   <div class="kpi warn">
@@ -43,7 +43,7 @@
   </div>
   <div class="kpi warn">
     <span class="label">Pendência mais antiga em aberto</span>
-    <span class="kpi-value">23 dias</span>
+    <span class="kpi-value">24 dias</span>
     <span class="kpi-sub">MAQ3 sem nenhum apontamento em 01/12 e 09/12 — origem 01/12</span>
   </div>
 </div>
@@ -102,7 +102,7 @@
 <section id="tendencia-diaria">
 <div class="section-head">
   <h2>Tendência diária de eficiência (%)</h2>
-  <p class="section-note">01 a 15/12 — únicos dias com apontamento no mês. Verde ≥ 85%, âmbar 65–85%, vermelho &lt; 65%. Sem barras de 16 a 24/12 (ver alerta abaixo).</p>
+  <p class="section-note">01 a 15/12 — únicos dias com apontamento no mês. Verde ≥ 85%, âmbar 65–85%, vermelho &lt; 65%. Sem barras de 16 a 25/12: 16–22/12 é lacuna anterior ao recesso (ver alerta abaixo); 23/12 foi meio período e 24–25/12 já é recesso total.</p>
 </div>
 <div class="volume-card">
 <svg class="volume-svg" viewBox="0 0 640 166" role="img" aria-label="Eficiencia diaria">
@@ -139,7 +139,7 @@
 <section id="comparacao-meses">
 <div class="section-head">
   <h2>Comparação mês a mês</h2>
-  <p class="section-note">Últimos 3 meses civis. Dezembro está incompleto (13 dias de dado) e o recesso de fim de ano encurta o mês a partir de 23/12.</p>
+  <p class="section-note">Últimos 3 meses civis. Dezembro está incompleto (13 dias de dado, janela real 01–15/12) e a fábrica está em recesso total desde 24/12 até 31/12 (23/12 foi meio período).</p>
 </div>
 <div class="table-scroll">
 <table>
@@ -164,7 +164,7 @@
 </tbody>
 </table>
 </div>
-<p class="volume-foot-note">Leitura: eficiência caiu de out (90,2%) para nov (84,4%) e ficou estável em dez até aqui (84,8%, mas ainda parcial — os 9 dias sem apontamento de 16 a 23/12 ainda podem mudar esse número se forem lançados retroativamente).</p>
+<p class="volume-foot-note">Leitura: eficiência caiu de out (90,2%) para nov (84,4%) e ficou estável em dez até aqui (84,8%). Com a fábrica parada desde 23/12 12h, esse número tende a ser o fechamento efetivo de dezembro — só mudaria se os 7 dias úteis de lacuna (16–22/12) fossem lançados retroativamente após o retorno.</p>
 </section>
 <section id="por-maquina-grafico">
 <div class="section-head">
@@ -247,7 +247,7 @@
     <div class="name">SEM OBSERVAÇÃO</div>
     <div class="desc">Maior lacuna de apontamento do mês — nenhum motivo registrado para quase 1.331 peças perdidas.</div>
   </div>
-  <div class="freq">1.331 pç<br>28 ocorrências</div>
+  <div class="freq">1.331 pç<br>128 ocorrências</div>
 </div><div class="cause">
   <span class="rank">02</span>
   <div>
@@ -310,9 +310,9 @@
   <div class="sev"><span class="pill crit">ABERTO</span></div>
   <div>
     <h4>Bloco de linhas duplicado na aba MAQ5</h4>
-    <span class="loc">MAQ5 · linhas 5177–5204</span>
-    <p>As linhas 5177 a 5204 da aba MAQ5 repetem, quase exatamente, os lançamentos de 01 a 03/12 (mesmo operador, SKU, horário e quantidade — só muda ruído de ponto flutuante). Esta análise já excluiu esse bloco dos totais, mas a duplicata continua na planilha.</p>
-    <p class="impact"><b>Impacto:</b> Se alguém somar a aba MAQ5 sem filtrar, o resultado de 01–03/12 (e também 25–30/11) sai em dobro.</p>
+    <span class="loc">MAQ5 · linhas 5126–5204</span>
+    <p>As linhas 5126 a 5204 da aba MAQ5 repetem, quase exatamente, os lançamentos de 25/11 a 03/12 (mesmo operador, SKU, horário e quantidade — só muda ruído de ponto flutuante). O bloco é maior do que o mapeado em checagens anteriores (que citavam só 5177–5204); esta análise exclui as 79 linhas inteiras dos totais, mas a duplicata continua na planilha.</p>
+    <p class="impact"><b>Impacto:</b> Se alguém somar a aba MAQ5 sem filtrar, o resultado de 25/11 a 03/12 sai em dobro.</p>
   </div>
 </div><div class="issue">
   <div class="sev"><span class="pill warn">ABERTO</span></div>
@@ -335,7 +335,7 @@
   <div>
     <h4>MAQ3 sem nenhuma linha lançada em 01/12 e 09/12</h4>
     <span class="loc">MAQ3 · 01/12 e 09/12</span>
-    <p>Diferente dos dias "sem apontamento" normais, aqui não existe nem linha em branco — a aba simplesmente não tem registro para essas datas. Pendência mais antiga em aberto no mês (origem 01/12, 23 dias).</p>
+    <p>Diferente dos dias "sem apontamento" normais, aqui não existe nem linha em branco — a aba simplesmente não tem registro para essas datas. Pendência mais antiga em aberto no mês (origem 01/12, 24 dias).</p>
     <p class="impact"><b>Impacto:</b> Sem confirmação se a MAQ3 esteve parada ou se faltou lançamento, o Esperado do mês para essa máquina fica subestimado.</p>
   </div>
 </div>
@@ -352,8 +352,8 @@
   <ul><li>MAQ2 perdeu ≈2.623 peças no mês (eficiência 72,5%, a pior entre as 5) — dois eventos isolados explicam boa parte: ATESTADO em 08/12 (dia inteiro, ≈1.044 pç) e turno de 11/12 zerado sem observação (≈1.044 pç). <i>origem: 11/12</i></li><li>Montar plano de contingência de mão de obra para faltas/atestados — um único ATESTADO derrubou o dia inteiro para 53,1% de eficiência, o pior do mês. <i>origem: 08/12</i></li><li>Cobrar do operador do turno de 11/12 (ou de quem apontou) o motivo da parada total sem registro. <i>origem: 11/12</i></li></ul>
 </div><div class="reco-card">
   <span class="tag">prioridade</span>
-  <h3>Lacuna de apontamento (16–23/12)</h3>
-  <ul><li>9 dias corridos (16 a 23/12, sendo 16–22 dias úteis) sem nenhuma linha nova em nenhuma das 5 máquinas — anterior ao recesso, não é explicado pela parada de fim de ano. <i>origem: 16/12</i></li><li>Se houve produção real entre 16 e 22/12, lançar os dados retroativamente assim que possível para não perder a rastreabilidade do mês antes do retorno do recesso. <i>origem: 16/12</i></li><li>Confirmar se a manhã de 23/12 (meio período antes da parada às 12h) teve produção e, se teve, lançá-la. <i>origem: 23/12</i></li></ul>
+  <h3>Lacuna de apontamento (16–22/12)</h3>
+  <ul><li>7 dias úteis (16 a 22/12) seguem sem nenhuma linha nova em nenhuma das 5 máquinas — anterior ao recesso, não é explicado pela parada de fim de ano, e a janela fica "congelada" nesse estado até o retorno. <i>origem: 16/12</i></li><li>Se houve produção real entre 16 e 22/12 (ou na manhã de 23/12, antes da parada às 12h), lançar os dados retroativamente assim que a fábrica voltar, para não perder a rastreabilidade do fechamento de dezembro. <i>origem: 23/12</i></li><li>Confirmar a data exata de retorno da produção em janeiro/2027 — ainda não definida — para recalibrar a janela do painel automaticamente no primeiro dia útil. <i>origem: 23/12</i></li></ul>
 </div><div class="reco-card">
   <span class="tag">prioridade</span>
   <h3>Energia e material (MAQ1/MAQ4)</h3>
@@ -361,7 +361,7 @@
 </div><div class="reco-card">
   <span class="tag">prioridade</span>
   <h3>Qualidade do apontamento</h3>
-  <ul><li>Reforçar com os operadores que toda hora sem Realizado completo precisa de OBSERVAÇÃO — 28 linhas-hora no mês seguem sem nenhuma observação (≈1.331 pç). <i>origem: 11/12</i></li><li>Verificar a linha triplicada da MAQ3 em 14/12 (SKU MP501, Esperado 0 / Realizado 40) — já estava aberta na checagem anterior e continua sem correção. <i>origem: 14/12</i></li><li>Confirmar se a MAQ3 esteve parada em 01/12 e 09/12 — pendência mais antiga em aberto no mês, agora com 23 dias. <i>origem: 01/12</i></li></ul>
+  <ul><li>Reforçar com os operadores que toda hora sem Realizado completo precisa de OBSERVAÇÃO — 28 linhas-hora no mês seguem sem nenhuma observação (≈1.331 pç). <i>origem: 11/12</i></li><li>Verificar a linha triplicada da MAQ3 em 14/12 (SKU MP501, Esperado 0 / Realizado 40) — já estava aberta na checagem anterior e continua sem correção. <i>origem: 14/12</i></li><li>Confirmar se a MAQ3 esteve parada em 01/12 e 09/12 — pendência mais antiga em aberto no mês, agora com 24 dias. <i>origem: 01/12</i></li></ul>
 </div>
 </div>
 </section>
@@ -373,7 +373,7 @@
 <div class="plan-card">
   <span class="freq">Diário, 07h</span>
   <h3>Checagem de apontamento</h3>
-  <p>Conferir se o dia anterior foi lançado em todas as 5 máquinas antes das 08h — a lacuna de 16–23/12 só foi percebida porque ninguém conferiu diariamente.</p>
+  <p>Conferir se o dia anterior foi lançado em todas as 5 máquinas antes das 08h — a lacuna de 16–22/12 só foi percebida porque ninguém conferiu diariamente.</p>
 </div><div class="plan-card">
   <span class="freq">Diário</span>
   <h3>Observação obrigatória</h3>
