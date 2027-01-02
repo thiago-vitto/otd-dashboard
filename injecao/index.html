@@ -10,12 +10,12 @@
 <header class="top">
 <div class="header-top-row">
   <span class="eyebrow">Injeção · Apontamento Horário</span>
-  <span class="updated-badge"><span class="dot"></span>Última atualização: <b>01/01/2027 07:07</b> (horário de Brasília)</span>
+  <span class="updated-badge"><span class="dot"></span>Última atualização: <b>02/01/2027 07:01</b> (horário de Brasília)</span>
 </div>
 <h1 class="title">Diagnóstico de Produção — Injeção Plástica</h1>
-<p class="subtitle">Janeiro/2027 — 01/01 (mês civil corrente, recém-iniciado). Fábrica em recesso de fim de ano desde 23/12/2026 às 12:00 até 03/01/2027; retorno em 04/01 (inventário), produção prevista para 05/01.</p>
+<p class="subtitle">Janeiro/2027 — 01/01 a 02/01 (mês civil corrente, recém-iniciado). Fábrica em recesso de fim de ano desde 23/12/2026 às 12:00 até 03/01/2027; retorno em 04/01 (inventário), produção prevista para 05/01.</p>
 <div class="meta-row">
-  <span>Janela: <b>01/01/2027</b> (mês civil corrente — hoje é dia de recesso)</span>
+  <span>Janela: <b>01/01/2027 a 02/01/2027</b> (mês civil corrente — ambos os dias em recesso)</span>
   <span>Máquinas: <b>MAQ1 a MAQ5</b> (5 ativas)</span>
   <span>Fonte: <b>Hora-Hora Injeção</b> (Google Sheets)</span>
 </div>
@@ -23,7 +23,7 @@
 <section id="kpis">
 <div class="section-head">
   <h2>Visão geral do mês</h2>
-  <p class="section-note">Janeiro/2027 recém-iniciado e recalculado do zero a partir da planilha: hoje (01/01) é dia de recesso, então o mês ainda não tem nenhum dia útil com dado — isso é esperado, não uma queda de desempenho. Fábrica em recesso desde 23/12/2026 12h até 03/01/2027; retorno em 04/01 (inventário); produção prevista para 05/01. A planilha não recebe nenhuma edição desde 16/12/2026 (07h48, Brasília) — mesma lacuna já reportada nas checagens anteriores, ainda sem correção.</p>
+  <p class="section-note">Janeiro/2027 recalculado do zero a partir da planilha: os dois dias do mês até agora (01/01 e 02/01) caem dentro do recesso de fim de ano, então o mês ainda não tem nenhum dia útil com dado — isso é esperado, não uma queda de desempenho. Retorno ao trabalho em 04/01 (inventário); produção prevista para 05/01. A planilha não recebe nenhuma edição desde 16/12/2026 (07h48, Brasília) — 17 dias corridos sem mudança, mesma lacuna já reportada nas checagens anteriores, ainda sem correção.</p>
 </div>
 <div class="kpi-grid">
   <div class="kpi warn">
@@ -43,7 +43,7 @@
   </div>
   <div class="kpi warn">
     <span class="label">Pendência mais antiga em aberto</span>
-    <span class="kpi-value">31 dias</span>
+    <span class="kpi-value">32 dias</span>
     <span class="kpi-sub">MAQ3 sem apontamento em 01/12 e 09/12 — origem 01/12, ainda aberta</span>
   </div>
 </div>
@@ -72,14 +72,17 @@
 <section id="tendencia-diaria">
 <div class="section-head">
   <h2>Tendência diária de eficiência (%)</h2>
-  <p class="section-note">Janeiro/2027 ainda não tem nenhum dia útil com dado. 01/01 é dia de recesso (sem produção esperada) — sem leitura de tendência possível com 0 dias de dado.</p>
+  <p class="section-note">Janeiro/2027 ainda não tem nenhum dia útil com dado. 01/01 e 02/01 são dias de recesso (sem produção esperada) — sem leitura de tendência possível com 0 dias de dado.</p>
 </div>
 <div class="volume-card">
 <svg class="volume-svg" viewBox="0 0 640 166" role="img" aria-label="Eficiencia diaria">
 <line x1="10" y1="140" x2="630" y2="140" stroke="var(--line)" stroke-width="1"/>
-<rect x="291.0" y="118" width="58" height="22" rx="3" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text class="axis-label" x="320.0" y="133" text-anchor="middle" font-size="10.5">recesso</text>
-<text class="axis-label" x="320.0" y="156.0" text-anchor="middle">01/01</text>
+<rect x="136.0" y="118" width="58" height="22" rx="3" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text class="axis-label" x="165.0" y="133" text-anchor="middle" font-size="10.5">recesso</text>
+<text class="axis-label" x="165.0" y="156.0" text-anchor="middle">01/01</text>
+<rect x="446.0" y="118" width="58" height="22" rx="3" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text class="axis-label" x="475.0" y="133" text-anchor="middle" font-size="10.5">recesso</text>
+<text class="axis-label" x="475.0" y="156.0" text-anchor="middle">02/01</text>
 </svg>
 <p class="volume-foot-note"><b>Nenhum dia útil em janeiro ainda.</b> A fábrica está em recesso desde 23/12/2026 (12h) até 03/01/2027 — a ausência de apontamento é esperada, não uma queda de desempenho. Retorno em 04/01 (inventário); produção prevista para 05/01. A leitura de tendência volta a valer a partir do reinício da produção.</p>
 </div>
@@ -93,8 +96,10 @@
 <div class="volume-chart-wrap">
 <svg class="volume-svg" viewBox="0 0 640 220" role="img" aria-label="Pecas produzidas por dia">
 <line x1="10" y1="170" x2="630" y2="170" stroke="var(--line)" stroke-width="1"/>
-<circle class="pt" cx="320.0" cy="170" r="3.5"/><circle class="pt-hit" cx="320.0" cy="170" r="12" data-date="01/01/2027" data-value="0 pecas (recesso)"/>
-<text class="axis-label" x="320.0" y="186.0" text-anchor="middle">01/01</text>
+<circle class="pt" cx="165.0" cy="170" r="3.5"/><circle class="pt-hit" cx="165.0" cy="170" r="12" data-date="01/01/2027" data-value="0 pecas (recesso)"/>
+<text class="axis-label" x="165.0" y="186.0" text-anchor="middle">01/01</text>
+<circle class="pt" cx="475.0" cy="170" r="3.5"/><circle class="pt-hit" cx="475.0" cy="170" r="12" data-date="02/01/2027" data-value="0 pecas (recesso)"/>
+<text class="axis-label" x="475.0" y="186.0" text-anchor="middle">02/01</text>
 <line id="vol-crosshair" class="crosshair" x1="0" y1="20" x2="0" y2="170"/>
 </svg>
 <div class="volume-tooltip" id="vol-tooltip">
@@ -108,7 +113,7 @@
 <section id="comparacao-meses">
 <div class="section-head">
   <h2>Comparação mês a mês</h2>
-  <p class="section-note">Últimos 3 meses civis. Janeiro/2027 está apenas começando (0 dias de dado, em recesso até 03/01). Dezembro/2026 fechou por causa do recesso (23/12 às 12h), mas o dado real na planilha termina antes disso, em 15/12 — sem nenhuma edição desde então (16/12, 07h48 de Brasília); o intervalo de 16 a 23/12 é uma lacuna de apontamento em aberto, distinta do recesso em si. Novembro/2026 é o único dos três com dado completo o mês inteiro.</p>
+  <p class="section-note">Últimos 3 meses civis. Janeiro/2027 está apenas começando (0 dias de dado — 01/01 e 02/01 ainda em recesso, que vai até 03/01). Dezembro/2026 fechou mais cedo por causa do recesso (23/12 às 12h), mas o dado real na planilha termina antes disso, em 15/12 — sem nenhuma edição desde então (16/12, 07h48 de Brasília, 17 dias corridos); o intervalo de 16 a 22/12 é uma lacuna de apontamento em aberto, distinta do recesso em si. Novembro/2026 é o único dos três com dado completo o mês inteiro.</p>
 </div>
 <div class="table-scroll">
 <table>
@@ -116,14 +121,14 @@
 <tbody>
 <tr>
   <td>Novembro/2026</td>
-  <td class="num">72.359</td>
-  <td class="num">61.082</td>
-  <td class="num">84,4%</td>
+  <td class="num">74.195</td>
+  <td class="num">62.791</td>
+  <td class="num">84,6%</td>
 </tr><tr>
   <td>Dezembro/2026 <span class="pill warn">parcial · dado real só até 15/12</span></td>
-  <td class="num">45.445</td>
-  <td class="num">38.538</td>
-  <td class="num">84,8%</td>
+  <td class="num">46.515</td>
+  <td class="num">39.607</td>
+  <td class="num">85,2%</td>
 </tr><tr>
   <td>Janeiro/2027 <span class="pill neutral">mês recém-iniciado · em recesso</span></td>
   <td class="num">0</td>
@@ -133,7 +138,7 @@
 </tbody>
 </table>
 </div>
-<p class="volume-foot-note">Leitura: eficiência estável entre novembro (84,4%) e o dado parcial de dezembro (84,8%) — mas o dado de dezembro cobre só os primeiros 13 dias úteis (01–15/12), por causa da lacuna de apontamento ainda aberta (16–22/12) somada ao recesso (23/12 12h a 03/01). Janeiro ainda não tem nenhum dia de produção: o mês segue em recesso até 03/01, com retorno em 04/01 (inventário, sem apontamento esperado) e produção prevista para 05/01 — ainda sem confirmação. Sem dado real de janeiro, não é possível afirmar se a eficiência vai manter o patamar de 84–85% ou mudar.</p>
+<p class="volume-foot-note">Leitura: eficiência estável entre novembro (84,6%) e o dado parcial de dezembro (85,2%) — mas o dado de dezembro cobre só os dias úteis até 15/12, por causa da lacuna de apontamento ainda aberta (16–22/12) somada ao recesso (23/12 12h a 03/01). Janeiro ainda não tem nenhum dia de produção: o mês segue em recesso até 03/01, com retorno em 04/01 (inventário, sem apontamento esperado) e produção prevista para 05/01 — ainda sem confirmação. Sem dado real de janeiro, não é possível afirmar se a eficiência vai manter o patamar de 84–85% ou mudar.</p>
 </section>
 <section id="por-maquina-grafico">
 <div class="section-head">
@@ -148,8 +153,10 @@
   </div>
   <svg class="mini-combo" viewBox="0 0 300 150" role="img" aria-label="Producao MAQ1">
 <line x1="16" y1="100" x2="284" y2="100" stroke="var(--line)" stroke-width="1"/>
-<rect class="mbar" x="128.8" y="78" width="42.4" height="22" rx="3" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text class="mval dim" x="150.0" y="73">recesso</text><text class="mdate" x="150.0" y="114.0">01/01</text>
+<rect class="mbar" x="61.8" y="78" width="42.4" height="22" rx="3" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text class="mval dim" x="83.0" y="73">recesso</text><text class="mdate" x="83.0" y="114.0">01/01</text>
+<rect class="mbar" x="195.8" y="78" width="42.4" height="22" rx="3" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text class="mval dim" x="217.0" y="73">recesso</text><text class="mdate" x="217.0" y="114.0">02/01</text>
 </svg>
   <p class="machine-foot">Sem dados suficientes em janeiro — mês recém-iniciado e em recesso até 03/01. Retomada de produção prevista para 05/01.</p>
 </div><div class="machine-card">
@@ -159,8 +166,10 @@
   </div>
   <svg class="mini-combo" viewBox="0 0 300 150" role="img" aria-label="Producao MAQ2">
 <line x1="16" y1="100" x2="284" y2="100" stroke="var(--line)" stroke-width="1"/>
-<rect class="mbar" x="128.8" y="78" width="42.4" height="22" rx="3" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text class="mval dim" x="150.0" y="73">recesso</text><text class="mdate" x="150.0" y="114.0">01/01</text>
+<rect class="mbar" x="61.8" y="78" width="42.4" height="22" rx="3" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text class="mval dim" x="83.0" y="73">recesso</text><text class="mdate" x="83.0" y="114.0">01/01</text>
+<rect class="mbar" x="195.8" y="78" width="42.4" height="22" rx="3" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text class="mval dim" x="217.0" y="73">recesso</text><text class="mdate" x="217.0" y="114.0">02/01</text>
 </svg>
   <p class="machine-foot">Sem dados suficientes em janeiro — mês recém-iniciado e em recesso até 03/01. Retomada de produção prevista para 05/01.</p>
 </div><div class="machine-card">
@@ -170,8 +179,10 @@
   </div>
   <svg class="mini-combo" viewBox="0 0 300 150" role="img" aria-label="Producao MAQ3">
 <line x1="16" y1="100" x2="284" y2="100" stroke="var(--line)" stroke-width="1"/>
-<rect class="mbar" x="128.8" y="78" width="42.4" height="22" rx="3" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text class="mval dim" x="150.0" y="73">recesso</text><text class="mdate" x="150.0" y="114.0">01/01</text>
+<rect class="mbar" x="61.8" y="78" width="42.4" height="22" rx="3" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text class="mval dim" x="83.0" y="73">recesso</text><text class="mdate" x="83.0" y="114.0">01/01</text>
+<rect class="mbar" x="195.8" y="78" width="42.4" height="22" rx="3" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text class="mval dim" x="217.0" y="73">recesso</text><text class="mdate" x="217.0" y="114.0">02/01</text>
 </svg>
   <p class="machine-foot">Sem dados suficientes em janeiro — mês recém-iniciado e em recesso até 03/01. Retomada de produção prevista para 05/01.</p>
 </div><div class="machine-card">
@@ -181,8 +192,10 @@
   </div>
   <svg class="mini-combo" viewBox="0 0 300 150" role="img" aria-label="Producao MAQ4">
 <line x1="16" y1="100" x2="284" y2="100" stroke="var(--line)" stroke-width="1"/>
-<rect class="mbar" x="128.8" y="78" width="42.4" height="22" rx="3" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text class="mval dim" x="150.0" y="73">recesso</text><text class="mdate" x="150.0" y="114.0">01/01</text>
+<rect class="mbar" x="61.8" y="78" width="42.4" height="22" rx="3" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text class="mval dim" x="83.0" y="73">recesso</text><text class="mdate" x="83.0" y="114.0">01/01</text>
+<rect class="mbar" x="195.8" y="78" width="42.4" height="22" rx="3" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text class="mval dim" x="217.0" y="73">recesso</text><text class="mdate" x="217.0" y="114.0">02/01</text>
 </svg>
   <p class="machine-foot">Sem dados suficientes em janeiro — mês recém-iniciado e em recesso até 03/01. Retomada de produção prevista para 05/01.</p>
 </div><div class="machine-card">
@@ -192,8 +205,10 @@
   </div>
   <svg class="mini-combo" viewBox="0 0 300 150" role="img" aria-label="Producao MAQ5">
 <line x1="16" y1="100" x2="284" y2="100" stroke="var(--line)" stroke-width="1"/>
-<rect class="mbar" x="128.8" y="78" width="42.4" height="22" rx="3" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text class="mval dim" x="150.0" y="73">recesso</text><text class="mdate" x="150.0" y="114.0">01/01</text>
+<rect class="mbar" x="61.8" y="78" width="42.4" height="22" rx="3" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text class="mval dim" x="83.0" y="73">recesso</text><text class="mdate" x="83.0" y="114.0">01/01</text>
+<rect class="mbar" x="195.8" y="78" width="42.4" height="22" rx="3" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text class="mval dim" x="217.0" y="73">recesso</text><text class="mdate" x="217.0" y="114.0">02/01</text>
 </svg>
   <p class="machine-foot">Sem dados suficientes em janeiro — mês recém-iniciado e em recesso até 03/01. Retomada de produção prevista para 05/01.</p>
 </div>
@@ -202,7 +217,7 @@
 <section id="causas-perda">
 <div class="section-head">
   <h2>Principais causas de perda do mês</h2>
-  <p class="section-note">Janeiro/2027 · nenhuma perda registrada ainda — mês em recesso, sem produção (0 peças perdidas). As causas de dezembro/2026 (até 15/12: ATESTADO, FALTA ENERGIA e PROBLEMA ROSCA no topo) seguem documentadas nas checagens anteriores e ficam fora desta seção, que olha só para o mês corrente.</p>
+  <p class="section-note">Janeiro/2027 · nenhuma perda registrada ainda — mês em recesso, sem produção (0 peças perdidas). As causas de dezembro/2026 (até 15/12: ATESTADO — 1.044 pç, FALTA ENERGIA — 917 pç e PROBLEMA ROSCA — 786 pç no topo; ≈1.331 pç sem observação) seguem documentadas nas checagens anteriores e ficam fora desta seção, que olha só para o mês corrente.</p>
 </div>
 <div class="cause-list">
 </div>
@@ -211,7 +226,7 @@
 <section id="inconsistencias">
 <div class="section-head">
   <h2>Inconsistências da planilha</h2>
-  <p class="section-note">Nenhuma mudança desde a checagem anterior (31/12) — a planilha segue sem nenhuma edição desde 16/12 (07h48, Brasília), agora já em pleno recesso de fim de ano (desde 24/12 até 03/01). Todos os itens abaixo seguem em aberto.</p>
+  <p class="section-note">Nenhuma mudança desde a checagem anterior (01/01) — a planilha segue sem nenhuma edição desde 16/12 (07h48, Brasília), agora há 17 dias corridos, período que já atravessou o recesso de fim de ano inteiro (24/12 a 03/01) sem qualquer alteração. Todos os itens abaixo seguem em aberto.</p>
 </div>
 <div class="issue">
   <div class="sev"><span class="pill crit">ABERTO</span></div>
@@ -225,9 +240,9 @@
   <div class="sev"><span class="pill crit">ABERTO</span></div>
   <div>
     <h4>Bloco de linhas duplicado na aba MAQ5</h4>
-    <span class="loc">MAQ5 · linhas 5126–5204</span>
-    <p>As linhas 5126 a 5204 da aba MAQ5 repetem, exatamente, os lançamentos das linhas 1233–1299 (25/11 a 03/12 — mesmo operador, SKU, horário e quantidade). Esta análise exclui o bloco inteiro dos totais (novembro e dezembro), mas a duplicata continua na planilha.</p>
-    <p class="impact"><b>Impacto:</b> Se alguém somar a aba MAQ5 sem filtrar, o resultado de 25/11 a 03/12 sai em dobro — isso inflava a produção de novembro e do início de dezembro em quase 1.070 peças antes da exclusão aplicada nesta análise. Vale limpar a duplicata antes que janeiro comece a acumular linhas novas.</p>
+    <span class="loc">MAQ5 · linhas 5126–5192</span>
+    <p>As linhas 5126 a 5192 da aba MAQ5 repetem, exatamente, os lançamentos das linhas 1233–1299 (25/11 a 01/12 — mesma data, horário, SKU e quantidade linha a linha). Esta análise exclui o bloco inteiro dos totais (novembro e dezembro), mas a duplicata continua na planilha.</p>
+    <p class="impact"><b>Impacto:</b> Se alguém somar a aba MAQ5 sem filtrar, o resultado desse intervalo sai em dobro — isso inflava a produção de novembro e do início de dezembro antes da exclusão aplicada nesta análise. Vale limpar a duplicata antes que janeiro comece a acumular linhas novas.</p>
   </div>
 </div><div class="issue">
   <div class="sev"><span class="pill warn">ABERTO</span></div>
@@ -250,7 +265,7 @@
   <div>
     <h4>MAQ3 sem nenhuma linha lançada em 2 dias úteis do mês</h4>
     <span class="loc">MAQ3 · 01/12 e 09/12</span>
-    <p>Diferente dos dias "sem apontamento" normais, aqui não existe nem linha em branco — a aba simplesmente não tem registro para essas duas datas (ambas dias úteis). <b>Pendência mais antiga em aberto (origem 01/12, agora com 31 dias).</b> Sábados e domingos sem registro não entram aqui — a MAQ3 não tem expediente fixo de fim de semana.</p>
+    <p>Diferente dos dias "sem apontamento" normais, aqui não existe nem linha em branco — a aba simplesmente não tem registro para essas duas datas (ambas dias úteis). <b>Pendência mais antiga em aberto (origem 01/12, agora com 32 dias).</b> Sábados e domingos sem registro não entram aqui — a MAQ3 não tem expediente fixo de fim de semana.</p>
     <p class="impact"><b>Impacto:</b> Sem confirmação se a MAQ3 esteve parada ou se faltou lançamento, o Esperado de dezembro para essa máquina fica subestimado.</p>
   </div>
 </div><div class="issue">
@@ -266,8 +281,8 @@
   <div>
     <h4>REALIZADO em branco (não zerado) em linhas com Esperado e SKU preenchidos</h4>
     <span class="loc">MAQ2 · 15/12 (5 linhas, SKU MP1554) e MAQ1 · 08/12 (1 linha, SKU TR-1558)</span>
-    <p>Nessas 6 linhas a coluna REALIZADO está vazia — não contém "0" — enquanto Esperado e SKU estão preenchidos normalmente. A fórmula de PERDA da própria planilha trata a célula vazia como zero, mas não há confirmação de que a produção dessas horas foi realmente zero ou se o apontamento só não foi concluído. Seguindo a regra de excluir da soma linhas sem valor numérico, esta análise não contabiliza essas ≈508 pç de Esperado nem no Esperado nem no Realizado do mês.</p>
-    <p class="impact"><b>Impacto:</b> Se a intenção era registrar perda total nessas horas, o Esperado de dezembro para MAQ1 e MAQ2 está sendo subestimado em até ≈508 pç combinadas; se for apontamento pendente, falta só preencher o REALIZADO para fechar a linha.</p>
+    <p>Nessas 6 linhas a coluna REALIZADO está vazia — não contém "0" — enquanto Esperado e SKU estão preenchidos normalmente. A fórmula de PERDA da própria planilha trata a célula vazia como zero, mas não há confirmação de que a produção dessas horas foi realmente zero ou se o apontamento só não foi concluído. Seguindo a regra de excluir da soma linhas sem valor numérico, esta análise não contabiliza essas ≈507,5 pç de Esperado nem no Esperado nem no Realizado do mês.</p>
+    <p class="impact"><b>Impacto:</b> Se a intenção era registrar perda total nessas horas, o Esperado de dezembro para MAQ1 e MAQ2 está sendo subestimado em até ≈507,5 pç combinadas; se for apontamento pendente, falta só preencher o REALIZADO para fechar a linha.</p>
   </div>
 </div>
 </section>
@@ -280,7 +295,7 @@
 <div class="reco-card">
   <span class="tag">prioridade</span>
   <h3>Lacuna de apontamento ainda aberta (16–22/12)</h3>
-  <ul><li>5 dias úteis (16, 17, 18, 21 e 22/12) seguem sem nenhuma linha nova em nenhuma das 5 máquinas — anterior ao recesso, não explicado pela parada de fim de ano. A planilha não recebe nenhuma edição desde 16/12 (07h48, Brasília), e isso já atravessa o recesso inteiro sem mudar. <i>origem: 16/12</i></li><li>Se houve produção real entre 16 e 22/12 (ou na manhã de 23/12, antes da parada às 12h), lançar os dados retroativamente assim que a fábrica voltar em 04/01, para não perder a rastreabilidade do fechamento de dezembro. <i>origem: 23/12</i></li></ul>
+  <ul><li>5 dias úteis (16, 17, 18, 21 e 22/12) seguem sem nenhuma linha nova em nenhuma das 5 máquinas — anterior ao recesso, não explicado pela parada de fim de ano. A planilha não recebe nenhuma edição desde 16/12 (07h48, Brasília), e isso já atravessou o recesso inteiro (24/12–03/01) sem mudar. <i>origem: 16/12</i></li><li>Se houve produção real entre 16 e 22/12 (ou na manhã de 23/12, antes da parada às 12h), lançar os dados retroativamente assim que a fábrica voltar em 04/01, para não perder a rastreabilidade do fechamento de dezembro. <i>origem: 23/12</i></li></ul>
 </div><div class="reco-card">
   <span class="tag">prioridade</span>
   <h3>Confirmar retomada da produção em 05/01</h3>
@@ -288,11 +303,11 @@
 </div><div class="reco-card">
   <span class="tag">prioridade</span>
   <h3>Limpar duplicatas e triplicatas antes de janeiro acumular dado novo</h3>
-  <ul><li>Remover o bloco duplicado da aba MAQ5 (linhas 5126–5204, réplica exata de 1233–1299) — hoje só não afeta os totais porque esta análise o exclui manualmente. <i>origem: 15/12</i></li><li>Remover a linha triplicada da MAQ3 (945–947, 14/12) antes que vire referência para lançamentos futuros. <i>origem: 14/12</i></li></ul>
+  <ul><li>Remover o bloco duplicado da aba MAQ5 (linhas 5126–5192, réplica exata de 1233–1299) — hoje só não afeta os totais porque esta análise o exclui manualmente. <i>origem: 15/12</i></li><li>Remover a linha triplicada da MAQ3 (945–947, 14/12) antes que vire referência para lançamentos futuros. <i>origem: 14/12</i></li></ul>
 </div><div class="reco-card">
   <span class="tag">prioridade</span>
   <h3>Qualidade do apontamento a partir do reinício</h3>
-  <ul><li>Reforçar com os operadores, já para os primeiros turnos de janeiro, que toda hora sem Realizado completo precisa de OBSERVAÇÃO e que REALIZADO em branco (sem ser "0" explícito) gera ambiguidade — em dezembro isso já custou ≈1.331 pç sem causa identificável e ≈508 pç de Esperado fora da conta do mês. <i>origem: 15/12</i></li></ul>
+  <ul><li>Reforçar com os operadores, já para os primeiros turnos de janeiro, que toda hora sem Realizado completo precisa de OBSERVAÇÃO e que REALIZADO em branco (sem ser "0" explícito) gera ambiguidade — em dezembro isso já custou ≈1.331 pç sem causa identificável e ≈507,5 pç de Esperado fora da conta do mês. <i>origem: 15/12</i></li></ul>
 </div>
 </div>
 </section>
@@ -312,7 +327,7 @@
 </div><div class="plan-card">
   <span class="freq">Antes de 05/01</span>
   <h3>Limpeza de duplicatas</h3>
-  <p>Revisar a aba MAQ5 (bloco 5126–5204) e a linha triplicada da MAQ3 (945–947) antes que a produção reinicie e novas linhas se acumulem por cima da bagunça existente.</p>
+  <p>Revisar a aba MAQ5 (bloco 5126–5192) e a linha triplicada da MAQ3 (945–947) antes que a produção reinicie e novas linhas se acumulem por cima da bagunça existente.</p>
 </div><div class="plan-card">
   <span class="freq">04–05/01/2027</span>
   <h3>Confirmar retomada da produção</h3>
@@ -320,10 +335,6 @@
 </div>
 </div>
 </section>
-<footer>
-Painel gerado automaticamente a partir da planilha "Hora-Hora Injeção" (Google Sheets) · recalculado do zero a cada execução ·
-<a href="https://thiago-vitto.github.io/otd-dashboard/injecao/" target="_blank">thiago-vitto.github.io/otd-dashboard/injecao</a>
-</footer>
 </div>
 <script src="painel.js" defer></script>
 </body>
